@@ -1,0 +1,5 @@
+Line 86: Class MSComDlg.CommonDialog of control CommonDialog1 was not a loaded control class.
+Line 89: The property name _Version in CommonDialog1 is invalid.
+Line 90: The property name _ExtentX in CommonDialog1 is invalid.
+Line 91: The property name _ExtentY in CommonDialog1 is invalid.
+Line 92: The property name _StockProps in CommonDialog1 is invalid.

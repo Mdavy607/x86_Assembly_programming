@@ -1,0 +1,2453 @@
+%PDF-1.1
+%‚„œ”
+1 0 obj
+[/CalRGB
+<<
+/WhitePoint [0.9505 1 1.089]
+/Gamma [1.8 1.8 1.8]
+/Matrix [0.4497 0.2446 0.02518 0.3163 0.672 0.1412 0.1845 0.08334 0.9227]
+>>
+]
+endobj
+2 0 obj
+<<
+/Filter [/ASCII85Decode /LZWDecode ]
+/Length 459
+>>
+stream
+J,g]g+e/h_!_gCtO=0f)$P%cIi8Zdfc5&3j_8$7g.@L`YKUJNGBP\poR=_;Dl'P(T
+(7Boo^^S:71(MN]ZQX/+Cbu.lK"p74pe1T%s.DY%&\1TdJhr54.M9au6>79n6`Q:4
+PbLSZTLEE(8E@'*1mg_*eTnN*;*'V3+gm-EEetX%;Bo$ur2ss*N`.-!.kG_q6GDD'
+dKoL!8Ka#EV,@V!\j8ZFbp6EE<9cn=N6j<M8Q?[#7"dq'1>0nf;(&;QU6bUD')c@\
+9-d\DA=cZ0Q>gIM$$;cd2O@&a;X,Nn_a<?V-PVE%?Sf]idH6WRZqHGq]Zm<uCi"]?
+Stg(<gV-H9NB<SA\T=sN)Il%(BDIak7/H&mV!kmDUo4X;8;]V>P(]I1aRc(K1^ue>
+gF/(+GaKo$qneLWDrQ#;5\S(\$q'LM9bYJX9N;hHO_e;>`Y"/'J:I~>
+endstream
+endobj
+4 0 obj
+<<
+/Filter /LZWDecode
+/Width 77
+/Height 99
+/BitsPerComponent 8
+/ColorSpace [/Indexed /DeviceRGB 255 2 0 R]
+/Length 709
+>>
+stream
+Äö8$ÑBaP∏d.àDbQ84>)åFb—ò‰vêH`±πñ1$â+ r©4zI,ñƒÊx:≤m	ïM¶Ûô‰ÍcóœÊQŸE
+çö Á©Õ*0ô—Ë≥πdŒ≠GäJ'‘ }2oXâPl∫çf^§µÎj≠ÆÀ1†◊)∂´UnÈ^π]ßwK‰j«kÀÌ‘´^'™a'òhΩ&ƒOn∑‹~+F«e‰û5ñß”≥ÛMBª[≈◊#5MFoOâ÷[‚;\ªK¶Öl£õ©rÔ©ﬁCw\ésøé’µªmæ˜_=¥iÂ7úÌüuº[0∞À÷◊≠¬◊Ó|KN{)Ãï¯˚6Ô$˙ÔNÌ„k∏≠¶áÖPÛ»x‹wÉxıµØã‰ˇ5ã§Ó-]>´<≤6"ﬂ?èÎ™≥Ω/z´Ø–cjË?Õ€ﬂ√+jÚÒBO+Ú“DÆÉ≤Ù≈0$32n<6®F0<–F§@Ï"ÌTv∞∫Ìäk!»åhÊªÚc–à6\πB ˝∆Æ§$…/∞‹ü%@–„π 9rk±<.%«≤¸µGs\Ÿ3…Út:“«(K2íÀ—E3A1√)+M≠¸-;À3= 73%B(*Ò@≠Ûú”H#Ù©8S^é7—úƒêÆsr¯˙«ìˇSœ(:≈Rº\UNœS¥ÎQK‹
+ÒLèÌ«±tËÌ4∞£;=’¢~»ÕñD ÕOuµ#iQ	√=!Q’L5–<Q∫vU]IWqB=_¨—eaOïm«)€.ıƒ˘…sÌ©Zﬁˆg.Xw-ΩtHî’'_Rˆ’˝y†ñd"’FmCcÃWuñ◊∆wÂ¿ ÿ“RŸ&aP˚ÛÑ.ú—J7uÖArA∏ÔìEóŒQPn<¯˝dQl_qc—•y4T¯ÊE”ç\[Â–ûãhˆûì•ihZ
+endstream
+endobj
+5 0 obj
+<<
+/Length 14533
+>>
+stream
+1 g
+1 792 621.69 -804.54 re
+F
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 755.43 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 747.871 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 746.04 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 738.481 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*                     S E R U T I L . H                              */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 736.65 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 729.091 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**------------------------------------------------------------------**/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 727.26 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 719.701 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Task         : Include file for SERUTIL.C                          */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 717.87 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 710.311 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**------------------------------------------------------------------**/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 708.48 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 700.921 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Author         : Michael Tischer / Bruno Jennrich                  */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 699.09 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 691.531 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Developed on   : 04/08/1994                                        */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 689.7 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 682.141 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Last update    : 04/07/1995                                        */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 680.31 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 672.751 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**------------------------------------------------------------------**/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 670.92 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 663.361 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* COMPILER       : Borland C++ 3.1, Microsoft Visual C++  1.5        */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 661.53 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 653.971 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 652.14 129.72 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 644.581 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#ifndef _INC_SER_UTIL_H)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 642.75 129.72 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 635.191 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#define _INC_SER_UTIL_H)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 623.97 90.24 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 616.411 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#include <dos.h>)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 605.19 101.52 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 597.631 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#include "types.h")Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 595.8 90.24 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 588.241 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#include "win.h")Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 577.02 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 569.461 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#define SER_COM1 0x3F8                           /* Base address COM1 */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 567.63 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 560.071 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#define SER_COM2 0x2F8                           /* Base address COM2 */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 548.85 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 541.291 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#define SER_IRQ_COM1 4                         /* IRQ 4 = vector 0x0C */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 539.46 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 531.901 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#define SER_IRQ_COM2 3                         /* IRQ 3 = vector 0x0B */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 520.68 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 513.121 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#define SER_TXBUFFER       0x00                  /* Transmit register */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 511.29 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 503.731 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#define SER_RXBUFFER       0x00                   /* Receive register */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 501.9 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 494.341 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#define SER_DIVISOR_LSB    0x00              /* Baud rate divisor LSB */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 492.51 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 484.951 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#define SER_DIVISOR_MSB    0x01              /* Baud rate divisor MSB */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 483.12 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 475.561 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#define SER_IRQ_ENABLE     0x01          /* Interrupt enable register */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 473.73 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 466.171 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#define SER_IRQ_ID         0x02              /* Interrupt ID register */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 464.34 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 456.781 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#define SER_FIFO           0x02                      /* FIFO register */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 454.95 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 447.391 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#define SER_2FUNCTION      0x02        /* Alternate function register */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 445.56 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 438.001 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#define SER_LINE_CONTROL   0x03                       /* Line control */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 436.17 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 428.611 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#define SER_MODEM_CONTROL  0x04                      /* Modem control */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 426.78 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 419.221 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#define SER_LINE_STATUS    0x05                        /* Line status */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 417.39 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 409.831 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#define SER_MODEM_STATUS   0x06                       /* Modem status */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 408 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 400.441 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#define SER_SCRATCH        0x07                   /* Scratch register */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 389.22 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 381.661 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(              /* IRQ enable register bits \(Enable/disable interrupts\) */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 379.83 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 372.271 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#define SER_IER_RECEIVED 0x01              /* IRQ after data received */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 370.44 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 362.881 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#define SER_IER_SENT     0x02                  /* IRQ after byte sent */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 361.05 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 353.491 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#define SER_IER_LINE     0x04         /* IRQ after line status change */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 351.66 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 344.101 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#define SER_IER_MODEM    0x08        /* IRQ after modem status change */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 332.88 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 325.321 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                                 /* IRQ ID bits \(What initiated IRQ?\) */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 323.49 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 315.931 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#define SER_ID_PENDING     0x01             /* Is serial IRQ pending? */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 314.1 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 306.541 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#define SER_ID_MASK        0x06           /* ID coded in bits 1 and 2 */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 304.71 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 297.151 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#define SER_ID_LINESTATUS  0x06       /* Line status \(error or break\) */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 295.32 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 287.761 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#define SER_ID_RECEIVED    0x04                      /* Data received */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 285.93 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 278.371 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#define SER_ID_SENT        0x02                      /* Byte was sent */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 276.54 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 268.981 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#define SER_ID_MODEMSTATUS 0x00        /* CTS, DSR, RI or RLSD change */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 257.76 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 250.201 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(         /* Bit assignment in FIFO register \(if UART 16550A or later\) */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 248.37 197.4 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 240.811 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#define SER_FIFO_ENABLE        0x01)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 238.98 197.4 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 231.421 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#define SER_FIFO_RESETRECEIVE  0x02)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 229.59 197.4 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 222.031 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#define SER_FIFO_RESETTRANSMIT 0x04)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 210.81 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 203.251 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(        /* FIFO bits \(Number of bytes in FIFO after which IRQ occurs\) */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 201.42 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 193.861 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#define SER_FIFO_TRIGGER0   0x00                            /* Normal */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 192.03 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 184.471 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#define SER_FIFO_TRIGGER4   0x40                           /* 4 bytes */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 182.64 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 175.081 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#define SER_FIFO_TRIGGER8   0x80                           /* 8 bytes */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 173.25 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 165.691 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#define SER_FIFO_TRIGGER14  0xC0                          /* 14 bytes */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 154.47 411.72 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 146.911 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(              /* Line control register  bits \(transmission parameters\) */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 145.08 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 137.521 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#define SER_LCR_WORDLEN    0x03   /* Number of bits being transmitted */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 135.69 174.84 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 128.131 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#define SER_LCR_5BITS      0x00)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 126.3 174.84 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 118.741 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#define SER_LCR_6BITS      0x01)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 116.91 174.84 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 109.351 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#define SER_LCR_7BITS      0x02)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 107.52 174.84 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 99.961 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#define SER_LCR_8BITS      0x03)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 98.13 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 90.571 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#define SER_LCR_2STOPBITS  0x04                 /* 2 or 1.5 stop bits */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 88.74 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 81.181 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#define SER_LCR_1STOPBIT   0x00                         /* 1 stop bit */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 69.96 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 62.401 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#define SER_LCR_NOPARITY   0x00               /* Disable parity check */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 60.57 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 53.011 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#define SER_LCR_ODDPARITY  0x08                         /* Odd parity */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 51.18 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 43.621 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#define SER_LCR_EVENPARITY 0x18                        /* Even parity */)Tj
+ET
+endstream
+endobj
+6 0 obj
+<<
+/ProcSet [/PDF /Text]
+/ColorSpace <</DefaultRGB 1 0 R>>
+/Font <<
+/F2 7 0 R
+>>
+>>
+endobj
+10 0 obj
+<<
+/Filter /LZWDecode
+/Width 77
+/Height 99
+/BitsPerComponent 8
+/ColorSpace [/Indexed /DeviceRGB 255 2 0 R]
+/Length 744
+>>
+stream
+Äö8$ÑBaP∏d.àDbQ84>)åFb—ò‰vêH`±µdñJ◊ì %RÖdSìKe≤…<Œ;$ôNf3π‘*k,öN•Ò®,ÓÉ<ö–‰TJ]6ô.õJ‡îit"mQßAÁ∫M"ÅóÃ™
+\nπRé‘jıõ5f›éI®5ï^Î9êN.ıJ-*I±«´r™Ìbøô›Ø7€‹Ûoã÷Ò3ù”!…P®XL5VßUº^0W⁄"±~ƒh¶˘}d"€∆—ÊóKÆWSµnoôŸÖìG∏î·k÷ã˝âOŸi™öâˆSÃÈrúÓ??ã‹t®¯Óf?ùrﬂÌ3Zm¥C›àﬁ∞O_+C√∆q=ΩÆsß!◊ı¯}Ê∂*“3è£Nˇ!ÆãÇ ª0"·5ãk¶‡ΩÏ≤å¿2rƒ±ΩÃ€∆-à£x˛¡çz-pd
+´,Kº!ê4&ÁºÃ#<Í:cÖ"Q1FØ‹6À51K6¯¿Ô[ ÿ:Ú∞Ò>åÚ1√[JÒBí–Ù"qsó9±ö"=Ó§∞Ñ≈P<¿Û ¨C¥KàÉÛ$LA89¸∆êÕ≥tm(IÒdNì”≥O4
+ı3N≠≠Qjt‰ÈH¥+çI3jõ7“Ãåˆ√“ì§¥ØGîmHtÕ1LÀ5CﬂUïS] 4MD”@∞p§…D´Ó„)MïpΩµ´‘õ6Tıa XîL≥>rõÙÆ—t|ß/…’è62v|K÷›±b»KÂÔ9UÕ”®ïka¥í⁄{HNÙÂÆ“Ö”T∏»;˚]»ΩÔy^rå%3?Oåû›]Ìˇ€Ø%€;2vÕ‰"Ô>`\S´Ê¯PxÖ˙’UkL˘	FS^B∏ß¨T∑6Ó¥mÇ·OıO;Ú¢ﬂô‰N€!aBnÖﬁ1ÓEz ¨u«ò_1CÎâÊÏ|ÊÊa⁄NŸ¬™‚6oohô´i
+’ÿ6√JÏx¶ÀulË¬
+endstream
+endobj
+11 0 obj
+<<
+/Length 14997
+>>
+stream
+1 g
+1 792 621.69 -804.54 re
+F
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 755.43 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 747.871 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#define SER_LCR_PARITYSET  0x28              /* Parity bit always set */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 746.04 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 738.481 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#define SER_LCR_PARITYCLR  0x38          /* Parity bit always cleared */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 736.65 174.84 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 729.091 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#define SER_LCR_PARITYMSK  0x38)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 717.87 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 710.311 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#define SER_LCR_SENDBREAK  0x40   /* Send break as long as bit is set */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 708.48 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 700.921 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#define SER_LCR_SETDIVISOR 0x80    /* For access to baud rate divisor */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 689.7 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 682.141 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                      /* Modem control register bits \(signal control\) */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 680.31 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 672.751 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#define SER_MCR_DTR        0x01                     /* Set DTR signal */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 670.92 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 663.361 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#define SER_MCR_RTS        0x02                     /* Set RTS signal */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 661.53 180.48 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 653.971 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#define SER_MCR_UNUSED     0x04 )Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 652.14 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 644.581 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#define SER_MCR_IRQENABLED 0x08      /* Inform IRQ controller of IRQs */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 642.75 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 635.191 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#define SER_MCR_LOOP       0x10                          /* Self-test */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 623.97 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 616.411 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                    /* Line status register bits \(transmission error\) */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 614.58 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 607.021 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#define SER_LSR_DATARECEIVED 0x01  /* Data word \(5 - 8 bits\) received */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 605.19 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 597.631 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#define SER_LSR_OVERRUNERROR 0x02          /* Previous data word lost */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 595.8 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 588.241 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#define SER_LSR_PARITYERROR  0x04                     /* Parity error */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 586.41 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 578.851 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#define SER_LSR_FRAMINGERROR 0x08             /* Start/stop bit error */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 577.02 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 569.461 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#define SER_LSR_BREAKDETECT  0x10                   /* Break detected */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 567.63 383.52 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 560.071 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#define SER_LSR_ERRORMSK \(SER_LSR_OVERRUNERROR|SER_LSR_PARITYERROR|\\)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 558.24 377.88 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 550.681 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                          SER_LSR_FRAMINGERROR|SER_LSR_BREAKDETECT\))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 548.85 186.12 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 541.291 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#define SER_LSR_THREMPTY     0x20)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 539.46 186.12 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 531.901 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#define SER_LSR_TSREMPTY     0x40)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 520.68 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 513.121 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Modem status register bits \(Which signals are set?\)                */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 511.29 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 503.731 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Delta... bits indicate whether status of corresponding             */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 501.9 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 494.341 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* signals have changed since the last                                */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 492.51 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 484.951 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* read on modem status register                                      */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 483.12 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 475.561 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#define SER_MSR_DCTS 0x01                   /* Delta CTS \(CTS status\) */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 473.73 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 466.171 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#define SER_MSR_DDSR 0x02                   /* Delta DSR \(DSR status\) */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 464.34 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 456.781 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#define SER_MSR_DRI  0x04                     /* Delta RI \(RI status\) */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 454.95 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 447.391 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#define SER_MSR_DCD  0x08                     /* Delta CD \(CD status\) */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 445.56 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 438.001 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#define SER_MSR_CTS  0x10                        /* Clear To Send set */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 436.17 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 428.611 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#define SER_MSR_DSR  0x20                       /* Data Set Ready set */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 426.78 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 419.221 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#define SER_MSR_RI   0x40                       /* Ring Indicator set */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 417.39 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 409.831 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#define SER_MSR_CD   0x80                       /* Carrier Detect set */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 398.61 101.52 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 391.051 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#define NOSER    0)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 389.22 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 381.661 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#define INS8250  1                   /* National Semiconductor UART's */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 379.83 101.52 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 372.271 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#define NS16450  2)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 370.44 101.52 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 362.881 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#define NS16550A 3)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 361.05 101.52 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 353.491 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#define NS16C552 4)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 342.27 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 334.711 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#define SER_MAXBAUD 115200L                      /* Maximum baud rate */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 323.49 135.36 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 315.931 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#define SER_SUCCESS    0)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 314.1 163.56 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 306.541 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#define SER_ERRSIGNALS 0x0300)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 304.71 163.56 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 297.151 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#define SER_ERRTIMEOUT 0x0400)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 285.93 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 278.371 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                                                        /* Prototypes */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 276.54 236.88 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 268.981 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(INT  ser_UARTType        \( INT iSerPort \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 267.15 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 259.591 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(INT  ser_Init            \( INT iSerPort, LONG lBaudRate, BYTE bParams \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 257.76 310.2 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 250.201 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(VOID ser_FIFOLevel       \( INT iSerPort, BYTE bLevel \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 248.37 236.88 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 240.811 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(VOID ser_CLRIRQ          \( INT iSerPort \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 238.98 236.88 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 231.421 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(VOID ser_SETIRQ          \( INT iSerPort \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 229.59 236.88 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 222.031 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(INT  ser_IsDataAvailable \( INT iSerPort \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 220.2 242.52 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 212.641 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(INT  ser_IsWritingPossible\( INT iSerPort \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 210.81 338.4 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 203.251 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(INT  ser_IsModemStatusSet\( INT iSerPort, BYTE bTestStatus \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 201.42 338.4 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 193.861 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(VOID ser_SetModemControl \( INT iSerPort, BYTE bNewControl \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 192.03 377.88 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 184.471 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(INT  ser_WriteByte       \( INT iSerPort, BYTE bData, UINT uTimeOut,)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 182.64 321.48 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 175.081 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                          BYTE bSigMask, BYTE bSigVals \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 173.25 389.16 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 165.691 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(INT  ser_ReadByte        \( INT iSerPort, PBYTE lpData, UINT uTimeOut,)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 163.86 344.04 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 156.301 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                          BYTE   bSigMask, BYTE   bSigVals \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 154.47 360.96 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 146.911 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(INT  ser_WritePacket     \( INT iSerPort, PBYTE lpData, INT iLen,)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 145.08 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 137.521 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                          UINT uTimeOut, BYTE bSigMask, BYTE bSigVals \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 135.69 360.96 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 128.131 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(INT  ser_ReadPacket      \( INT iSerPort, PBYTE lpData, INT iLen,)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 126.3 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 118.741 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                          UINT uTimeOut, BYTE bSigMask, BYTE bSigVals \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 116.91 383.52 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 109.351 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(VOID \( _interrupt _FP *ser_SetIRQHandler\( INT iSerPort, INT iSerIRQ,)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 107.52 355.32 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 99.961 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                         VOID \( _interrupt _FP *lpHandler \) \(\),)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 98.13 355.32 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 90.571 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                                          BYTE bEnablers \) \)\(\);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 88.74 304.56 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 81.181 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(VOID ser_RestoreIRQHandler\( INT iSerPort, INT iSerIRQ,)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 79.35 383.52 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 71.791 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                            VOID \( _interrupt _FP *lpHandler \) \(\) \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 69.96 282 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 62.401 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(VOID ser_PrintError       \( PWINDOW pWin, INT e \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 60.57 321.48 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 53.011 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(VOID ser_PrintModemStatus \( PWINDOW pWin, INT iSerPort \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 51.18 321.48 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 43.621 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(VOID ser_PrintLineStatus  \( PWINDOW pWin, INT iSerPort \);)Tj
+ET
+endstream
+endobj
+12 0 obj
+<<
+/ProcSet [/PDF /Text]
+/ColorSpace <</DefaultRGB 1 0 R>>
+/Font <<
+/F2 7 0 R
+>>
+>>
+endobj
+14 0 obj
+<<
+/Filter /LZWDecode
+/Width 77
+/Height 99
+/BitsPerComponent 8
+/ColorSpace [/Indexed /DeviceRGB 255 2 0 R]
+/Length 293
+>>
+stream
+Äö8$ÑBaP∏d.àDbQ84>)åFb—ò‰vêH`±µdïØ&í…°*»$¢EíJ&Rôd“O4î¿Êr©|V{?åLgî
+$éãGÜFÈ∏%*ôKßSËıï©Uü’Î˙’nC]ØG¨Âé…A≥’≠45Æ%m∑D.M“EsªBoò=Ó˘FøŸp8,£0√‚11;ˆÅ«ﬂÚ7ÃùÁ+vÀ›37›ª;kœ⁄t6}ìKa”◊µ5Ω]c[U◊‘∂4˝ù3kP≈„76˝‹GoHﬂ‘˜∑.7ÉE„⁄∏±˛\+ìlÊÛ∫7Æú#üYÍﬂ{3Ó›7ªﬁÔµ˙Ûﬂs√‚Û˘n˛ügá’_ˆ˜˝Úùã„›˙«8Oóﬂ∂˝£(
+endstream
+endobj
+15 0 obj
+<<
+/Length 616
+>>
+stream
+1 g
+1 792 621.69 -804.54 re
+F
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 755.43 242.52 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 747.871 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(LONG ser_GetBaud          \( INT iSerPort \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 746.04 321.48 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 738.481 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(VOID ser_PrintCardSettings\( PWINDOW pWin, INT iSerPort \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 727.26 33.84 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 719.701 Tm
+0 Tr
+0 g
+0.001 Tc
+(#endif)Tj
+ET
+endstream
+endobj
+16 0 obj
+<<
+/ProcSet [/PDF /Text]
+/ColorSpace <</DefaultRGB 1 0 R>>
+/Font <<
+/F2 7 0 R
+>>
+>>
+endobj
+7 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F2
+/Encoding 17 0 R
+/BaseFont /Courier
+>>
+endobj
+17 0 obj
+<<
+/Type /Encoding
+/Differences [
+ 0/grave/acute/circumflex/tilde/macron/breve/dotaccent/dieresis
+/ring/cedilla/hungarumlaut/ogonek/caron/dotlessi/bullet/bullet
+/bullet/bullet/bullet/bullet/bullet/bullet/bullet/bullet
+/bullet/bullet/bullet/bullet/bullet/bullet/bullet/bullet
+ 39/quotesingle 96/grave 127/bullet/bullet/bullet/quotesinglbase/florin/quotedblbase
+/ellipsis/dagger/daggerdbl/circumflex/perthousand/Scaron/guilsinglleft/OE
+/bullet/bullet/bullet/bullet/quoteleft/quoteright/quotedblleft/quotedblright
+/bullet/endash/emdash/tilde/trademark/scaron/guilsinglright/oe
+/bullet/bullet/Ydieresis/space 164/currency 166/brokenbar 168/dieresis/copyright
+/ordfeminine 172/logicalnot/hyphen/registered/macron/degree/plusminus/twosuperior
+/threesuperior/acute/mu 183/periodcentered/cedilla/onesuperior/ordmasculine 188/onequarter
+/onehalf/threequarters 192/Agrave/Aacute/Acircumflex/Atilde/Adieresis/Aring
+/AE/Ccedilla/Egrave/Eacute/Ecircumflex/Edieresis/Igrave/Iacute
+/Icircumflex/Idieresis/Eth/Ntilde/Ograve/Oacute/Ocircumflex/Otilde
+/Odieresis/multiply/Oslash/Ugrave/Uacute/Ucircumflex/Udieresis/Yacute
+/Thorn/germandbls/agrave/aacute/acircumflex/atilde/adieresis/aring
+/ae/ccedilla/egrave/eacute/ecircumflex/edieresis/igrave/iacute
+/icircumflex/idieresis/eth/ntilde/ograve/oacute/ocircumflex/otilde
+/odieresis/divide/oslash/ugrave/uacute/ucircumflex/udieresis/yacute
+/thorn/ydieresis
+]
+>>
+endobj
+3 0 obj
+<<
+/Type /Page
+/Parent 8 0 R
+/Resources 6 0 R
+/Contents 5 0 R
+/Thumb 4 0 R
+>>
+endobj
+9 0 obj
+<<
+/Type /Page
+/Parent 8 0 R
+/Resources 12 0 R
+/Contents 11 0 R
+/Thumb 10 0 R
+>>
+endobj
+13 0 obj
+<<
+/Type /Page
+/Parent 8 0 R
+/Resources 16 0 R
+/Contents 15 0 R
+/Thumb 14 0 R
+>>
+endobj
+8 0 obj
+<<
+/Type /Pages
+/Kids [3 0 R 9 0 R 13 0 R ]
+/Count 3
+/MediaBox [0 0 612 792 ]
+>>
+endobj
+18 0 obj
+<<
+/Type /Catalog
+/Pages 8 0 R
+>>
+endobj
+19 0 obj
+<<
+/CreationDate (D:19960308145441)
+/Producer (Acrobat Distiller 2.0 for Windows)
+>>
+endobj
+xref
+0 20
+0000000000 65535 f
+0000000017 00000 n
+0000000182 00000 n
+0000035169 00000 n
+0000000736 00000 n
+0000001611 00000 n
+0000016203 00000 n
+0000033631 00000 n
+0000035482 00000 n
+0000035271 00000 n
+0000016311 00000 n
+0000017222 00000 n
+0000032279 00000 n
+0000035376 00000 n
+0000032388 00000 n
+0000032848 00000 n
+0000033522 00000 n
+0000033735 00000 n
+0000035586 00000 n
+0000035642 00000 n
+trailer
+<<
+/Size 20
+/Root 18 0 R
+/Info 19 0 R
+/ID [<084c5a30f1cc4a3dfdbaafa8deeea019><084c5a30f1cc4a3dfdbaafa8deeea019>]
+>>
+startxref
+35749
+%%EOF
+18 0 obj
+<< 
+/Type /Catalog 
+/Pages 8 0 R 
+/Outlines 20 0 R 
+/OpenAction [ 3 0 R /FitBH -32768 ] 
+>> 
+endobj
+19 0 obj
+<< 
+/CreationDate (D:19960308145441)
+/Producer (Acrobat Distiller 2.0 for Windows)
+/ModDate (D:19960308172933)
+>> 
+endobj
+20 0 obj
+<< 
+/Count 0 
+/Type /Outlines 
+>> 
+endobj
+xref
+0 1 
+0000000000 65535 f
+18 3 
+0000036317 00000 n
+0000036434 00000 n
+0000036572 00000 n
+trailer
+<<
+/Size 21
+/Info 19 0 R 
+/Root 18 0 R 
+/Prev 35749 
+/ID[<084c5a30f1cc4a3dfdbaafa8deeea019><4c70e9d02a9593da46f7e1dfa5448e8f>]
+>>
+startxref
+36629
+%%EOF

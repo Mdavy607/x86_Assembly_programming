@@ -1,0 +1,106 @@
+//Microsoft Visual C++ generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_DIALOG DIALOG DISCARDABLE  0, 0, 162, 121
+STYLE DS_MODALFRAME | WS_POPUP | WS_VISIBLE | WS_CAPTION | WS_SYSMENU
+CAPTION "Registry Load/Save"
+FONT 8, "MS Sans Serif"
+BEGIN
+    LTEXT           "&Text:",IDC_STATIC,5,5,17,8
+    EDITTEXT        IDC_EDIT,35,5,115,12,ES_AUTOHSCROLL
+    LTEXT           "&DropList:",IDC_STATIC,5,30,29,8
+    COMBOBOX        IDC_DROPLIST,35,25,115,35,CBS_DROPDOWNLIST | CBS_SORT | 
+                    WS_VSCROLL | WS_TABSTOP
+    CONTROL         "&Check Box",IDC_CHECK,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,85,50,50,10
+    GROUPBOX        "&Radio",IDC_STATIC,5,45,65,45,WS_GROUP
+    CONTROL         "Option1",IDC_OPTION1,"Button",BS_AUTORADIOBUTTON | 
+                    WS_TABSTOP,10,55,50,10
+    CONTROL         "Option3",IDC_OPTION3,"Button",BS_AUTORADIOBUTTON,10,75,
+                    50,10
+    PUSHBUTTON      "Cancel",IDCANCEL,105,100,50,14,WS_GROUP
+    DEFPUSHBUTTON   "OK",IDOK,50,100,50,14
+    CONTROL         "Binary Save",IDC_BINARYSAVE,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,85,70,70,10
+    CONTROL         "AutoRun",IDC_AUTORUN,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,85,80,65,10
+    CONTROL         "Option2",IDC_OPTION2,"Button",BS_AUTORADIOBUTTON,10,65,
+                    50,10
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog Info
+//
+
+IDD_DIALOG DLGINIT
+BEGIN
+    1005, 0x403, 10, 0
+0x6945, 0x746e, 0x6172, 0x2067, 0x0031, 
+    1005, 0x403, 10, 0
+0x6945, 0x746e, 0x6172, 0x2067, 0x0032, 
+    1005, 0x403, 10, 0
+0x6945, 0x746e, 0x6172, 0x2067, 0x0033, 
+    1005, 0x403, 10, 0
+0x6945, 0x746e, 0x6172, 0x2067, 0x0034, 
+    1005, 0x403, 10, 0
+0x6945, 0x746e, 0x6172, 0x2067, 0x0035, 
+    0
+END
+
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "\r\n"
+    "\0"
+END
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // APSTUDIO_INVOKED
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+

@@ -1,0 +1,2083 @@
+%PDF-1.1
+%‚„œ”
+1 0 obj
+[/CalRGB
+<<
+/WhitePoint [0.9505 1 1.089]
+/Gamma [1.8 1.8 1.8]
+/Matrix [0.4497 0.2446 0.02518 0.3163 0.672 0.1412 0.1845 0.08334 0.9227]
+>>
+]
+endobj
+2 0 obj
+<<
+/Filter [/ASCII85Decode /LZWDecode ]
+/Length 459
+>>
+stream
+J,g]g+e/h_!_gCtO=0f)$P%cIi8Zdfc5&3j_8$7g.@L`YKUJNGBP\poR=_;Dl'P(T
+(7Boo^^S:71(MN]ZQX/+Cbu.lK"p74pe1T%s.DY%&\1TdJhr54.M9au6>79n6`Q:4
+PbLSZTLEE(8E@'*1mg_*eTnN*;*'V3+gm-EEetX%;Bo$ur2ss*N`.-!.kG_q6GDD'
+dKoL!8Ka#EV,@V!\j8ZFbp6EE<9cn=N6j<M8Q?[#7"dq'1>0nf;(&;QU6bUD')c@\
+9-d\DA=cZ0Q>gIM$$;cd2O@&a;X,Nn_a<?V-PVE%?Sf]idH6WRZqHGq]Zm<uCi"]?
+Stg(<gV-H9NB<SA\T=sN)Il%(BDIak7/H&mV!kmDUo4X;8;]V>P(]I1aRc(K1^ue>
+gF/(+GaKo$qneLWDrQ#;5\S(\$q'LM9bYJX9N;hHO_e;>`Y"/'J:I~>
+endstream
+endobj
+4 0 obj
+<<
+/Filter /LZWDecode
+/Width 77
+/Height 99
+/BitsPerComponent 8
+/ColorSpace [/Indexed /DeviceRGB 255 2 0 R]
+/Length 592
+>>
+stream
+Ä5‡P%c^ÉBa8d2ÖBa±8§VÅãFcQ(‹v=åG‰R9$ZC%îJc“x$eY/ó¡¶T¬e1ïI§pyƒJ!Ç«'1Idzc<õQÁêIÌâN®S•ì8§ŒëA® ™uj÷≥Q¢–i±:≈~sE≥Zc6à˝ñ’$∂FÊ÷˘E∆5M±›-w´‰6Ì}≥IÎñK5∫á¿VP4∏Ê+\√bqx…meâä‰ÏôÆ2ÁΩf•6ÎV˚ãÀ 4≥\u´ò©csöjéŒÎ∞–ÁÈ4¨ÓÚ©ò◊Ó+[iVâáπÏ´ª‹Ï∑ègÁ…4ú∫ˇÖu›NÈì~é+ØÆŸk{∂ﬁØ~”»ﬁ}=πæ√≠Êë{˛∏∂∑i™È˛}Íeãvá7NKÑ˘?h”4≤©Mõ~ﬂA/≥†–2Ì¸
+ì<PÑ&¢(.ï√.t6é¥Oƒ>ç¿ë¡;èw@qSˇ≈p,K"ÎRé™ä∫ó	<±dqAÃ$ÓµoºÛ∆â,g0J¬¨ü√+ƒs01rë)1Éπ.í\L…π,Û™Ó£ﬁFÎíqÀG/EPÛÚ∑Œ¸Î™lj?,‹·ø”JÔ5À0lÈ»ë[ç*,J·GMÓSÿ°(+ø9Rs˝?Øìº/OBmC	SÙÉ„9Ã¨‹≈(øL""˙Ãî„Ê ÓeI.‘»¸ÔYIÃA_D]ÄêXp5äΩΩí+»Ì≈1∆4õ·PFV:uk)ˆ¬&‘:oÃÇÁ'¥≥¡m/’µhKu„ÈrD˜b+  
+endstream
+endobj
+5 0 obj
+<<
+/Length 9391
+>>
+stream
+1 g
+0 792 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 784.813 Tm
+0 Tr
+0 g
+0 Tc
+(;*********************************************************************;)Tj
+ET
+1 g
+0 782.984 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 775.797 Tm
+0 g
+0 Tw
+(;*                        P L I N K P A . A S M                      *;)Tj
+ET
+1 g
+0 773.968 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 766.781 Tm
+0 g
+(;*-------------------------------------------------------------------*;)Tj
+ET
+1 g
+0 764.952 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 757.765 Tm
+0 g
+(;*    Task           : Assembly language module for PLINKP program.  *;)Tj
+ET
+1 g
+0 755.936 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 748.749 Tm
+0 g
+(;*                     This module contains an interrupt handler,    *;)Tj
+ET
+1 g
+0 746.92 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 739.733 Tm
+0 g
+(;*                     as well as routines for fast port access.     *;)Tj
+ET
+1 g
+0 737.904 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 730.717 Tm
+0 g
+(;*-------------------------------------------------------------------*;)Tj
+ET
+1 g
+0 728.888 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 721.701 Tm
+0 g
+(;*    Author         : Michael Tischer                               *;)Tj
+ET
+1 g
+0 719.872 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 712.685 Tm
+0 g
+(;*    Developed on   : 10/10/91                                      *;)Tj
+ET
+1 g
+0 710.857 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 703.669 Tm
+0 g
+(;*    Last update    : 01/30/92                                      *;)Tj
+ET
+1 g
+0 701.841 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 694.653 Tm
+0 g
+(;*-------------------------------------------------------------------*;)Tj
+ET
+1 g
+0 692.825 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 685.637 Tm
+0 g
+(;*    Assembly       : TASM PLINKPA                                  *;)Tj
+ET
+1 g
+0 683.809 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 676.621 Tm
+0 g
+(;*                     ... Link to PLINKP                            *;)Tj
+ET
+1 g
+0 674.793 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 667.605 Tm
+0 g
+(;*********************************************************************;)Tj
+ET
+1 g
+0 656.761 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 649.574 Tm
+0 g
+(;== Constants =========================================================)Tj
+ET
+1 g
+0 638.729 259.251 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 631.542 Tm
+0 g
+(KB_PORT   = 60h                   ;Keyboard port)Tj
+ET
+1 g
+0 629.713 351.069 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 622.526 Tm
+0 g
+(INT_CTR   = 20h                   ;Interrupt controller port     )Tj
+ET
+1 g
+0 620.697 340.267 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 613.51 Tm
+0 g
+(EOI       = 20h                   ;End of Interrupt instruction)Tj
+ET
+1 g
+0 611.681 297.059 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 604.494 Tm
+0 g
+(ESCAPE    = 1                     ;Scan code for Escape)Tj
+ET
+1 g
+0 593.649 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 586.462 Tm
+0 g
+(;== Data ==============================================================)Tj
+ET
+1 g
+0 575.617 286.256 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 568.43 Tm
+0 g
+(DATA   segment word public        ;Turbo data segment)Tj
+ET
+1 g
+0 557.585 340.267 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 550.398 Tm
+0 g
+(extrn      InpPort                ;Input port as Turbo variable)Tj
+ET
+1 g
+0 548.569 345.668 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 541.382 Tm
+0 g
+(extrn      OutPort                ;Output port as Turbo variable)Tj
+ET
+1 g
+0 530.538 275.454 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 523.35 Tm
+0 g
+(DATA   ends                       ;End data segment)Tj
+ET
+1 g
+0 512.506 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 505.318 Tm
+0 g
+(;== Program ===========================================================)Tj
+ET
+1 g
+0 494.474 286.256 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 487.286 Tm
+0 g
+(CODE       segment byte public    ;Turbo CODE segment)Tj
+ET
+1 g
+0 476.442 313.262 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 469.255 Tm
+0 g
+(           assume cs:CODE, ds:DATA, es:nothing, ss:nothing)Tj
+ET
+1 g
+0 458.41 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 451.223 Tm
+0 g
+(;-- Public declarations of internal functions -------------------------)Tj
+ET
+1 g
+0 440.378 351.069 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 433.191 Tm
+0 g
+(public     intr_install           ;Allows call from Turbo program)Tj
+ET
+1 g
+0 431.362 118.823 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 424.175 Tm
+0 g
+(public     intr_remove)Tj
+ET
+1 g
+0 422.346 124.224 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 415.159 Tm
+0 g
+(public     escapedirect)Tj
+ET
+1 g
+0 413.33 81.016 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 406.143 Tm
+0 g
+(public     getb)Tj
+ET
+1 g
+0 404.314 81.016 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 397.127 Tm
+0 g
+(public     putb)Tj
+ET
+1 g
+0 386.282 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 379.095 Tm
+0 g
+(;-- Variables for interrupt handler -----------------------------------)Tj
+ET
+1 g
+0 377.266 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 370.079 Tm
+0 g
+(;-- \(accessible from code segment only\) -------------------------------)Tj
+ET
+1 g
+0 359.234 351.069 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 352.047 Tm
+0 g
+(key_ptr    dd 0                   ;Pointer to variable for ESCAPE)Tj
+ET
+1 g
+0 350.219 334.866 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 343.031 Tm
+0 g
+(tout_ptr   dd 0                   ;Pointer to time out counter)Tj
+ET
+1 g
+0 341.203 340.267 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 334.015 Tm
+0 g
+(escdirect  db 0                   ;No time out occurs on escape)Tj
+ET
+1 g
+0 323.171 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 315.983 Tm
+0 g
+(;-- The following variables refer to the old interrupt handler       --)Tj
+ET
+1 g
+0 314.155 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 306.967 Tm
+0 g
+(;-- addresses, which are replaced by the new interrupt handler       --)Tj
+ET
+1 g
+0 296.123 313.262 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 288.936 Tm
+0 g
+(int9_ptr   equ this dword         ;Old interrupt vector 9H)Tj
+ET
+1 g
+0 287.107 345.668 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 279.92 Tm
+0 g
+(int9_ofs   dw 0                   ;Offset address of old handler)Tj
+ET
+1 g
+0 278.091 351.069 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 270.904 Tm
+0 g
+(int9_seg   dw 0                   ;Segment address of old handler)Tj
+ET
+1 g
+0 260.059 318.663 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 252.872 Tm
+0 g
+(int1C_ptr  equ this dword         ;Old interrupt vector 1CH)Tj
+ET
+1 g
+0 251.043 345.668 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 243.856 Tm
+0 g
+(int1C_ofs  dw 0                   ;Offset address of old handler)Tj
+ET
+1 g
+0 242.027 351.069 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 234.84 Tm
+0 g
+(int1C_seg  dw 0                   ;Segment address of old handler)Tj
+ET
+1 g
+0 223.995 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 216.808 Tm
+0 g
+(;----------------------------------------------------------------------)Tj
+ET
+1 g
+0 214.979 232.246 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 207.792 Tm
+0 g
+(;-- GETB : Reads a byte from the input port)Tj
+ET
+1 g
+0 205.963 178.235 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 198.776 Tm
+0 g
+(;-- Call from Turbo: getb : BYTE;)Tj
+ET
+1 g
+0 187.931 102.62 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 180.744 Tm
+0 g
+(getb      proc near)Tj
+ET
+1 g
+0 169.9 313.262 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 162.712 Tm
+0 g
+(          mov  dx,InpPort         ;Move port address to DX)Tj
+ET
+1 g
+0 160.884 286.256 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 153.696 Tm
+0 g
+(          in   al,dx              ;Read from port    )Tj
+ET
+1 g
+0 151.868 259.251 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 144.68 Tm
+0 g
+(          and  al,0F8h            ;Mask bits 0-2)Tj
+ET
+1 g
+0 133.836 367.272 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 126.649 Tm
+0 g
+(          ret                     ;Return - result of function in AL)Tj
+ET
+1 g
+0 115.804 75.615 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 108.617 Tm
+0 g
+(getb      endp)Tj
+ET
+1 g
+0 97.772 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 90.585 Tm
+0 g
+(;----------------------------------------------------------------------)Tj
+ET
+1 g
+0 88.756 232.246 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 81.569 Tm
+0 g
+(;-- PUTB : Writes a byte to the output port)Tj
+ET
+1 g
+0 79.74 226.845 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 72.553 Tm
+0 g
+(;-- Call from Turbo: putb\( TpVar : BYTE \);)Tj
+ET
+1 g
+0 61.708 108.021 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 54.521 Tm
+0 g
+(putb       proc near)Tj
+ET
+1 g
+0 43.676 329.465 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 36.489 Tm
+0 g
+(TpVar      equ byte ptr [bp+4]    ;Variable passed from Turbo)Tj
+ET
+1 g
+0 25.644 329.465 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 18.457 Tm
+0 g
+(           push bp                ;Enable access to arguments)Tj
+ET
+endstream
+endobj
+6 0 obj
+<<
+/ProcSet [/PDF /Text]
+/ColorSpace <</DefaultRGB 1 0 R>>
+/Font <<
+/F2 7 0 R
+>>
+>>
+endobj
+10 0 obj
+<<
+/Filter /LZWDecode
+/Width 77
+/Height 99
+/BitsPerComponent 8
+/ColorSpace [/Indexed /DeviceRGB 255 2 0 R]
+/Length 627
+>>
+stream
+Ä5‡P8≤ÇBaP∏d6@√‚Q8§V!ÉC —ò¥v'Ö∆dQ»LéIîBd©"CìµÊ2ò§ÆK.Ü´#ìπ§“m=†P`s¯,∂:§L¶S
+Vâ8£“& ï6O´Vf≥©dŒµ_¨WÏPªéÕï◊)sJıûáÆ\n®<nÈr∑C-4Zú"´K§…Ø∂ªÁCµUp6‹<◊Ü@”%8õıÆÌc»„"Tl|+3lºgeW˙ÖF˘jŒƒsUlÛ-s’«s:ã§Nßr∏‚v2çúìi9‹i1∂]g7øn¯∂é^bs⁄Ûi˘Me+/¢¨kt‹´7gØGÎ\˙6Ó'6Se‹‚ØæúÁÀÊèvnæô~ÌÍÁHcQÏÊ˛ö˘2œZn§∏Ø{‡ã@–;˝:œ¢ªæÏ„7/≥Æø¿PÇµ B™ì%8K<"OCn‡¬ÃN¸ƒé3°!Ó‚|˝ºp§>‘®*3\·∆å¢fˆE,Ñz™%ëL:ˇCqjÖ0
+ºíb™D/thÇ7qÙy2Ò˚Ì∆´G%/S"Ä‚@ëTæÛLs2TóªÛÉ	* 0§¬”º1ìˇŒÛ4€7-Ë§ÙÏOê$ªæÛÍ≥&4™*\ﬂ.ÆÏ§@43?–ºôK.£ÿÍLT+,B¸Å$Œ—ç¿«À„WUıMa@»¥T¸˙÷“m+V÷¨€INHUöú›Jôc#ˆEíÒPpRˆ◊“+Ωô\“I√˚U÷ˆR! 7V51@[ÙÌM^$≥ãÎŸ±ù¥´≈ıu7;∑Ì◊PŒ‘MÀ‘ì§˜zﬁK‰Ò.ÿ
+¥8∆A’-/u›òB+  
+endstream
+endobj
+11 0 obj
+<<
+/Length 9262
+>>
+stream
+1 g
+0 792 118.823 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 784.813 Tm
+0 Tr
+0 g
+0 Tc
+0 Tw
+(           mov  bp, sp)Tj
+ET
+1 g
+0 773.968 275.454 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 766.781 Tm
+0 g
+(           mov  al, TpVar         ;Move TpVar to al)Tj
+ET
+1 g
+0 764.952 286.256 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 757.765 Tm
+0 g
+(           mov  dx, OutPort       ;Pass OutPort to DX)Tj
+ET
+1 g
+0 755.936 286.256 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 748.749 Tm
+0 g
+(           out  dx, al            ;Pass value to port)Tj
+ET
+1 g
+0 737.904 291.657 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 730.717 Tm
+0 g
+(           pop  bp                ;Restore BP register)Tj
+ET
+1 g
+0 728.888 318.663 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 721.701 Tm
+0 g
+(           ret  2                 ;Release stack and return)Tj
+ET
+1 g
+0 710.857 81.016 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 703.669 Tm
+0 g
+(putb       endp)Tj
+ET
+1 g
+0 692.825 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 685.637 Tm
+0 g
+(;----------------------------------------------------------------------)Tj
+ET
+1 g
+0 683.809 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 676.621 Tm
+0 g
+(;-- INTR_INSTALL: Installs the interrupt handler                    ---)Tj
+ET
+1 g
+0 674.793 378.074 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 667.605 Tm
+0 g
+(;-- Call from Turbo: intr_install\( escape_flag, timeout_count : ptr \);)Tj
+ET
+1 g
+0 656.761 124.224 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 649.574 Tm
+0 g
+(intr_install  proc near)Tj
+ET
+1 g
+0 638.729 345.668 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 631.542 Tm
+0 g
+(sframe0    struc                  ;Access structure on the stack)Tj
+ET
+1 g
+0 629.713 226.845 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 622.526 Tm
+0 g
+(bp0        dw ?                   ;Sets BP)Tj
+ET
+1 g
+0 620.697 264.652 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 613.51 Tm
+0 g
+(ret_adr0   dw ?                   ;Return address)Tj
+ET
+1 g
+0 611.681 378.074 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 604.494 Tm
+0 g
+(toptr      dd ?                   ;FAR pointer to the time out counter)Tj
+ET
+1 g
+0 602.665 351.069 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 595.478 Tm
+0 g
+(escptr     dd ?                   ;FAR pointer to the ESCAPE flag)Tj
+ET
+1 g
+0 593.649 275.454 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 586.462 Tm
+0 g
+(sframe0    ends                   ;End of structure)Tj
+ET
+1 g
+0 575.617 145.829 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 568.43 Tm
+0 g
+(frame      equ [ bp - bp0 ])Tj
+ET
+1 g
+0 557.585 307.861 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 550.398 Tm
+0 g
+(           push bp                ;Push BP onto the stack)Tj
+ET
+1 g
+0 548.569 259.251 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 541.382 Tm
+0 g
+(           mov  bp,sp             ;Move SP to BP)Tj
+ET
+1 g
+0 539.553 307.861 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 532.366 Tm
+0 g
+(           push es                ;Push ES onto the stack)Tj
+ET
+1 g
+0 521.522 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 514.334 Tm
+0 g
+(           ;-- Get arguments from stack and process them --------------)Tj
+ET
+1 g
+0 503.49 356.47 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 496.302 Tm
+0 g
+(           les  si,frame.escptr       ;Load pointer to ESCAPE flag)Tj
+ET
+1 g
+0 494.474 367.272 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 487.286 Tm
+0 g
+(           mov  word ptr key_ptr,si   ;and place in the CODE segment)Tj
+ET
+1 g
+0 485.458 259.251 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 478.271 Tm
+0 g
+(           mov  word ptr key_ptr+2,es ;variables)Tj
+ET
+1 g
+0 467.426 345.668 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 460.239 Tm
+0 g
+(           les  si,frame.toptr         ;Load pointer to time out)Tj
+ET
+1 g
+0 458.41 372.673 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 451.223 Tm
+0 g
+(           mov  word ptr tout_ptr,si   ;counter and place in the CODE)Tj
+ET
+1 g
+0 449.394 307.861 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 442.207 Tm
+0 g
+(           mov  word ptr tout_ptr+2,es ;segment variables)Tj
+ET
+1 g
+0 431.362 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 424.175 Tm
+0 g
+(           ;-- Get addresses of the replacement interrupt handler -----)Tj
+ET
+1 g
+0 413.33 313.262 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 406.143 Tm
+0 g
+(           mov  ax,3509h          ;Get interrupt vector 9H)Tj
+ET
+1 g
+0 404.314 286.256 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 397.127 Tm
+0 g
+(           int  21h               ;Call DOS interrupt)Tj
+ET
+1 g
+0 395.298 313.262 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 388.111 Tm
+0 g
+(           mov  int9_ofs,bx       ;Place handler addresses)Tj
+ET
+1 g
+0 386.282 329.465 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 379.095 Tm
+0 g
+(           mov  int9_seg,es       ;in corresponding variables)Tj
+ET
+1 g
+0 368.25 318.663 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 361.063 Tm
+0 g
+(           mov  ax,351Ch          ;Get interrupt vector 1CH)Tj
+ET
+1 g
+0 359.234 286.256 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 352.047 Tm
+0 g
+(           int  21h               ;Call DOS interrupt)Tj
+ET
+1 g
+0 350.219 313.262 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 343.031 Tm
+0 g
+(           mov  int1C_ofs,bx      ;Place handler addresses)Tj
+ET
+1 g
+0 341.203 329.465 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 334.015 Tm
+0 g
+(           mov  int1C_seg,es      ;in corresponding variables)Tj
+ET
+1 g
+0 323.171 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 315.983 Tm
+0 g
+(           ;-- Install new interrupt handler --------------------------)Tj
+ET
+1 g
+0 305.139 280.855 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 297.952 Tm
+0 g
+(           push ds                ;Mark data segment)Tj
+ET
+1 g
+0 296.123 264.652 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 288.936 Tm
+0 g
+(           mov  ax,cs             ;Place DS on CS)Tj
+ET
+1 g
+0 287.107 113.422 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 279.92 Tm
+0 g
+(           mov  ds,ax)Tj
+ET
+1 g
+0 269.075 334.866 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 261.888 Tm
+0 g
+(           mov  ax,2509h          ;Func. no.: Set interrupt 9H)Tj
+ET
+1 g
+0 260.059 372.673 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 252.872 Tm
+0 g
+(           mov  dx,offset int09   ;DS:DX receives the handler address)Tj
+ET
+1 g
+0 251.043 286.256 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 243.856 Tm
+0 g
+(           int  21h               ;Call DOS interrupt)Tj
+ET
+1 g
+0 233.011 340.267 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 225.824 Tm
+0 g
+(           mov  ax,251Ch          ;Func. no.: Set interrupt 1CH)Tj
+ET
+1 g
+0 223.995 372.673 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 216.808 Tm
+0 g
+(           mov  dx,offset int1C   ;DS:DX receives the handler address)Tj
+ET
+1 g
+0 214.979 286.256 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 207.792 Tm
+0 g
+(           int  21h               ;Call DOS interrupt)Tj
+ET
+1 g
+0 196.947 280.855 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 189.76 Tm
+0 g
+(           pop  ds                ;Pop DS from stack)Tj
+ET
+1 g
+0 187.931 97.219 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 180.744 Tm
+0 g
+(           pop  es)Tj
+ET
+1 g
+0 178.915 280.855 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 171.728 Tm
+0 g
+(           pop  bp                ;Pop BP from stack)Tj
+ET
+1 g
+0 169.9 275.454 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 162.712 Tm
+0 g
+(           ret  8                 ;Return to caller)Tj
+ET
+1 g
+0 151.868 91.818 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 144.68 Tm
+0 g
+(intr_install endp)Tj
+ET
+1 g
+0 133.836 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 126.649 Tm
+0 g
+(;----------------------------------------------------------------------)Tj
+ET
+1 g
+0 124.82 253.85 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 117.633 Tm
+0 g
+(;-- INTR_REMOVE: Disables the interrupt handler)Tj
+ET
+1 g
+0 115.804 178.235 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 108.617 Tm
+0 g
+(;-- Call from Turbo: intr_remove;)Tj
+ET
+1 g
+0 97.772 113.422 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 90.585 Tm
+0 g
+(intr_remove proc near)Tj
+ET
+1 g
+0 79.74 286.256 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 72.553 Tm
+0 g
+(           cli                    ;Disable interrupts)Tj
+ET
+1 g
+0 70.724 286.256 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 63.537 Tm
+0 g
+(           push ds                ;Push DS onto stack)Tj
+ET
+1 g
+0 52.692 345.668 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 45.505 Tm
+0 g
+(           mov  ax,2509h          ;Func. no.: Set INT 9H handler)Tj
+ET
+1 g
+0 43.676 351.069 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 36.489 Tm
+0 g
+(           mov  ds,int9_seg       ;Segment address of old handler)Tj
+ET
+1 g
+0 34.66 345.668 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 27.473 Tm
+0 g
+(           mov  dx,int9_ofs       ;Offset address of old handler)Tj
+ET
+1 g
+0 25.644 307.861 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 18.457 Tm
+0 g
+(           int  21h               ;Re-install old handler)Tj
+ET
+endstream
+endobj
+12 0 obj
+<<
+/ProcSet [/PDF /Text]
+/ColorSpace <</DefaultRGB 1 0 R>>
+/Font <<
+/F2 7 0 R
+>>
+>>
+endobj
+14 0 obj
+<<
+/Filter /LZWDecode
+/Width 77
+/Height 99
+/BitsPerComponent 8
+/ColorSpace [/Indexed /DeviceRGB 255 2 0 R]
+/Length 578
+>>
+stream
+Ä5‡P8$ÑBaP∏R¨ÅD"P¯É^*¨â≈¢—à¨2=áA‚Ò®Ã9#é¿‰Ò˘dCîI%1∏ºNQñŒeY21†DhQ©Ã≤w&ñMeT-5ØGßTjPäÖg0ìŒ'9’N+¨’Îêö≠éÕE≤ÿ°ˆª<~Àm∏BÌ˜§ÇÎwπ^/P{ùÓ„/∞Õk3HÌ~#_üﬁØ≥,M˙õÄ√ƒ±¶∑É∫bÒ÷d™ëõ©f¥=é£ù¶PÁÿŸÂ=cŒ’ı˙›û;cD‘¬∞rΩ6«/µ»„4–-ÙßY	≠e∑º;ºák¿Ê@ÙΩoO©nän9iÔCalí≈0ﬁ˜[Ø¥–±NUásÕaªUâµèpÛy·ø´?ßÊ˛,ãfÔ4ä„‹≠@ê, Æ8¨¨ÙAT"ß2€[≥O$&¸¬n$;
+<I3
+ﬁ9OSÓ¸CÏzT…9,ƒ7≠
+‹Vˇ≈0‰;EÈU)Q:æ√L¸h¢A+D`Æ«Iìƒ…πèÛ$‰DL:ñΩ«åú¬I)‰I*-íú≥≠r*=*√;™Ö∞≤˘2Aj´í›<n‰v¯>ìTrò=Sú•E—˚‚˜µÃL≈<c≥%H+¨Ø4HNŸ QÛ]>«tKPo‹íı∂Lç≈L 2ƒûªqm?EPµ
+üULud!M∆Q’LÃÙ›YHøSuI%≤ï§Të8s,Uu4÷WrÏÛ_H’¥ı=ƒ—ıãc*ñ§`X’√Œ¿S	Ω•m⁄÷≠¬É
+»
+endstream
+endobj
+15 0 obj
+<<
+/Length 8594
+>>
+stream
+1 g
+0 782.984 351.069 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 775.797 Tm
+0 Tr
+0 g
+0 Tc
+0 Tw
+(           mov  ax,251Ch          ;Func. no.: Set INT 1CH handler)Tj
+ET
+1 g
+0 773.968 351.069 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 766.781 Tm
+0 g
+(           mov  ds,int1C_seg      ;Segment address of old handler)Tj
+ET
+1 g
+0 764.952 345.668 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 757.765 Tm
+0 g
+(           mov  dx,int1C_ofs      ;Offset address of old handler)Tj
+ET
+1 g
+0 755.936 307.861 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 748.749 Tm
+0 g
+(           int  21h               ;Re-install old handler)Tj
+ET
+1 g
+0 737.904 280.855 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 730.717 Tm
+0 g
+(           pop  ds                ;Pop DS from stack)Tj
+ET
+1 g
+0 728.888 297.059 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 721.701 Tm
+0 g
+(           sti                    ;Re-enable interrupts)Tj
+ET
+1 g
+0 710.857 275.454 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 703.669 Tm
+0 g
+(           ret                    ;Return to caller)Tj
+ET
+1 g
+0 692.825 275.454 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 685.637 Tm
+0 g
+(intr_remove endp                  ;End of procedure)Tj
+ET
+1 g
+0 674.793 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 667.605 Tm
+0 g
+(;----------------------------------------------------------------------)Tj
+ET
+1 g
+0 665.777 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 658.589 Tm
+0 g
+(;-- Escapedirect: Determines whether a time out should occur on -------)Tj
+ET
+1 g
+0 656.761 167.433 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 649.574 Tm
+0 g
+(;--               an escape    )Tj
+ET
+1 g
+0 647.745 367.272 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 640.558 Tm
+0 g
+(;-- Call from Turbo: procedure Escapedirect\( Disconnect : boolean \);)Tj
+ET
+1 g
+0 629.713 118.823 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 622.526 Tm
+0 g
+(Escapedirect proc near)Tj
+ET
+1 g
+0 611.681 345.668 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 604.494 Tm
+0 g
+(sframe1    struc                  ;Access structure on the stack)Tj
+ET
+1 g
+0 602.665 221.444 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 595.478 Tm
+0 g
+(bp1        dw ?                   ;Set BP)Tj
+ET
+1 g
+0 593.649 264.652 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 586.462 Tm
+0 g
+(ret_adr1   dw ?                   ;Return address)Tj
+ET
+1 g
+0 584.633 259.251 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 577.446 Tm
+0 g
+(escflag    dw ?                   ;TRUE or FALSE)Tj
+ET
+1 g
+0 575.617 275.454 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 568.43 Tm
+0 g
+(sframe1    ends                   ;End of structure)Tj
+ET
+1 g
+0 557.585 145.829 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 550.398 Tm
+0 g
+(frame      equ [ bp - bp1 ])Tj
+ET
+1 g
+0 539.553 307.861 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 532.366 Tm
+0 g
+(           push bp                ;Push BP onto the stack)Tj
+ET
+1 g
+0 530.538 280.855 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 523.35 Tm
+0 g
+(           mov  bp,sp             ;Transfer SP to BP)Tj
+ET
+1 g
+0 512.506 302.46 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 505.318 Tm
+0 g
+(           mov  al,byte ptr frame.escflag ;Load flag and)Tj
+ET
+1 g
+0 503.49 340.267 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 496.302 Tm
+0 g
+(           mov  escdirect,al              ;place in CS variable)Tj
+ET
+1 g
+0 485.458 97.219 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 478.271 Tm
+0 g
+(           pop  bp)Tj
+ET
+1 g
+0 476.442 307.861 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 469.255 Tm
+0 g
+(           ret  2                  ;Return to caller, pop)Tj
+ET
+1 g
+0 467.426 302.46 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 460.239 Tm
+0 g
+(                                   ;arguments from stack)Tj
+ET
+1 g
+0 449.394 91.818 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 442.207 Tm
+0 g
+(Escapedirect endp)Tj
+ET
+1 g
+0 431.362 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 424.175 Tm
+0 g
+(;----------------------------------------------------------------------)Tj
+ET
+1 g
+0 422.346 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 415.159 Tm
+0 g
+(;-- New interrupt handler follows -------------------------------------)Tj
+ET
+1 g
+0 413.33 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 406.143 Tm
+0 g
+(;----------------------------------------------------------------------)Tj
+ET
+1 g
+0 395.298 329.465 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 388.111 Tm
+0 g
+(           assume CS:CODE, DS:nothing, ES:nothing, SS:nothing)Tj
+ET
+1 g
+0 377.266 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 370.079 Tm
+0 g
+(;-- New interrupt 9H handler ------------------------------------------)Tj
+ET
+1 g
+0 359.234 102.62 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 352.047 Tm
+0 g
+(int09      proc far)Tj
+ET
+1 g
+0 341.203 286.256 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 334.015 Tm
+0 g
+(           push ax                ;Push AX onto stack)Tj
+ET
+1 g
+0 332.187 361.871 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 324.999 Tm
+0 g
+(           in   al,KB_PORT        ;Get scan code from keyboard port)Tj
+ET
+1 g
+0 314.155 259.251 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 306.967 Tm
+0 g
+(           cmp  al,128            ;Release code?)Tj
+ET
+1 g
+0 305.139 318.663 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 297.952 Tm
+0 g
+(           jae  i9_end            ;Yes --> Don't test first)Tj
+ET
+1 g
+0 287.107 297.059 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 279.92 Tm
+0 g
+(           cmp  al,ESCAPE         ;No --> Is it ESCAPE?)Tj
+ET
+1 g
+0 278.091 361.871 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 270.904 Tm
+0 g
+(           jne  i9_end            ;No --> No, revert to old handler)Tj
+ET
+1 g
+0 260.059 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 252.872 Tm
+0 g
+(           ;-- User presses <Esc> -------------------------------------)Tj
+ET
+1 g
+0 242.027 324.064 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 234.84 Tm
+0 g
+(           push ds                ;Push DS and SI onto stack)Tj
+ET
+1 g
+0 233.011 97.219 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 225.824 Tm
+0 g
+(           push si)Tj
+ET
+1 g
+0 223.995 307.861 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 216.808 Tm
+0 g
+(           lds  si,key_ptr        ;Load pointer to ESCAPE)Tj
+ET
+1 g
+0 214.979 297.059 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 207.792 Tm
+0 g
+(           mov  word ptr [si],1   ;Set ESCAPE flag to 1)Tj
+ET
+1 g
+0 205.963 297.059 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 198.776 Tm
+0 g
+(           cmp  escdirect,0       ;Clear time out flag?)Tj
+ET
+1 g
+0 196.947 253.85 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 189.76 Tm
+0 g
+(           je   i9_1              ;No ---> I9_1)Tj
+ET
+1 g
+0 178.915 372.673 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 171.728 Tm
+0 g
+(           lds  si,tout_ptr       ;Yes --> Load time out flag counter)Tj
+ET
+1 g
+0 169.9 275.454 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 162.712 Tm
+0 g
+(           mov  word ptr [si],0   ;Set counter to 0)Tj
+ET
+1 g
+0 151.868 280.855 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 144.68 Tm
+0 g
+(i9_1:      pop  si                ;Restore DS and SI)Tj
+ET
+1 g
+0 142.852 97.219 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 135.664 Tm
+0 g
+(           pop  ds)Tj
+ET
+1 g
+0 124.82 318.663 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 117.633 Tm
+0 g
+(           mov  al,EOI            ;Display end of interrupt)Tj
+ET
+1 g
+0 115.804 140.428 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 108.617 Tm
+0 g
+(           out  INT_CTR,al)Tj
+ET
+1 g
+0 97.772 280.855 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 90.585 Tm
+0 g
+(           pop  ax                ;Pop AX from stack)Tj
+ET
+1 g
+0 88.756 345.668 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 81.569 Tm
+0 g
+(           iret                   ;Return to interrupted program)Tj
+ET
+1 g
+0 70.724 280.855 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 63.537 Tm
+0 g
+(i9_end:    pop  ax                ;Pop AX from stack)Tj
+ET
+1 g
+0 61.708 291.657 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 54.521 Tm
+0 g
+(           jmp  cs:[int9_ptr]     ;Jump to old handler)Tj
+ET
+1 g
+0 43.676 81.016 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 36.489 Tm
+0 g
+(int09      endp)Tj
+ET
+1 g
+0 25.644 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 18.457 Tm
+0 g
+(;-- New interrupt 1CH handler -----------------------------------------)Tj
+ET
+endstream
+endobj
+16 0 obj
+<<
+/ProcSet [/PDF /Text]
+/ColorSpace <</DefaultRGB 1 0 R>>
+/Font <<
+/F2 7 0 R
+>>
+>>
+endobj
+18 0 obj
+<<
+/Filter /LZWDecode
+/Width 77
+/Height 99
+/BitsPerComponent 8
+/ColorSpace [/Indexed /DeviceRGB 255 2 0 R]
+/Length 359
+>>
+stream
+Ä5‡P8$ÑBaP∏R¨V5‚0»§V-	áE„Q∏‰3êHaq¯,B%â¡•2)!ïÀ&RŸt
+a/òƒ¶Úhö}/ô«°ÛiºûK@úL(‘≈O<öœgTöM2ÖV¨E‰êHúÚs6ÆTÎ3Kñõf¥A´u*]¶ek∞[m“+ÖŒ≥uÆÿ®JÖ>´8±›n’dÓ{_¡«0Xôû/,«c‰9îv9æ¬o≥¸Õ¢Òî’qôL¨oI•≠j0ö™füY◊k·ª+~”!∂∫n2{©«yﬂo⁄¸ˇy∆›r7≠∑3iŒŸt5˝-gSU÷‘v4Ω¨Øs%ﬁ«¯4|-7í5‚ƒ˙0~´∑≤ÁÓ∑|-?,˜õSˆä˝,ﬂ´/Û¸?0(ˇ.a,êB+cW!s[B0§-P¬Ø PíÉ1∞„ÅC±#áD¨I∂Ò\Q≈—åE$B≤
+endstream
+endobj
+19 0 obj
+<<
+/Length 2026
+>>
+stream
+1 g
+0 782.984 102.62 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 775.797 Tm
+0 Tr
+0 g
+0 Tc
+0 Tw
+(int1C      proc far)Tj
+ET
+1 g
+0 764.952 324.064 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 757.765 Tm
+0 g
+(           push ds                ;Push DS and SI onto stack)Tj
+ET
+1 g
+0 755.936 97.219 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 748.749 Tm
+0 g
+(           push si)Tj
+ET
+1 g
+0 746.92 361.871 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 739.733 Tm
+0 g
+(           lds  si,tout_ptr       ;Load pointer to time out counter)Tj
+ET
+1 g
+0 737.904 324.064 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 730.717 Tm
+0 g
+(           cmp  word ptr [si],0   ;Counter already set to 0?)Tj
+ET
+1 g
+0 728.888 340.267 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 721.701 Tm
+0 g
+(           je   no_decr           ;Yes --> No more decrementing)Tj
+ET
+1 g
+0 710.857 275.454 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 703.669 Tm
+0 g
+(           dec  word ptr [si]     ;No --> Decrement)Tj
+ET
+1 g
+0 692.825 318.663 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 685.637 Tm
+0 g
+(no_decr:   pop  si                ;Pop DS and SI from stack)Tj
+ET
+1 g
+0 683.809 97.219 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 676.621 Tm
+0 g
+(           pop  ds)Tj
+ET
+1 g
+0 665.777 356.47 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 658.589 Tm
+0 g
+(           jmp  cs:[int1C_ptr]    ;Revert to old interrupt handler)Tj
+ET
+1 g
+0 647.745 81.016 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 640.558 Tm
+0 g
+(int1C      endp)Tj
+ET
+1 g
+0 629.713 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 622.526 Tm
+0 g
+(;----------------------------------------------------------------------)Tj
+ET
+1 g
+0 611.681 291.657 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 604.494 Tm
+0 g
+(CODE       ends                   ;End of CODE segment)Tj
+ET
+1 g
+0 602.665 264.652 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 595.478 Tm
+0 g
+(           end                    ;End of program)Tj
+ET
+endstream
+endobj
+20 0 obj
+<<
+/ProcSet [/PDF /Text]
+/ColorSpace <</DefaultRGB 1 0 R>>
+/Font <<
+/F2 7 0 R
+>>
+>>
+endobj
+7 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F2
+/Encoding 21 0 R
+/BaseFont /Courier
+>>
+endobj
+21 0 obj
+<<
+/Type /Encoding
+/Differences [
+ 0/grave/acute/circumflex/tilde/macron/breve/dotaccent/dieresis
+/ring/cedilla/hungarumlaut/ogonek/caron/dotlessi 39/quotesingle 96/grave
+ 127/bullet/bullet/bullet/quotesinglbase/florin/quotedblbase/ellipsis/dagger
+/daggerdbl/circumflex/perthousand/Scaron/guilsinglleft/OE/bullet/bullet
+/bullet/bullet/quoteleft/quoteright/quotedblleft/quotedblright/bullet/endash
+/emdash/tilde/trademark/scaron/guilsinglright/oe/bullet/bullet
+/Ydieresis/space 164/currency 166/brokenbar 168/dieresis/copyright/ordfeminine 172/logicalnot
+/hyphen/registered/macron/degree/plusminus/twosuperior/threesuperior/acute
+/mu 183/periodcentered/cedilla/onesuperior/ordmasculine 188/onequarter/onehalf/threequarters
+ 192/Agrave/Aacute/Acircumflex/Atilde/Adieresis/Aring/AE/Ccedilla
+/Egrave/Eacute/Ecircumflex/Edieresis/Igrave/Iacute/Icircumflex/Idieresis
+/Eth/Ntilde/Ograve/Oacute/Ocircumflex/Otilde/Odieresis/multiply
+/Oslash/Ugrave/Uacute/Ucircumflex/Udieresis/Yacute/Thorn/germandbls
+/agrave/aacute/acircumflex/atilde/adieresis/aring/ae/ccedilla
+/egrave/eacute/ecircumflex/edieresis/igrave/iacute/icircumflex/idieresis
+/eth/ntilde/ograve/oacute/ocircumflex/otilde/odieresis/divide
+/oslash/ugrave/uacute/ucircumflex/udieresis/yacute/thorn/ydieresis
+]
+>>
+endobj
+3 0 obj
+<<
+/Type /Page
+/Parent 8 0 R
+/Resources 6 0 R
+/Contents 5 0 R
+/Thumb 4 0 R
+>>
+endobj
+9 0 obj
+<<
+/Type /Page
+/Parent 8 0 R
+/Resources 12 0 R
+/Contents 11 0 R
+/Thumb 10 0 R
+>>
+endobj
+13 0 obj
+<<
+/Type /Page
+/Parent 8 0 R
+/Resources 16 0 R
+/Contents 15 0 R
+/Thumb 14 0 R
+>>
+endobj
+17 0 obj
+<<
+/Type /Page
+/Parent 8 0 R
+/Resources 20 0 R
+/Contents 19 0 R
+/Thumb 18 0 R
+>>
+endobj
+8 0 obj
+<<
+/Type /Pages
+/Kids [3 0 R 9 0 R 13 0 R 17 0 R ]
+/Count 4
+/MediaBox [0 0 612 792 ]
+>>
+endobj
+22 0 obj
+<<
+/Type /Catalog
+/Pages 8 0 R
+>>
+endobj
+23 0 obj
+<<
+/CreationDate (D:19960122112444)
+/Producer (Acrobat Distiller 2.0 for Windows)
+>>
+endobj
+xref
+0 24
+0000000000 65535 f
+0000000017 00000 n
+0000000182 00000 n
+0000034908 00000 n
+0000000736 00000 n
+0000001494 00000 n
+0000010943 00000 n
+0000033502 00000 n
+0000035327 00000 n
+0000035010 00000 n
+0000011051 00000 n
+0000011845 00000 n
+0000021166 00000 n
+0000035115 00000 n
+0000021275 00000 n
+0000022020 00000 n
+0000030673 00000 n
+0000035221 00000 n
+0000030782 00000 n
+0000031308 00000 n
+0000033393 00000 n
+0000033606 00000 n
+0000035438 00000 n
+0000035494 00000 n
+trailer
+<<
+/Size 24
+/Root 22 0 R
+/Info 23 0 R
+/ID [<9a38d50533c5eaaf622b211e6a91932f><9a38d50533c5eaaf622b211e6a91932f>]
+>>
+startxref
+35601
+%%EOF
+22 0 obj
+<< 
+/Type /Catalog 
+/Pages 8 0 R 
+/Outlines 24 0 R 
+/OpenAction [ 3 0 R /FitBH -32768 ] 
+>> 
+endobj
+23 0 obj
+<< 
+/CreationDate (D:19960122112444)
+/Producer (Acrobat Distiller 2.0 for Windows)
+/ModDate (D:19960122154954)
+>> 
+endobj
+24 0 obj
+<< 
+/Count 0 
+/Type /Outlines 
+>> 
+endobj
+xref
+0 1 
+0000000000 65535 f
+22 3 
+0000036249 00000 n
+0000036366 00000 n
+0000036504 00000 n
+trailer
+<<
+/Size 25
+/Info 23 0 R 
+/Root 22 0 R 
+/Prev 35601 
+/ID[<9a38d50533c5eaaf622b211e6a91932f><cedd29fce8aa0dfef6b29d88483a0879>]
+>>
+startxref
+36561
+%%EOF

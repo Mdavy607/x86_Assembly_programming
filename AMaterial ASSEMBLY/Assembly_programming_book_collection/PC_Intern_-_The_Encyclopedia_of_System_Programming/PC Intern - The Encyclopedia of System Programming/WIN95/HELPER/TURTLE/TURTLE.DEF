@@ -1,0 +1,17 @@
+LIBRARY     TURTLE.DLL
+DESCRIPTION 'Logo Turtle (c)1995 MITI & BHJ'
+EXPORTS     
+  turtleInit
+  turtleExit
+  turtleInitBounding
+  turtleUseBounding
+  turtleSetPen
+  turtleSetWindow
+  turtleSaveContext
+  turtleRestoreContext
+  turtleRotate
+  turtleSetAngle
+  turtleForward
+  turtleMoveTo
+  turtlePush
+  turtlePop

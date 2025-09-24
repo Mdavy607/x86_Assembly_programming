@@ -1,0 +1,1685 @@
+%PDF-1.1
+%âãÏÓ
+1 0 obj
+[/CalRGB
+<<
+/WhitePoint [0.9505 1 1.089]
+/Gamma [1.8 1.8 1.8]
+/Matrix [0.4497 0.2446 0.02518 0.3163 0.672 0.1412 0.1845 0.08334 0.9227]
+>>
+]
+endobj
+2 0 obj
+<<
+/Filter [/ASCII85Decode /LZWDecode ]
+/Length 459
+>>
+stream
+J,g]g+e/h_!_gCtO=0f)$P%cIi8Zdfc5&3j_8$7g.@L`YKUJNGBP\poR=_;Dl'P(T
+(7Boo^^S:71(MN]ZQX/+Cbu.lK"p74pe1T%s.DY%&\1TdJhr54.M9au6>79n6`Q:4
+PbLSZTLEE(8E@'*1mg_*eTnN*;*'V3+gm-EEetX%;Bo$ur2ss*N`.-!.kG_q6GDD'
+dKoL!8Ka#EV,@V!\j8ZFbp6EE<9cn=N6j<M8Q?[#7"dq'1>0nf;(&;QU6bUD')c@\
+9-d\DA=cZ0Q>gIM$$;cd2O@&a;X,Nn_a<?V-PVE%?Sf]idH6WRZqHGq]Zm<uCi"]?
+Stg(<gV-H9NB<SA\T=sN)Il%(BDIak7/H&mV!kmDUo4X;8;]V>P(]I1aRc(K1^ue>
+gF/(+GaKo$qneLWDrQ#;5\S(\$q'LM9bYJX9N;hHO_e;>`Y"/'J:I~>
+endstream
+endobj
+4 0 obj
+<<
+/Filter /LZWDecode
+/Width 77
+/Height 99
+/BitsPerComponent 8
+/ColorSpace [/Indexed /DeviceRGB 255 2 0 R]
+/Length 608
+>>
+stream
+€5Õ°($kÂaPxd"
+ˆDbQ8£]ŒB`q˜äv=
+‹ÇäR9$VC%”JcÒxÔa[—Ëf0)Š²×›J£ÉÎ% M “©4ö_1V«(ôŠDÒ—D¢Çèóh=:™¨Jë5¹Ô²Ÿ§×ë’šõ2]c¬Ï(‰½VÑ]ˆUèuiôRÙoŠO/¸•êù‹+0X<ß~Ã^8YÍŽ¹×1›D^—ÈÌ¡Ù»v*Û7Ž]åÚ+†qÊVô×{®¦ÉŸkuÒ[UgI€Éìê¼$Û{„ÝH÷<VóÄÝÎ0Z	T?™•„àó²,„cBÒôjŽŽ‡aš éû<®_7/×Û×|¼‹O³³˜ÌD~ÌÏC©¨ùzwOŽ£æþ³ÏsU5OZþ¬6J"NÂ»P2âÓ±êª¥.O”ˆAÊ‚jý%¸Ðû‹ÄM¢"œ¬OÃž–¶p\3£0Zq$Iã·>0J‚Ä¢íìiGðìCK3ÄÉH142àBê3!#ÉëŽÛ;ðã^…EòJ"–8ò´aJrÔ·,K3LÉ)o‚Ã(2“DÒ‹DŒr…6ËÎO9¢qtÃ>FSüç9‹b›ÎSLzß¸
+’œ*ð…!6A+ƒÉA'°Âž¥)O³µ2L²ü1¢pc½0Ô$ÿS$®¼-2'îÚS<ÊòÅI*?Ì=G[Ï“¥`ò:’4&ñR±?^Ìn]YVS2Â§ZHQb¼Ö‚;BY	C@[*º¾ÛóíÃp\h…3\óÓ-]rMÛ Ýñýã^uË5^ó=ò„ŠÈ
+endstream
+endobj
+5 0 obj
+<<
+/Length 20608
+>>
+stream
+1 g
+0 792 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 1.916 9.016 0 784.813 Tm
+0 Tr
+0 0 0.502 rg
+0 Tc
+({*********************************************************************})Tj
+ET
+1 g
+0 782.984 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 1.916 9.016 0 775.797 Tm
+0 0 0.502 rg
+0 Tw
+({*                             N O K E Y P                           *})Tj
+ET
+1 g
+0 773.968 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 1.916 9.016 0 766.781 Tm
+0 0 0.502 rg
+({*-------------------------------------------------------------------*})Tj
+ET
+1 g
+0 764.952 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 1.916 9.016 0 757.765 Tm
+0 0 0.502 rg
+({*    Task           : Demonstrates clearing the keyboard buffer.    *})Tj
+ET
+1 g
+0 755.936 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 1.916 9.016 0 748.749 Tm
+0 0 0.502 rg
+({*                     This is useful for protecting the user from   *})Tj
+ET
+1 g
+0 746.92 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 1.916 9.016 0 739.733 Tm
+0 0 0.502 rg
+({*                     accidental keystrokes during an important     *})Tj
+ET
+1 g
+0 737.904 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 1.916 9.016 0 730.717 Tm
+0 0 0.502 rg
+({*                     command \(e.g., deleting files\).               *})Tj
+ET
+1 g
+0 728.888 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 1.916 9.016 0 721.701 Tm
+0 0 0.502 rg
+({*-------------------------------------------------------------------*})Tj
+ET
+1 g
+0 719.872 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 1.916 9.016 0 712.685 Tm
+0 0 0.502 rg
+({*    Author         : Michael Tischer                               *})Tj
+ET
+1 g
+0 710.857 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 1.916 9.016 0 703.669 Tm
+0 0 0.502 rg
+({*    Developed on   : 01/01/92                                      *})Tj
+ET
+1 g
+0 701.841 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 1.916 9.016 0 694.653 Tm
+0 0 0.502 rg
+({*    Last update    : 02/10/92                                      *})Tj
+ET
+1 g
+0 692.825 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 1.916 9.016 0 685.637 Tm
+0 0 0.502 rg
+({*********************************************************************})Tj
+ET
+1 g
+0 683.809 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 676.621 Tm
+0 g
+(                                                                        )Tj
+ET
+1 g
+0 674.793 37.807 -8.123 re
+f
+BT
+/F4 1 Tf
+8.123 0 0 8.123 0 667.861 Tm
+0 g
+0.076 Tc
+(program)Tj
+ET
+1 g
+37.807 674.793 43.209 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 37.807 667.605 Tm
+0 g
+0 Tc
+( NoKeyP;)Tj
+ET
+1 g
+0 656.761 21.604 -8.123 re
+f
+BT
+/F4 1 Tf
+8.123 0 0 8.123 0 649.829 Tm
+0 g
+0.087 Tc
+(uses)Tj
+ET
+1 g
+21.604 656.761 264.652 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 21.604 649.574 Tm
+0 g
+0 Tc
+( Crt;                                            )Tj
+ET
+1 g
+286.256 656.761 97.219 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 1.916 9.016 286.256 649.574 Tm
+0 0 0.502 rg
+({* Add CRT unit *})Tj
+ET
+1 g
+0 638.729 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 1.916 9.016 0 631.542 Tm
+0 0 0.502 rg
+({*********************************************************************})Tj
+ET
+1 g
+0 629.713 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 1.916 9.016 0 622.526 Tm
+0 0 0.502 rg
+({* ClearKbBuffer : Clears the contents of the keyboard buffer.       *})Tj
+ET
+1 g
+0 620.697 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 1.916 9.016 0 613.51 Tm
+0 0 0.502 rg
+({* Input   : None                                                    *})Tj
+ET
+1 g
+0 611.681 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 1.916 9.016 0 604.494 Tm
+0 0 0.502 rg
+({* Output  : None                                                    *})Tj
+ET
+1 g
+0 602.665 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 1.916 9.016 0 595.478 Tm
+0 0 0.502 rg
+({*********************************************************************})Tj
+ET
+1 g
+0 584.633 48.61 -8.123 re
+f
+BT
+/F4 1 Tf
+8.123 0 0 8.123 0 577.701 Tm
+0 g
+0.073 Tc
+(procedure)Tj
+ET
+1 g
+48.61 584.633 81.016 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 48.61 577.446 Tm
+0 g
+0 Tc
+( ClearKbBuffer;)Tj
+ET
+1 g
+0 566.601 27.005 -8.123 re
+f
+BT
+/F4 1 Tf
+8.123 0 0 8.123 0 559.669 Tm
+0 g
+0.081 Tc
+(begin)Tj
+ET
+1 g
+0 557.585 10.802 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 550.398 Tm
+0 g
+0 Tc
+(  )Tj
+ET
+1 g
+10.802 557.585 32.406 -8.123 re
+f
+BT
+/F4 1 Tf
+8.123 0 0 8.123 10.802 550.653 Tm
+0 g
+0.078 Tc
+(inline)Tj
+ET
+1 g
+43.208 557.585 10.802 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 43.208 550.398 Tm
+0 g
+-0.001 Tc
+(\( )Tj
+ET
+1 g
+54.011 557.585 16.203 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 54.011 550.398 Tm
+0 0 1 rg
+0 Tc
+($fa)Tj
+ET
+1 g
+70.214 557.585 118.823 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 70.214 550.398 Tm
+0 g
+( \);                   )Tj
+ET
+1 g
+189.037 557.585 194.438 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 1.916 9.016 189.037 550.398 Tm
+0 0 0.502 rg
+({ CLI: Disable hardware interrupts })Tj
+ET
+1 g
+0 548.569 37.807 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 541.382 Tm
+0 g
+(  memw[)Tj
+ET
+1 g
+37.807 548.569 16.203 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 37.807 541.382 Tm
+0 0 1 rg
+($40)Tj
+ET
+1 g
+54.011 548.569 5.401 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 54.011 541.382 Tm
+0 g
+(:)Tj
+ET
+1 g
+59.412 548.569 16.203 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 59.412 541.382 Tm
+0 0 1 rg
+($1A)Tj
+ET
+1 g
+75.615 548.569 54.011 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 75.615 541.382 Tm
+0 g
+(] := memw[)Tj
+ET
+1 g
+129.626 548.569 16.203 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 129.626 541.382 Tm
+0 0 1 rg
+($40)Tj
+ET
+1 g
+145.829 548.569 5.401 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 145.829 541.382 Tm
+0 g
+(:)Tj
+ET
+1 g
+151.23 548.569 16.203 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 151.23 541.382 Tm
+0 0 1 rg
+($1C)Tj
+ET
+1 g
+167.433 548.569 43.209 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 167.433 541.382 Tm
+0 g
+(];      )Tj
+ET
+1 g
+210.641 548.569 172.834 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 1.916 9.016 210.641 541.382 Tm
+0 0 0.502 rg
+({ No more characters in buffer })Tj
+ET
+1 g
+0 539.553 10.802 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 532.366 Tm
+0 g
+(  )Tj
+ET
+1 g
+10.802 539.553 32.406 -8.123 re
+f
+BT
+/F4 1 Tf
+8.123 0 0 8.123 10.802 532.621 Tm
+0 g
+0.078 Tc
+(inline)Tj
+ET
+1 g
+43.208 539.553 10.802 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 43.208 532.366 Tm
+0 g
+-0.001 Tc
+(\( )Tj
+ET
+1 g
+54.011 539.553 16.203 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 54.011 532.366 Tm
+0 0 1 rg
+0 Tc
+($fb)Tj
+ET
+1 g
+70.214 539.553 124.224 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 70.214 532.366 Tm
+0 g
+( \);                    )Tj
+ET
+1 g
+194.438 539.553 189.037 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 1.916 9.016 194.438 532.366 Tm
+0 0 0.502 rg
+({ STI: Enable hardware interrupts })Tj
+ET
+1 g
+0 530.538 16.203 -8.123 re
+f
+BT
+/F4 1 Tf
+8.123 0 0 8.123 0 523.605 Tm
+0 g
+0.097 Tc
+(end)Tj
+ET
+1 g
+16.203 530.538 5.401 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 16.203 523.35 Tm
+0 g
+(;)Tj
+ET
+1 g
+0 512.506 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 1.916 9.016 0 505.318 Tm
+0 0 0.502 rg
+0 Tc
+({*********************************************************************})Tj
+ET
+1 g
+0 503.49 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 1.916 9.016 0 496.302 Tm
+0 0 0.502 rg
+({*                     M A I N   P R O G R A M                       *})Tj
+ET
+1 g
+0 494.474 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 1.916 9.016 0 487.286 Tm
+0 0 0.502 rg
+({*********************************************************************})Tj
+ET
+1 g
+0 476.442 16.203 -8.123 re
+f
+BT
+/F4 1 Tf
+8.123 0 0 8.123 0 469.51 Tm
+0 g
+0.097 Tc
+(var)Tj
+ET
+1 g
+16.203 476.442 280.855 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 16.203 469.255 Tm
+0 g
+0 Tc
+( i,                                                 )Tj
+ET
+1 g
+297.059 476.442 86.417 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 1.916 9.016 297.059 469.255 Tm
+0 0 0.502 rg
+({ Loop counter })Tj
+ET
+1 g
+0 467.426 156.631 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 460.239 Tm
+0 g
+(    ccount : integer;        )Tj
+ET
+1 g
+156.631 467.426 226.845 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 1.916 9.016 156.631 460.239 Tm
+0 0 0.502 rg
+({ Number of character in keyboard buffer })Tj
+ET
+1 g
+0 458.41 318.663 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 451.223 Tm
+0 g
+(    kch    : char;                                         )Tj
+ET
+1 g
+318.663 458.41 64.813 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 1.916 9.016 318.663 451.223 Tm
+0 0 0.502 rg
+({ Get keys })Tj
+ET
+1 g
+0 440.378 27.005 -8.123 re
+f
+BT
+/F4 1 Tf
+8.123 0 0 8.123 0 433.446 Tm
+0 g
+0.081 Tc
+(begin)Tj
+ET
+1 g
+0 431.362 48.61 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 424.175 Tm
+0 g
+0 Tc
+(  clrscr;)Tj
+ET
+1 g
+0 422.346 59.412 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 415.159 Tm
+0 g
+(  writeln\( )Tj
+ET
+1 g
+59.412 422.346 216.043 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 59.412 415.159 Tm
+0 0 1 rg
+('NOKEYP  -  \(c\) 1992 by Michael Tischer')Tj
+ET
+1 g
+275.454 422.346 16.203 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 275.454 415.159 Tm
+0 g
+( \);)Tj
+ET
+1 g
+0 413.33 54.011 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 406.143 Tm
+0 g
+(  writeln;)Tj
+ET
+1 g
+0 404.314 59.412 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 397.127 Tm
+0 g
+(  writeln\( )Tj
+ET
+1 g
+59.412 404.314 259.251 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 59.412 397.127 Tm
+0 0 1 rg
+('Keyboard buffer purged when counter reaches 0.')Tj
+ET
+1 g
+318.663 404.314 16.203 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 318.663 397.127 Tm
+0 g
+( \);)Tj
+ET
+1 g
+0 395.298 54.011 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 388.111 Tm
+0 g
+(  writeln;)Tj
+ET
+1 g
+0 377.266 275.454 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 370.079 Tm
+0 g
+(  ClearKbBuffer;                                   )Tj
+ET
+1 g
+275.454 377.266 108.021 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 1.916 9.016 275.454 370.079 Tm
+0 0 0.502 rg
+({ Clear the buffer })Tj
+ET
+1 g
+0 359.234 10.802 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 352.047 Tm
+0 g
+(  )Tj
+ET
+1 g
+10.802 359.234 16.203 -8.123 re
+f
+BT
+/F4 1 Tf
+8.123 0 0 8.123 10.802 352.302 Tm
+0 g
+0.097 Tc
+(for)Tj
+ET
+1 g
+27.005 359.234 32.406 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 27.005 352.047 Tm
+0 g
+0 Tc
+( i := )Tj
+ET
+1 g
+59.412 359.234 10.802 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 59.412 352.047 Tm
+0 0 1 rg
+-0.001 Tc
+(10)Tj
+ET
+1 g
+70.214 359.234 5.401 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 70.214 352.047 Tm
+0 g
+( )Tj
+ET
+1 g
+75.615 359.234 32.406 -8.123 re
+f
+BT
+/F4 1 Tf
+8.123 0 0 8.123 75.615 352.302 Tm
+0 g
+0.078 Tc
+(downto)Tj
+ET
+1 g
+108.021 359.234 5.401 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 108.021 352.047 Tm
+0 g
+( )Tj
+ET
+1 g
+113.422 359.234 5.401 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 113.422 352.047 Tm
+0 0 1 rg
+(0)Tj
+ET
+1 g
+118.823 359.234 5.401 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 118.823 352.047 Tm
+0 g
+( )Tj
+ET
+1 g
+124.224 359.234 10.802 -8.123 re
+f
+BT
+/F4 1 Tf
+8.123 0 0 8.123 124.224 352.302 Tm
+0 g
+0.13 Tc
+(do)Tj
+ET
+1 g
+135.027 359.234 135.027 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 135.027 352.047 Tm
+0 g
+0 Tc
+(                         )Tj
+ET
+1 g
+270.053 359.234 113.422 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 1.916 9.016 270.053 352.047 Tm
+0 0 0.502 rg
+({ Give user time to })Tj
+ET
+1 g
+0 350.219 21.604 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 343.031 Tm
+0 g
+(    )Tj
+ET
+1 g
+21.604 350.219 27.005 -8.123 re
+f
+BT
+/F4 1 Tf
+8.123 0 0 8.123 21.604 343.286 Tm
+0 g
+0.081 Tc
+(begin)Tj
+ET
+1 g
+48.61 350.219 221.444 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 48.61 343.031 Tm
+0 g
+0 Tc
+(                                         )Tj
+ET
+1 g
+270.053 350.219 113.422 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 1.916 9.016 270.053 343.031 Tm
+0 0 0.502 rg
+({ press some keys   })Tj
+ET
+1 g
+0 341.203 91.818 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 334.015 Tm
+0 g
+(      writeln\( i:)Tj
+ET
+1 g
+91.818 341.203 5.401 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 91.818 334.015 Tm
+0 0 1 rg
+(5)Tj
+ET
+1 g
+97.219 341.203 16.203 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 97.219 334.015 Tm
+0 g
+( \);)Tj
+ET
+1 g
+0 332.187 70.214 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 324.999 Tm
+0 g
+(      delay\( )Tj
+ET
+1 g
+70.214 332.187 16.203 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 70.214 324.999 Tm
+0 0 1 rg
+(750)Tj
+ET
+1 g
+86.417 332.187 16.203 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 86.417 324.999 Tm
+0 g
+( \);)Tj
+ET
+1 g
+0 323.171 27.005 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 315.983 Tm
+0 g
+(     )Tj
+ET
+1 g
+27.005 323.171 16.203 -8.123 re
+f
+BT
+/F4 1 Tf
+8.123 0 0 8.123 27.005 316.239 Tm
+0 g
+0.097 Tc
+(end)Tj
+ET
+1 g
+43.208 323.171 5.401 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 43.208 315.983 Tm
+0 g
+(;)Tj
+ET
+1 g
+0 305.139 10.802 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 297.952 Tm
+0 g
+0 Tc
+(  )Tj
+ET
+1 g
+10.802 305.139 372.673 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 1.916 9.016 10.802 297.952 Tm
+0 0 0.502 rg
+({-- Display characters still in keyboard buffer --------------------})Tj
+ET
+1 g
+0 287.107 64.813 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 279.92 Tm
+0 g
+(  ccount := )Tj
+ET
+1 g
+64.813 287.107 5.401 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 64.813 279.92 Tm
+0 0 1 rg
+(0)Tj
+ET
+1 g
+70.214 287.107 194.438 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 70.214 279.92 Tm
+0 g
+(;                                   )Tj
+ET
+1 g
+264.652 287.107 118.823 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 1.916 9.016 264.652 279.92 Tm
+0 0 0.502 rg
+({ No more characters })Tj
+ET
+1 g
+0 278.091 54.011 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 270.904 Tm
+0 g
+(  writeln;)Tj
+ET
+1 g
+0 269.075 54.011 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 261.888 Tm
+0 g
+(  writeln;)Tj
+ET
+1 g
+0 260.059 59.412 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 252.872 Tm
+0 g
+(  writeln\( )Tj
+ET
+1 g
+59.412 260.059 178.235 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 59.412 252.872 Tm
+0 0 1 rg
+('Characters in keyboard buffer :')Tj
+ET
+1 g
+237.647 260.059 16.203 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 237.647 252.872 Tm
+0 g
+( \);)Tj
+ET
+1 g
+0 242.027 10.802 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 234.84 Tm
+0 g
+(  )Tj
+ET
+1 g
+10.802 242.027 27.005 -8.123 re
+f
+BT
+/F4 1 Tf
+8.123 0 0 8.123 10.802 235.095 Tm
+0 g
+0.081 Tc
+(while)Tj
+ET
+1 g
+37.807 242.027 64.813 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 37.807 234.84 Tm
+0 g
+0 Tc
+( KeyPressed )Tj
+ET
+1 g
+102.62 242.027 10.802 -8.123 re
+f
+BT
+/F4 1 Tf
+8.123 0 0 8.123 102.62 235.095 Tm
+0 g
+0.13 Tc
+(do)Tj
+ET
+1 g
+113.422 242.027 37.807 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 113.422 234.84 Tm
+0 g
+0 Tc
+(       )Tj
+ET
+1 g
+151.23 242.027 232.246 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 1.916 9.016 151.23 234.84 Tm
+0 0 0.502 rg
+({ Any more characters in keyboard buffer? })Tj
+ET
+1 g
+0 233.011 21.604 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 225.824 Tm
+0 g
+(    )Tj
+ET
+1 g
+21.604 233.011 27.005 -8.123 re
+f
+BT
+/F4 1 Tf
+8.123 0 0 8.123 21.604 226.079 Tm
+0 g
+0.081 Tc
+(begin)Tj
+ET
+1 g
+48.61 233.011 183.636 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 48.61 225.824 Tm
+0 g
+0 Tc
+(                                  )Tj
+ET
+1 g
+232.246 233.011 151.23 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 1.916 9.016 232.246 225.824 Tm
+0 0 0.502 rg
+({ Yes --> Read and display })Tj
+ET
+1 g
+0 223.995 118.823 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 216.808 Tm
+0 g
+(      kch := ReadKey; )Tj
+ET
+1 g
+0 214.979 70.214 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 207.792 Tm
+0 g
+(      write\( )Tj
+ET
+1 g
+70.214 214.979 27.005 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 70.214 207.792 Tm
+0 0 1 rg
+('   ')Tj
+ET
+1 g
+97.219 214.979 59.412 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 97.219 207.792 Tm
+0 g
+(, ord\(kch\):)Tj
+ET
+1 g
+156.631 214.979 5.401 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 156.631 207.792 Tm
+0 0 1 rg
+(5)Tj
+ET
+1 g
+162.032 214.979 75.615 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 162.032 207.792 Tm
+0 g
+( \);           )Tj
+ET
+1 g
+237.647 214.979 145.829 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 1.916 9.016 237.647 207.792 Tm
+0 0 0.502 rg
+({ Display code only first })Tj
+ET
+1 g
+0 205.963 32.406 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 198.776 Tm
+0 g
+(      )Tj
+ET
+1 g
+32.406 205.963 10.802 -8.123 re
+f
+BT
+/F4 1 Tf
+8.123 0 0 8.123 32.406 199.031 Tm
+0 g
+0.13 Tc
+(if)Tj
+ET
+1 g
+43.208 205.963 64.813 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 43.208 198.776 Tm
+0 g
+0 Tc
+( ord\(kch\) > )Tj
+ET
+1 g
+108.021 205.963 10.802 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 108.021 198.776 Tm
+0 0 1 rg
+-0.001 Tc
+(32)Tj
+ET
+1 g
+118.823 205.963 5.401 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 118.823 198.776 Tm
+0 g
+( )Tj
+ET
+1 g
+124.224 205.963 21.604 -8.123 re
+f
+BT
+/F4 1 Tf
+8.123 0 0 8.123 124.224 199.031 Tm
+0 g
+0.087 Tc
+(then)Tj
+ET
+1 g
+145.829 205.963 162.032 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 145.829 198.776 Tm
+0 g
+0 Tc
+(                              )Tj
+ET
+1 g
+307.861 205.963 75.615 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 1.916 9.016 307.861 198.776 Tm
+0 0 0.502 rg
+({ Code > 32? })Tj
+ET
+1 g
+0 196.947 86.417 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 189.76 Tm
+0 g
+(        write \( )Tj
+ET
+1 g
+86.417 196.947 16.203 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 86.417 189.76 Tm
+0 0 1 rg
+('\(')Tj
+ET
+1 g
+102.62 196.947 37.807 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 102.62 189.76 Tm
+0 g
+(, kch, )Tj
+ET
+1 g
+140.428 196.947 16.203 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 140.428 189.76 Tm
+0 0 1 rg
+('\)')Tj
+ET
+1 g
+156.631 196.947 27.005 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 156.631 189.76 Tm
+0 g
+( \);  )Tj
+ET
+1 g
+183.636 196.947 199.839 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 1.916 9.016 183.636 189.76 Tm
+0 0 0.502 rg
+({ Yes --> Display character as well })Tj
+ET
+1 g
+0 187.931 75.615 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 180.744 Tm
+0 g
+(      writeln;)Tj
+ET
+1 g
+0 178.915 205.24 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 171.728 Tm
+0 g
+(      inc\( ccount \);                  )Tj
+ET
+1 g
+205.24 178.915 178.235 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 1.916 9.016 205.24 171.728 Tm
+0 0 0.502 rg
+({ More than one character found })Tj
+ET
+1 g
+0 169.9 21.604 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 162.712 Tm
+0 g
+(    )Tj
+ET
+1 g
+21.604 169.9 16.203 -8.123 re
+f
+BT
+/F4 1 Tf
+8.123 0 0 8.123 21.604 162.967 Tm
+0 g
+0.097 Tc
+(end)Tj
+ET
+1 g
+37.807 169.9 5.401 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 37.807 162.712 Tm
+0 g
+(;)Tj
+ET
+1 g
+0 160.884 10.802 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 153.696 Tm
+0 g
+0 Tc
+(  )Tj
+ET
+1 g
+10.802 160.884 10.802 -8.123 re
+f
+BT
+/F4 1 Tf
+8.123 0 0 8.123 10.802 153.952 Tm
+0 g
+0.13 Tc
+(if)Tj
+ET
+1 g
+21.604 160.884 54.011 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 21.604 153.696 Tm
+0 g
+0 Tc
+( ccount = )Tj
+ET
+1 g
+75.615 160.884 5.401 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 75.615 153.696 Tm
+0 0 1 rg
+(0)Tj
+ET
+1 g
+81.016 160.884 5.401 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 81.016 153.696 Tm
+0 g
+( )Tj
+ET
+1 g
+86.417 160.884 21.604 -8.123 re
+f
+BT
+/F4 1 Tf
+8.123 0 0 8.123 86.417 153.952 Tm
+0 g
+0.087 Tc
+(then)Tj
+ET
+1 g
+108.021 160.884 156.631 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 108.021 153.696 Tm
+0 g
+0 Tc
+(                             )Tj
+ET
+1 g
+264.652 160.884 118.823 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 1.916 9.016 264.652 153.696 Tm
+0 0 0.502 rg
+({ Out of characters? })Tj
+ET
+1 g
+0 151.868 70.214 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 144.68 Tm
+0 g
+(    writeln\( )Tj
+ET
+1 g
+70.214 151.868 43.209 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 70.214 144.68 Tm
+0 0 1 rg
+('\(None\)')Tj
+ET
+1 g
+113.422 151.868 226.845 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 113.422 144.68 Tm
+0 g
+( \);                                       )Tj
+ET
+1 g
+340.267 151.868 43.209 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 1.916 9.016 340.267 144.68 Tm
+0 0 0.502 rg
+({ Done })Tj
+ET
+1 g
+0 142.852 54.011 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 135.664 Tm
+0 g
+(  writeln;)Tj
+ET
+1 g
+0 133.836 16.203 -8.123 re
+f
+BT
+/F4 1 Tf
+8.123 0 0 8.123 0 126.904 Tm
+0 g
+0.097 Tc
+(end)Tj
+ET
+1 g
+16.203 133.836 5.401 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 16.203 126.649 Tm
+0 g
+(.)Tj
+ET
+endstream
+endobj
+6 0 obj
+<<
+/ProcSet [/PDF /Text]
+/ColorSpace <</DefaultRGB 1 0 R>>
+/Font <<
+/F2 7 0 R
+/F4 8 0 R
+>>
+>>
+endobj
+7 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F2
+/Encoding 10 0 R
+/BaseFont /Courier
+>>
+endobj
+8 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F4
+/Encoding 10 0 R
+/BaseFont /Courier-Bold
+>>
+endobj
+10 0 obj
+<<
+/Type /Encoding
+/Differences [
+ 0/grave/acute/circumflex/tilde/macron/breve/dotaccent/dieresis
+/ring/cedilla/hungarumlaut/ogonek/caron/dotlessi 39/quotesingle 96/grave
+ 127/bullet/bullet/bullet/quotesinglbase/florin/quotedblbase/ellipsis/dagger
+/daggerdbl/circumflex/perthousand/Scaron/guilsinglleft/OE/bullet/bullet
+/bullet/bullet/quoteleft/quoteright/quotedblleft/quotedblright/bullet/endash
+/emdash/tilde/trademark/scaron/guilsinglright/oe/bullet/bullet
+/Ydieresis/space 164/currency 166/brokenbar 168/dieresis/copyright/ordfeminine 172/logicalnot
+/hyphen/registered/macron/degree/plusminus/twosuperior/threesuperior/acute
+/mu 183/periodcentered/cedilla/onesuperior/ordmasculine 188/onequarter/onehalf/threequarters
+ 192/Agrave/Aacute/Acircumflex/Atilde/Adieresis/Aring/AE/Ccedilla
+/Egrave/Eacute/Ecircumflex/Edieresis/Igrave/Iacute/Icircumflex/Idieresis
+/Eth/Ntilde/Ograve/Oacute/Ocircumflex/Otilde/Odieresis/multiply
+/Oslash/Ugrave/Uacute/Ucircumflex/Udieresis/Yacute/Thorn/germandbls
+/agrave/aacute/acircumflex/atilde/adieresis/aring/ae/ccedilla
+/egrave/eacute/ecircumflex/edieresis/igrave/iacute/icircumflex/idieresis
+/eth/ntilde/ograve/oacute/ocircumflex/otilde/odieresis/divide
+/oslash/ugrave/uacute/ucircumflex/udieresis/yacute/thorn/ydieresis
+]
+>>
+endobj
+3 0 obj
+<<
+/Type /Page
+/Parent 9 0 R
+/Resources 6 0 R
+/Contents 5 0 R
+/Thumb 4 0 R
+>>
+endobj
+9 0 obj
+<<
+/Type /Pages
+/Kids [3 0 R ]
+/Count 1
+/MediaBox [0 0 612 792 ]
+>>
+endobj
+11 0 obj
+<<
+/Type /Catalog
+/Pages 9 0 R
+>>
+endobj
+12 0 obj
+<<
+/CreationDate (D:19960122112258)
+/Producer (Acrobat Distiller 2.0 for Windows)
+>>
+endobj
+xref
+0 13
+0000000000 65535 f
+0000000017 00000 n
+0000000182 00000 n
+0000023811 00000 n
+0000000736 00000 n
+0000001510 00000 n
+0000022177 00000 n
+0000022296 00000 n
+0000022400 00000 n
+0000023913 00000 n
+0000022509 00000 n
+0000024004 00000 n
+0000024060 00000 n
+trailer
+<<
+/Size 13
+/Root 11 0 R
+/Info 12 0 R
+/ID [<79852fd72e5c69f5f796af7d09651009><79852fd72e5c69f5f796af7d09651009>]
+>>
+startxref
+24167
+%%EOF
+11 0 obj
+<< 
+/Type /Catalog 
+/Pages 9 0 R 
+/Outlines 13 0 R 
+/OpenAction [ 3 0 R /FitBH -32768 ] 
+>> 
+endobj
+12 0 obj
+<< 
+/CreationDate (D:19960122112258)
+/Producer (Acrobat Distiller 2.0 for Windows)
+/ModDate (D:19960122154955)
+>> 
+endobj
+13 0 obj
+<< 
+/Count 0 
+/Type /Outlines 
+>> 
+endobj
+xref
+0 1 
+0000000000 65535 f
+11 3 
+0000024595 00000 n
+0000024712 00000 n
+0000024850 00000 n
+trailer
+<<
+/Size 14
+/Info 12 0 R 
+/Root 11 0 R 
+/Prev 24167 
+/ID[<79852fd72e5c69f5f796af7d09651009><bd30e92ba512c90caab6c0943fd3f807>]
+>>
+startxref
+24907
+%%EOF

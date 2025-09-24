@@ -1,0 +1,1143 @@
+%PDF-1.1
+%‚„œ”
+1 0 obj
+[/CalRGB
+<<
+/WhitePoint [0.9505 1 1.089]
+/Gamma [1.8 1.8 1.8]
+/Matrix [0.4497 0.2446 0.02518 0.3163 0.672 0.1412 0.1845 0.08334 0.9227]
+>>
+]
+endobj
+2 0 obj
+<<
+/Filter [/ASCII85Decode /LZWDecode ]
+/Length 459
+>>
+stream
+J,g]g+e/h_!_gCtO=0f)$P%cIi8Zdfc5&3j_8$7g.@L`YKUJNGBP\poR=_;Dl'P(T
+(7Boo^^S:71(MN]ZQX/+Cbu.lK"p74pe1T%s.DY%&\1TdJhr54.M9au6>79n6`Q:4
+PbLSZTLEE(8E@'*1mg_*eTnN*;*'V3+gm-EEetX%;Bo$ur2ss*N`.-!.kG_q6GDD'
+dKoL!8Ka#EV,@V!\j8ZFbp6EE<9cn=N6j<M8Q?[#7"dq'1>0nf;(&;QU6bUD')c@\
+9-d\DA=cZ0Q>gIM$$;cd2O@&a;X,Nn_a<?V-PVE%?Sf]idH6WRZqHGq]Zm<uCi"]?
+Stg(<gV-H9NB<SA\T=sN)Il%(BDIak7/H&mV!kmDUo4X;8;]V>P(]I1aRc(K1^ue>
+gF/(+GaKo$qneLWDrQ#;5\S(\$q'LM9bYJX9N;hHO_e;>`Y"/'J:I~>
+endstream
+endobj
+4 0 obj
+<<
+/Filter /LZWDecode
+/Width 77
+/Height 99
+/BitsPerComponent 8
+/ColorSpace [/Indexed /DeviceRGB 255 2 0 R]
+/Length 627
+>>
+stream
+Ä5‡P%c^ÉBa8d2ÖBa±8§VÅãFbpX‘v=åG‰R9$ÇK'îI‰08‰UY/ñÀ‚PHte2î∆eqÈÑr>âN&sô‘éû—)My›.ù)ù“ctöï>sQû—Ê”
+µ>õ>ñ≈,5⁄ΩíÕ"¶—¨ˆYﬁπkïQß˜ç∂πR¨›"÷ô‰‚wºﬁ¢ÿÜá.à·¨t´Ê
+œ+ø‚+∏∫&7d@Â2ı‹Ã⁄á@ã[≥⁄<vvµáó[Ùº∂nΩë¬GhW˙Œ”IV÷œ+w|ˆÖ∏ÿMc[=›SEò•€¢¸÷3]t‹ÛÚºÆˇ	™ÍmÏŸŸgá4≠¯4Ω+^gO®©ﬂ∑zÓèíQêﬂw©¸ﬂª∑%˙z<v/µC˙Œ,Iã˛¥@jÙõ¥mÑÌ0Ol
+ìAÓs¿‚&ãﬁ˛;´ÉZ¿ΩPäò·¨-‰<»2IcÚ˜<–Ké–ΩnT.Ú√Œú/£/ãä“∫Œ¥k>—J˝©ÚÁ@
+$;)PCÇ÷GQ”RƒºÓÇêáH€bÀ¡—ä*ÛB–Ãö„Lsq-?…Ã√Hì˝D“lΩ1∞jàºMd»˙ŒÈ+s(ÕÆÍÅ*¬R¥ËÌ,%©“ÀS!LQÑ—Ïãj˝–SLÇ’º4§ÛNr≥5SÓDv˙6kŸQR¥koPKî˘N∞m6íN5ã“™»4ÀY§r‚Pº“s¥1U=54Í∂MÏ˝aRÆ¸sSæıÖxÅªâùâ-QUù≥MæÏ~ü“v[\√(Tï<èÑCVUÚCC9]¸7vLóRkB®5≈›bŸiãV>R-@?∂‹ÛÉN¯D»+  
+endstream
+endobj
+5 0 obj
+<<
+/Length 10341
+>>
+stream
+1 g
+0 792 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 784.813 Tm
+0 Tr
+0 g
+0 Tc
+(;*********************************************************************;)Tj
+ET
+1 g
+0 782.984 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 775.797 Tm
+0 g
+0 Tw
+(;*                             T Y P M P A                           *;)Tj
+ET
+1 g
+0 773.968 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 766.781 Tm
+0 g
+(;*-------------------------------------------------------------------*;)Tj
+ET
+1 g
+0 764.952 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 757.765 Tm
+0 g
+(;*    Task           : Assembler routine for use with a Turbo Pascal *;)Tj
+ET
+1 g
+0 755.936 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 748.749 Tm
+0 g
+(;*                     program, which sets the key repeat rate of    *;)Tj
+ET
+1 g
+0 746.92 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 739.733 Tm
+0 g
+(;*                     the MF II keyboard.                           *;)Tj
+ET
+1 g
+0 737.904 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 730.717 Tm
+0 g
+(;*-------------------------------------------------------------------*;)Tj
+ET
+1 g
+0 728.888 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 721.701 Tm
+0 g
+(;*    Author         : Michael Tischer                               *;)Tj
+ET
+1 g
+0 719.872 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 712.685 Tm
+0 g
+(;*    Developed on   : 08/27/88                                      *;)Tj
+ET
+1 g
+0 710.857 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 703.669 Tm
+0 g
+(;*    Last update    : 01/22/92                                      *;)Tj
+ET
+1 g
+0 701.841 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 694.653 Tm
+0 g
+(;*-------------------------------------------------------------------*;)Tj
+ET
+1 g
+0 692.825 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 685.637 Tm
+0 g
+(;*    Assembly       : MASM TYPMPA;                                  *;)Tj
+ET
+1 g
+0 683.809 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 676.621 Tm
+0 g
+(;*                     LINK TYPMPA;                                  *;)Tj
+ET
+1 g
+0 674.793 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 667.605 Tm
+0 g
+(;*                     EXE2BIN TYPMPA TYPMPA.BIN                     *;)Tj
+ET
+1 g
+0 665.777 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 658.589 Tm
+0 g
+(;*                     ... convert to INLINE statements              *;)Tj
+ET
+1 g
+0 656.761 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 649.574 Tm
+0 g
+(;*********************************************************************;)Tj
+ET
+1 g
+0 638.729 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 631.542 Tm
+0 g
+(;== Constants =========================================================)Tj
+ET
+1 g
+0 620.697 297.059 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 613.51 Tm
+0 g
+(KB_STATUS_P   equ 64h             ;Keyboard status port)Tj
+ET
+1 g
+0 611.681 286.256 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 604.494 Tm
+0 g
+(KB_DATA_P     equ 60h             ;Keyboard data port)Tj
+ET
+1 g
+0 593.649 367.272 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 586.462 Tm
+0 g
+(OB_FULL       equ 1               ;Bit 0 in the keyboard status port)Tj
+ET
+1 g
+0 584.633 361.871 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 577.446 Tm
+0 g
+(                                  ;A character in the output buffer)Tj
+ET
+1 g
+0 575.617 367.272 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 568.43 Tm
+0 g
+(IB_FULL       equ 2               ;Bit 1 in the keyboard status port)Tj
+ET
+1 g
+0 566.601 356.47 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 559.414 Tm
+0 g
+(                                  ;A character in the input buffer)Tj
+ET
+1 g
+0 548.569 334.866 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 541.382 Tm
+0 g
+(ACK_SIGNAL    equ 0fah            ;Keyboard acknowledge signal)Tj
+ET
+1 g
+0 539.553 291.657 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 532.366 Tm
+0 g
+(SET_TYPEM     equ 0f3h            ;Set key repeat code)Tj
+ET
+1 g
+0 521.522 280.855 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 514.334 Tm
+0 g
+(MAX_TRY       equ 3               ;Number of retries)Tj
+ET
+1 g
+0 503.49 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 496.302 Tm
+0 g
+(;== Program code ======================================================)Tj
+ET
+1 g
+0 485.458 291.657 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 478.271 Tm
+0 g
+(code      segment para 'CODE'     ;Define CODE segment)Tj
+ET
+1 g
+0 467.426 102.62 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 460.239 Tm
+0 g
+(          org  100h)Tj
+ET
+1 g
+0 449.394 275.454 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 442.207 Tm
+0 g
+(          assume cs:code, ds:code, ss:code, es:code)Tj
+ET
+1 g
+0 431.362 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 424.175 Tm
+0 g
+(;----------------------------------------------------------------------)Tj
+ET
+1 g
+0 422.346 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 415.159 Tm
+0 g
+(;-- SET_TYPM: Determines the key repeat rate to be sent to the  -------)Tj
+ET
+1 g
+0 413.33 183.636 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 406.143 Tm
+0 g
+(;--           keyboard controller.)Tj
+ET
+1 g
+0 404.314 189.037 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 397.127 Tm
+0 g
+(;-- Info    : Set up as a NEAR call)Tj
+ET
+1 g
+0 395.298 324.064 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 388.111 Tm
+0 g
+(set_typm   proc near              ;GW expects FAR procedures)Tj
+ET
+1 g
+0 377.266 307.861 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 370.079 Tm
+0 g
+(sframe0   struc                   ;Stack access structure)Tj
+ET
+1 g
+0 368.25 232.246 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 361.063 Tm
+0 g
+(bp0        dw ?                   ;Store BP)Tj
+ET
+1 g
+0 359.234 340.267 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 352.047 Tm
+0 g
+(ret_adr0   dd ?                   ;Return address to the caller)Tj
+ET
+1 g
+0 350.219 259.251 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 343.031 Tm
+0 g
+(                                  ;\(FAR address\))Tj
+ET
+1 g
+0 341.203 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 334.015 Tm
+0 g
+(trate0      dw ?                  ;Address of the var with the rep rate)Tj
+ET
+1 g
+0 332.187 297.059 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 324.999 Tm
+0 g
+(sframe0    ends                   ;End of the structure)Tj
+ET
+1 g
+0 314.155 329.465 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 306.967 Tm
+0 g
+(frame      equ [ bp - bp0 ]       ;Address structure elements)Tj
+ET
+1 g
+0 296.123 340.267 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 288.936 Tm
+0 g
+(                                  ;Turbo executes the following)Tj
+ET
+1 g
+0 287.107 313.262 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 279.92 Tm
+0 g
+(;           push bp                ;Push BP onto the stack)Tj
+ET
+1 g
+0 278.091 264.652 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 270.904 Tm
+0 g
+(;           mov  bp,sp             ;Move SP to BP)Tj
+ET
+1 g
+0 260.059 307.861 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 252.872 Tm
+0 g
+(           xor  dl,dl             ;Assume transfer failed)Tj
+ET
+1 g
+0 251.043 367.272 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 243.856 Tm
+0 g
+(           mov  ah,SET_TYPEM      ;Set command code for key rep rate)Tj
+ET
+1 g
+0 242.027 286.256 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 234.84 Tm
+0 g
+(           cli                    ;Disable interrupts)Tj
+ET
+1 g
+0 233.011 307.861 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 225.824 Tm
+0 g
+(           call send_kb           ;Send to the controller)Tj
+ET
+1 g
+0 223.995 297.059 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 216.808 Tm
+0 g
+(           jne  error             ;Error? Yes --> Error)Tj
+ET
+1 g
+0 205.963 378.074 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 198.776 Tm
+0 g
+(           mov  ah,byte ptr frame.trate0   ;Get TYPRATE variable addr.)Tj
+ET
+1 g
+0 196.947 307.861 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 189.76 Tm
+0 g
+(           call send_kb           ;Send to the controller)Tj
+ET
+1 g
+0 187.931 297.059 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 180.744 Tm
+0 g
+(           jne  error             ;Error? Yes --> Error)Tj
+ET
+1 g
+0 169.9 334.866 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 162.712 Tm
+0 g
+(           inc  dl               ;Everything O.K., return TRUE)Tj
+ET
+1 g
+0 151.868 280.855 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 144.68 Tm
+0 g
+(error:     sti                    ;Enable interrupts)Tj
+ET
+1 g
+0 142.852 307.861 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 135.664 Tm
+0 g
+(           mov  [bp-1],dl         ;Put error static there)Tj
+ET
+1 g
+0 133.836 291.657 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 126.649 Tm
+0 g
+(           pop  bp                ;Pop BP off of stack)Tj
+ET
+1 g
+0 124.82 307.861 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 117.633 Tm
+0 g
+(           jmp ende               ;Return to Turbo Pascal)Tj
+ET
+1 g
+0 115.804 81.016 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 108.617 Tm
+0 g
+(set_typm   endp)Tj
+ET
+1 g
+0 97.772 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 90.585 Tm
+0 g
+(;----------------------------------------------------------------------)Tj
+ET
+1 g
+0 88.756 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 81.569 Tm
+0 g
+(;-- SEND_KB: Sends a byte to the keyboard controller ------------------)Tj
+ET
+1 g
+0 79.74 210.641 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 72.553 Tm
+0 g
+(;-- Input    : AH = the byte to be sent)Tj
+ET
+1 g
+0 70.724 178.235 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 63.537 Tm
+0 g
+(;-- Output   : Zero flag=0: Error)Tj
+ET
+1 g
+0 61.708 172.834 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 54.521 Tm
+0 g
+(;--            Zero flag=1: O.K.)Tj
+ET
+1 g
+0 52.692 216.043 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 45.505 Tm
+0 g
+(;-- Registers: AX and FLAGS are affected)Tj
+ET
+1 g
+0 43.676 351.069 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 36.489 Tm
+0 g
+(;-- Info     : this routine is intended for use only within this )Tj
+ET
+1 g
+0 34.66 113.422 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 27.473 Tm
+0 g
+(;--            module)Tj
+ET
+endstream
+endobj
+6 0 obj
+<<
+/ProcSet [/PDF /Text]
+/ColorSpace <</DefaultRGB 1 0 R>>
+/Font <<
+/F2 7 0 R
+>>
+>>
+endobj
+10 0 obj
+<<
+/Filter /LZWDecode
+/Width 77
+/Height 99
+/BitsPerComponent 8
+/ColorSpace [/Indexed /DeviceRGB 255 2 0 R]
+/Length 488
+>>
+stream
+Ä+ P&ª^	Ç¬aP∏d6àC–1§V-àƒ„Âdb;ã∆°px¥v?è»%PôÆ]/àKf9§ 'ÉI°≤â‘ísöLh49Ñ⁄ú…©RJ]y?¢B®’§∆GèOj
+MVYWõ¬ßö<¶¡LØK'v*DÓÕdÉ‹lî:5¬≥¥⁄°ñ€ùÓŸyå‡0P∫úﬁõL•€ppÃ..£u∞ﬂdxjDÎêßB/∑ÌÜí†ƒÓwiıˇ;XÀW1ˆª-ÉMÜ≤Â/9ä›‚«XÀ€©Q∂;æ¡cp˜)Ó'Ai∆&∫Œ.nÂI ÒÓöÕÜ+qª ÈÎ€M›„[©Èt˘\èí∑Ïk|∑Ø^Æ˝™Û”Ôùo4èªÒ‚˙˘1[ááfˆ™è‹ ç¿M‚ ◊?Í"¥‡@∞,@≥å˙(ËØåÀ¸¢≠œÑä6êöPıAê€CAÖCB_≈Hl!≥Pº ëD≠ƒ˜E©T^˛§¨‰?Ønƒe«)\Y"ΩíBC%@íb1#…RÑë)H≤§s+E≤ƒU-E‰M/DS71A”$3Hít5Msd97MÛÑO9!”C€;?S¢%=N≥‰]?7Ù•APt"<<¥C«E9TdÅCQÕı"‹–∆Ω&≈“Ï2¡
+»
+endstream
+endobj
+11 0 obj
+<<
+/Length 5135
+>>
+stream
+1 g
+0 792 102.62 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 784.813 Tm
+0 Tr
+0 g
+0 Tc
+0 Tw
+(send_kb   proc near)Tj
+ET
+1 g
+0 773.968 356.47 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 766.781 Tm
+0 g
+(          push cx                 ;Push all registers used in this)Tj
+ET
+1 g
+0 764.952 307.861 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 757.765 Tm
+0 g
+(          push bx                 ;routine onto the stack)Tj
+ET
+1 g
+0 746.92 329.465 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 739.733 Tm
+0 g
+(          mov  bl,MAX_TRY         ;Maximum of MAX_TRY retries)Tj
+ET
+1 g
+0 728.888 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 721.701 Tm
+0 g
+(          ;-- Wait until the controller is ready to receive data ------)Tj
+ET
+1 g
+0 710.857 340.267 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 703.669 Tm
+0 g
+(skb_1:    xor  cx,cx              ;Maximum of 65536 loop passes)Tj
+ET
+1 g
+0 701.841 361.871 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 694.653 Tm
+0 g
+(skb_2:    in   al,KB_STATUS_P     ;Read contents of the status port)Tj
+ET
+1 g
+0 692.825 372.673 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 685.637 Tm
+0 g
+(          test al,IB_FULL         ;Still a char. in the input buffer?)Tj
+ET
+1 g
+0 683.809 259.251 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 676.621 Tm
+0 g
+(          loopne skb_2            ;yes --> SKB_2)Tj
+ET
+1 g
+0 665.777 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 658.589 Tm
+0 g
+(          ;-- Send character to the controller ------------------------)Tj
+ET
+1 g
+0 647.745 291.657 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 640.558 Tm
+0 g
+(          mov  al,ah              ;Get character in AL)Tj
+ET
+1 g
+0 638.729 356.47 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 631.542 Tm
+0 g
+(          out  KB_DATA_P,al       ;Send character to the data port)Tj
+ET
+1 g
+0 629.713 361.871 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 622.526 Tm
+0 g
+(skb_3:    in   al,KB_STATUS_P     ;Read contents of the status port)Tj
+ET
+1 g
+0 620.697 340.267 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 613.51 Tm
+0 g
+(          test al,OB_FULL         ;Answer in the output buffer?)Tj
+ET
+1 g
+0 611.681 253.85 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 604.494 Tm
+0 g
+(          loope skb_3             ;No --> SKB_3)Tj
+ET
+1 g
+0 593.649 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 586.462 Tm
+0 g
+(          ;-- Get reply from controller and evaluate ------------------)Tj
+ET
+1 g
+0 575.617 324.064 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 568.43 Tm
+0 g
+(          in   al,KB_DATA_P       ;Read reply from data port)Tj
+ET
+1 g
+0 566.601 334.866 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 559.414 Tm
+0 g
+(          cmp  al,ACK_SIGNAL      ;Was the character accepted?)Tj
+ET
+1 g
+0 557.585 313.262 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 550.398 Tm
+0 g
+(          je   skb_end            ;Yes --> Everything O.K.)Tj
+ET
+1 g
+0 539.553 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 532.366 Tm
+0 g
+(          ;-- The character was not accepted --------------------------)Tj
+ET
+1 g
+0 521.522 313.262 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 514.334 Tm
+0 g
+(          dec  bl                 ;Decrement error counter)Tj
+ET
+1 g
+0 512.506 259.251 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 505.318 Tm
+0 g
+(          jne  skb_2              ;Retries left?)Tj
+ET
+1 g
+0 503.49 259.251 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 496.302 Tm
+0 g
+(                                  ;Yes --> SKB_2)Tj
+ET
+1 g
+0 485.458 329.465 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 478.271 Tm
+0 g
+(          or   bl,1               ;NO --> Set zero flag to 0,)Tj
+ET
+1 g
+0 476.442 291.657 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 469.255 Tm
+0 g
+(                                  ;indicating an error)Tj
+ET
+1 g
+0 458.41 329.465 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 451.223 Tm
+0 g
+(skb_end:  pop  bx                 ;Pop registers off of stack)Tj
+ET
+1 g
+0 449.394 183.636 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 442.207 Tm
+0 g
+(          pop  cx                 )Tj
+ET
+1 g
+0 440.378 275.454 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 433.191 Tm
+0 g
+(          ret                     ;Return to caller)Tj
+ET
+1 g
+0 422.346 75.615 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 415.159 Tm
+0 g
+(send_kb   endp)Tj
+ET
+1 g
+0 404.314 318.663 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 397.127 Tm
+0 g
+(;----------------------------------------------------------)Tj
+ET
+1 g
+0 395.298 129.626 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 388.111 Tm
+0 g
+(ende          label near)Tj
+ET
+1 g
+0 386.282 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 379.095 Tm
+0 g
+(;== End ===============================================================)Tj
+ET
+1 g
+0 368.25 275.454 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 361.063 Tm
+0 g
+(code      ends                    ;End code segment)Tj
+ET
+1 g
+0 359.234 124.224 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 352.047 Tm
+0 g
+(          end  set_typm)Tj
+ET
+endstream
+endobj
+12 0 obj
+<<
+/ProcSet [/PDF /Text]
+/ColorSpace <</DefaultRGB 1 0 R>>
+/Font <<
+/F2 7 0 R
+>>
+>>
+endobj
+7 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F2
+/Encoding 13 0 R
+/BaseFont /Courier
+>>
+endobj
+13 0 obj
+<<
+/Type /Encoding
+/Differences [
+ 0/grave/acute/circumflex/tilde/macron/breve/dotaccent/dieresis
+/ring/cedilla/hungarumlaut/ogonek/caron/dotlessi 39/quotesingle 96/grave
+ 127/bullet/bullet/bullet/quotesinglbase/florin/quotedblbase/ellipsis/dagger
+/daggerdbl/circumflex/perthousand/Scaron/guilsinglleft/OE/bullet/bullet
+/bullet/bullet/quoteleft/quoteright/quotedblleft/quotedblright/bullet/endash
+/emdash/tilde/trademark/scaron/guilsinglright/oe/bullet/bullet
+/Ydieresis/space 164/currency 166/brokenbar 168/dieresis/copyright/ordfeminine 172/logicalnot
+/hyphen/registered/macron/degree/plusminus/twosuperior/threesuperior/acute
+/mu 183/periodcentered/cedilla/onesuperior/ordmasculine 188/onequarter/onehalf/threequarters
+ 192/Agrave/Aacute/Acircumflex/Atilde/Adieresis/Aring/AE/Ccedilla
+/Egrave/Eacute/Ecircumflex/Edieresis/Igrave/Iacute/Icircumflex/Idieresis
+/Eth/Ntilde/Ograve/Oacute/Ocircumflex/Otilde/Odieresis/multiply
+/Oslash/Ugrave/Uacute/Ucircumflex/Udieresis/Yacute/Thorn/germandbls
+/agrave/aacute/acircumflex/atilde/adieresis/aring/ae/ccedilla
+/egrave/eacute/ecircumflex/edieresis/igrave/iacute/icircumflex/idieresis
+/eth/ntilde/ograve/oacute/ocircumflex/otilde/odieresis/divide
+/oslash/ugrave/uacute/ucircumflex/udieresis/yacute/thorn/ydieresis
+]
+>>
+endobj
+3 0 obj
+<<
+/Type /Page
+/Parent 8 0 R
+/Resources 6 0 R
+/Contents 5 0 R
+/Thumb 4 0 R
+>>
+endobj
+9 0 obj
+<<
+/Type /Page
+/Parent 8 0 R
+/Resources 12 0 R
+/Contents 11 0 R
+/Thumb 10 0 R
+>>
+endobj
+8 0 obj
+<<
+/Type /Pages
+/Kids [3 0 R 9 0 R ]
+/Count 2
+/MediaBox [0 0 612 792 ]
+>>
+endobj
+14 0 obj
+<<
+/Type /Catalog
+/Pages 8 0 R
+>>
+endobj
+15 0 obj
+<<
+/CreationDate (D:19960122135437)
+/Producer (Acrobat Distiller 2.0 for Windows)
+>>
+endobj
+xref
+0 16
+0000000000 65535 f
+0000000017 00000 n
+0000000182 00000 n
+0000019401 00000 n
+0000000736 00000 n
+0000001529 00000 n
+0000011929 00000 n
+0000017995 00000 n
+0000019608 00000 n
+0000019503 00000 n
+0000012037 00000 n
+0000012692 00000 n
+0000017886 00000 n
+0000018099 00000 n
+0000019705 00000 n
+0000019761 00000 n
+trailer
+<<
+/Size 16
+/Root 14 0 R
+/Info 15 0 R
+/ID [<ac09b6daa734acbdf3dc6fa50dc69104><ac09b6daa734acbdf3dc6fa50dc69104>]
+>>
+startxref
+19868
+%%EOF
+14 0 obj
+<< 
+/Type /Catalog 
+/Pages 8 0 R 
+/Outlines 16 0 R 
+/OpenAction [ 3 0 R /FitBH -32768 ] 
+>> 
+endobj
+15 0 obj
+<< 
+/CreationDate (D:19960122135437)
+/Producer (Acrobat Distiller 2.0 for Windows)
+/ModDate (D:19960122155707)
+>> 
+endobj
+16 0 obj
+<< 
+/Count 0 
+/Type /Outlines 
+>> 
+endobj
+xref
+0 1 
+0000000000 65535 f
+14 3 
+0000020356 00000 n
+0000020473 00000 n
+0000020611 00000 n
+trailer
+<<
+/Size 17
+/Info 15 0 R 
+/Root 14 0 R 
+/Prev 19868 
+/ID[<ac09b6daa734acbdf3dc6fa50dc69104><0b0b6351cc9bd501a629e691772a723c>]
+>>
+startxref
+20668
+%%EOF

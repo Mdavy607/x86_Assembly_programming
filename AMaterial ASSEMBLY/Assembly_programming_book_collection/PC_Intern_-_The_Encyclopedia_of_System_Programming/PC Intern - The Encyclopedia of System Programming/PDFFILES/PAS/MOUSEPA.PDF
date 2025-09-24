@@ -1,0 +1,888 @@
+%PDF-1.1
+%‚„œ”
+1 0 obj
+[/CalRGB
+<<
+/WhitePoint [0.9505 1 1.089]
+/Gamma [1.8 1.8 1.8]
+/Matrix [0.4497 0.2446 0.02518 0.3163 0.672 0.1412 0.1845 0.08334 0.9227]
+>>
+]
+endobj
+2 0 obj
+<<
+/Filter [/ASCII85Decode /LZWDecode ]
+/Length 459
+>>
+stream
+J,g]g+e/h_!_gCtO=0f)$P%cIi8Zdfc5&3j_8$7g.@L`YKUJNGBP\poR=_;Dl'P(T
+(7Boo^^S:71(MN]ZQX/+Cbu.lK"p74pe1T%s.DY%&\1TdJhr54.M9au6>79n6`Q:4
+PbLSZTLEE(8E@'*1mg_*eTnN*;*'V3+gm-EEetX%;Bo$ur2ss*N`.-!.kG_q6GDD'
+dKoL!8Ka#EV,@V!\j8ZFbp6EE<9cn=N6j<M8Q?[#7"dq'1>0nf;(&;QU6bUD')c@\
+9-d\DA=cZ0Q>gIM$$;cd2O@&a;X,Nn_a<?V-PVE%?Sf]idH6WRZqHGq]Zm<uCi"]?
+Stg(<gV-H9NB<SA\T=sN)Il%(BDIak7/H&mV!kmDUo4X;8;]V>P(]I1aRc(K1^ue>
+gF/(+GaKo$qneLWDrQ#;5\S(\$q'LM9bYJX9N;hHO_e;>`Y"/'J:I~>
+endstream
+endobj
+4 0 obj
+<<
+/Filter /LZWDecode
+/Width 77
+/Height 99
+/BitsPerComponent 8
+/ColorSpace [/Indexed /DeviceRGB 255 2 0 R]
+/Length 573
+>>
+stream
+Ä5‡P%c^ÉBa8d2ÖBa±8§VÅãF`ë®‰v=åG‰R9$ZC%îJc“x‹eY/ÉAb3)l™G,è¡ÊI‹⁄S8üPeR…|ˆEùQhSÍ%"<§RÈt⁄Ñ6ù4©M®ö‰jÅF£Ãf6
+ÏÆE;§÷,∂i%¢…kØ[fì´ ’pãﬁ/P⁄›ÓÀ'òTa’ÀΩj˝~@œj0¸.WJ±c™W‹ïO+p¶„q≤¨‹£)ó¶d1x-:ÎóœË(ujU“-I¡ÎvYŸ.¶=êÅ‚‚WjŒ€Uµﬂ◊13k•œëÆÔ∂˚é5i$Âpc¯ö5_n±È·t˛K'Çâr¯‹…møﬁ°t}]3s»‹Ï;ïkSü"œÛnµﬂﬂ&ç-	‚∆7ÔS⁄ä∫écÁ¢p4æ'/≥ΩÎ‘†pº0kØØÚk±™Ï⁄+ƒ(ÃCn$”ƒNÀÛ;±JoD€)=pÏkGQ<e«í∂÷∆PÇ'"H∞ÀÏ¿…2TóE2öº h‰5
+ΩLÇ‡ÀR´lÎ-Õõp›ÃoL´+Iq⁄™Ÿ≤3+{Jd]1,Ssœ3§ ∑-£∞Íj◊¿ê$ø©l”ÈBOÃW5<#xÚœîSY5Nj´%+¡ÛÚ#@4sl?H“Sìü&Ku1TÒ[Q”q£IV≠4Déç≥µ%iIŒ3ΩŒŒ—Evä?+Må‚∆≈RˆÀ≤ù5PUt\ΩVZ¨áG…∂ºˇ"ŸqÕÜä
+»
+endstream
+endobj
+5 0 obj
+<<
+/Length 9397
+>>
+stream
+1 g
+0 792 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 784.813 Tm
+0 Tr
+0 g
+0 Tc
+(;**********************************************************************;)Tj
+ET
+1 g
+0 782.984 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 775.797 Tm
+0 g
+0 Tw
+(;*                             M O U S E P A                          *;)Tj
+ET
+1 g
+0 773.968 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 766.781 Tm
+0 g
+(;*--------------------------------------------------------------------*;)Tj
+ET
+1 g
+0 764.952 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 757.765 Tm
+0 g
+(;*    Task           : Create mouse called event handler for use with *;)Tj
+ET
+1 g
+0 755.936 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 748.749 Tm
+0 g
+(;*                     a Turbo Pascal program.                        *;)Tj
+ET
+1 g
+0 746.92 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 739.733 Tm
+0 g
+(;*--------------------------------------------------------------------*;)Tj
+ET
+1 g
+0 737.904 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 730.717 Tm
+0 g
+(;*    Author         : MICHAEL TISCHER                                *;)Tj
+ET
+1 g
+0 728.888 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 721.701 Tm
+0 g
+(;*    Developed on   : 04/24/1989                                     *;)Tj
+ET
+1 g
+0 719.872 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 712.685 Tm
+0 g
+(;*    Last update    : 04/24/1989                                     *;)Tj
+ET
+1 g
+0 710.857 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 703.669 Tm
+0 g
+(;*--------------------------------------------------------------------*;)Tj
+ET
+1 g
+0 701.841 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 694.653 Tm
+0 g
+(;*    assembly       : MASM /MX MOUSEPA;   or                         *;)Tj
+ET
+1 g
+0 692.825 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 685.637 Tm
+0 g
+(;*                     TASM -MX MOUSEPA                               *;)Tj
+ET
+1 g
+0 683.809 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 676.621 Tm
+0 g
+(;*                     ... add to MOUSEP program code                 *;)Tj
+ET
+1 g
+0 674.793 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 667.605 Tm
+0 g
+(;**********************************************************************;)Tj
+ET
+1 g
+0 656.761 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 649.574 Tm
+0 g
+(;== Data segment =======================================================)Tj
+ET
+1 g
+0 638.729 140.428 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 631.542 Tm
+0 g
+(DATA   segment word public)Tj
+ET
+1 g
+0 629.713 372.673 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 622.526 Tm
+0 g
+(DATA   ends                       ;note--no variables in this program)Tj
+ET
+1 g
+0 611.681 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 604.494 Tm
+0 g
+(;== Program ============================================================)Tj
+ET
+1 g
+0 593.649 270.053 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 586.462 Tm
+0 g
+(CODE   segment byte public        ;Program segment)Tj
+ET
+1 g
+0 575.617 378.074 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 568.43 Tm
+0 g
+(       assume CS:CODE             ;CS points to the code segment whose)Tj
+ET
+1 g
+0 566.601 378.074 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 559.414 Tm
+0 g
+(                                  ;contents are unknown to DS, SS & ES)Tj
+ET
+1 g
+0 548.569 345.668 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 541.382 Tm
+0 g
+(public     AssmHand               ;Allows the TP program to read)Tj
+ET
+1 g
+0 539.553 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 532.366 Tm
+0 g
+(                                  ;the address of the assembler handlers)Tj
+ET
+1 g
+0 521.522 345.668 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 514.334 Tm
+0 g
+(extrn     MouEventHandler : near  ;TP event handler to be called)Tj
+ET
+1 g
+0 503.49 372.673 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 496.302 Tm
+0 g
+(active    db  0                   ;points to whether a call can occur)Tj
+ET
+1 g
+0 485.458 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 478.271 Tm
+0 g
+(;-----------------------------------------------------------------------)Tj
+ET
+1 g
+0 476.442 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 469.255 Tm
+0 g
+(;-- AssmHand: The event handler which first calls the mouse driver, then)Tj
+ET
+1 g
+0 467.426 280.855 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 460.239 Tm
+0 g
+(;--           calls the TP MouEventHandler procedure)Tj
+ET
+1 g
+0 458.41 243.048 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 451.223 Tm
+0 g
+(;--           Direct call from TP not allowed)Tj
+ET
+1 g
+0 440.378 102.62 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 433.191 Tm
+0 g
+(AssmHand   proc far)Tj
+ET
+1 g
+0 422.346 334.866 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 415.159 Tm
+0 g
+(           ;-- First save all processor registers on stack ---)Tj
+ET
+1 g
+0 404.314 270.053 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 397.127 Tm
+0 g
+(           cmp  active,0           ;Call done yet?)Tj
+ET
+1 g
+0 395.298 313.262 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 388.111 Tm
+0 g
+(           jne  ende               ;NO --> Don't exit call)Tj
+ET
+1 g
+0 377.266 307.861 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 370.079 Tm
+0 g
+(           mov  active,1           ;No more calls, please)Tj
+ET
+1 g
+0 359.234 97.219 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 352.047 Tm
+0 g
+(           push ax)Tj
+ET
+1 g
+0 350.219 97.219 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 343.031 Tm
+0 g
+(           push bx)Tj
+ET
+1 g
+0 341.203 97.219 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 334.015 Tm
+0 g
+(           push cx)Tj
+ET
+1 g
+0 332.187 97.219 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 324.999 Tm
+0 g
+(           push dx)Tj
+ET
+1 g
+0 323.171 97.219 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 315.983 Tm
+0 g
+(           push di)Tj
+ET
+1 g
+0 314.155 97.219 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 306.967 Tm
+0 g
+(           push si)Tj
+ET
+1 g
+0 305.139 97.219 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 297.952 Tm
+0 g
+(           push bp)Tj
+ET
+1 g
+0 296.123 97.219 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 288.936 Tm
+0 g
+(           push es)Tj
+ET
+1 g
+0 287.107 97.219 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 279.92 Tm
+0 g
+(           push ds)Tj
+ET
+1 g
+0 269.075 372.673 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 261.888 Tm
+0 g
+(           ;-- Push arguments for TP function call onto stack -------)Tj
+ET
+1 g
+0 260.059 113.422 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 252.872 Tm
+0 g
+(           ;-- Call: )Tj
+ET
+1 g
+0 251.043 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 243.856 Tm
+0 g
+(           ;--   MouEventHandler \(EvFlags, ButStatus, x , y : integer \);)Tj
+ET
+1 g
+0 233.011 334.866 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 225.824 Tm
+0 g
+(           push ax                ;Push event flags onto stack)Tj
+ET
+1 g
+0 223.995 378.074 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 216.808 Tm
+0 g
+(           push bx                ;Push mouse button status onto stack)Tj
+ET
+1 g
+0 205.963 361.871 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 198.776 Tm
+0 g
+(           mov  di,cx             ;Move horizontal ordinate onto DI)Tj
+ET
+1 g
+0 196.947 345.668 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 189.76 Tm
+0 g
+(           mov  cl,3              ;Counter for coordinate number)Tj
+ET
+1 g
+0 178.915 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 171.728 Tm
+0 g
+(           shr  di,cl             ;Divide DI \(horizontal ord.\) by 8 and)Tj
+ET
+1 g
+0 169.9 270.053 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 162.712 Tm
+0 g
+(           push di                ;push onto stack)Tj
+ET
+1 g
+0 151.868 372.673 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 144.68 Tm
+0 g
+(           shr  dx,cl             ;Divide DX \(vertical ord.\) by 8 and)Tj
+ET
+1 g
+0 142.852 270.053 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 135.664 Tm
+0 g
+(           push dx                ;push onto stack)Tj
+ET
+1 g
+0 124.82 372.673 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 117.633 Tm
+0 g
+(           mov  ax,DATA           ;Segment address of data segment AX)Tj
+ET
+1 g
+0 115.804 361.871 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 108.617 Tm
+0 g
+(           mov  ds,ax             ;Move data from AX to DS register)Tj
+ET
+1 g
+0 97.772 280.855 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 90.585 Tm
+0 g
+(           call  MouEventHandler  ;Call TP procedure)Tj
+ET
+1 g
+0 79.74 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 72.553 Tm
+0 g
+(           ;-- Get reserved registers from stack -----------------------)Tj
+ET
+1 g
+0 61.708 97.219 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 54.521 Tm
+0 g
+(           pop  ds)Tj
+ET
+1 g
+0 52.692 97.219 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 45.505 Tm
+0 g
+(           pop  es)Tj
+ET
+1 g
+0 43.676 97.219 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 36.489 Tm
+0 g
+(           pop  bp)Tj
+ET
+1 g
+0 34.66 97.219 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 27.473 Tm
+0 g
+(           pop  si)Tj
+ET
+1 g
+0 25.644 97.219 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 18.457 Tm
+0 g
+(           pop  di)Tj
+ET
+endstream
+endobj
+6 0 obj
+<<
+/ProcSet [/PDF /Text]
+/ColorSpace <</DefaultRGB 1 0 R>>
+/Font <<
+/F2 7 0 R
+>>
+>>
+endobj
+10 0 obj
+<<
+/Filter /LZWDecode
+/Width 77
+/Height 99
+/BitsPerComponent 8
+/ColorSpace [/Indexed /DeviceRGB 255 2 0 R]
+/Length 321
+>>
+stream
+Ä5‡P8≤ÑBaP∏d6@¬‡Õxú>-åB‚0®úV3êCcpòÏÜM'àD†ÚâdÇG-òKeI*≤=ÉM¶—Iº∆3üPc(‘‚/:ùœ(¥ö*ÅM®C(îX2£Pß’ÎP*ÕnØ]ØV,66ΩNI=ïUg5Kf—ù“*÷Kí}uªL/ôeÓ˘'ø_‰8	ÖåaÒlV.ç«T≤7|ú«!ïÑeÛ<÷nÀûîgsz,∆ì+¶…Í2:¨v≥Æƒl0ª,“ˇ∂æn/;´∂ÚÈ†¿p$€Îo∆ór0‹™3ŒãÒ,=*˜R∑÷≠v+˝grﬁ«¯$^,óíùÊÛ˙3>Ø_≥9Ó˜¸3ˇ.’GÎb˙|æΩ7˙°?Í ?0+¯˝@l¥¿œtΩAê<ˆAÈh¨ÄÄ
+endstream
+endobj
+11 0 obj
+<<
+/Length 1338
+>>
+stream
+1 g
+0 792 97.219 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 784.813 Tm
+0 Tr
+0 g
+0 Tc
+0 Tw
+(           pop  dx)Tj
+ET
+1 g
+0 782.984 97.219 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 775.797 Tm
+0 g
+(           pop  cx)Tj
+ET
+1 g
+0 773.968 97.219 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 766.781 Tm
+0 g
+(           pop  bx)Tj
+ET
+1 g
+0 764.952 97.219 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 757.765 Tm
+0 g
+(           pop  ax)Tj
+ET
+1 g
+0 746.92 264.652 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 739.733 Tm
+0 g
+(           mov  active,0          ;Re-enable call)Tj
+ET
+1 g
+0 728.888 307.861 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 721.701 Tm
+0 g
+(ende:      ret                    ;Return to mouse driver)Tj
+ET
+1 g
+0 710.857 81.016 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 703.669 Tm
+0 g
+(AssmHand   endp)Tj
+ET
+1 g
+0 692.825 399.679 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 685.637 Tm
+0 g
+(;-------------------------------------------------------------------------)Tj
+ET
+1 g
+0 674.793 291.657 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 667.605 Tm
+0 g
+(CODE       ends                   ;End of code segment)Tj
+ET
+1 g
+0 665.777 264.652 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 658.589 Tm
+0 g
+(           end                    ;End of program)Tj
+ET
+endstream
+endobj
+12 0 obj
+<<
+/ProcSet [/PDF /Text]
+/ColorSpace <</DefaultRGB 1 0 R>>
+/Font <<
+/F2 7 0 R
+>>
+>>
+endobj
+7 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F2
+/Encoding 13 0 R
+/BaseFont /Courier
+>>
+endobj
+13 0 obj
+<<
+/Type /Encoding
+/Differences [
+ 0/grave/acute/circumflex/tilde/macron/breve/dotaccent/dieresis
+/ring/cedilla/hungarumlaut/ogonek/caron/dotlessi 39/quotesingle 96/grave
+ 127/bullet/bullet/bullet/quotesinglbase/florin/quotedblbase/ellipsis/dagger
+/daggerdbl/circumflex/perthousand/Scaron/guilsinglleft/OE/bullet/bullet
+/bullet/bullet/quoteleft/quoteright/quotedblleft/quotedblright/bullet/endash
+/emdash/tilde/trademark/scaron/guilsinglright/oe/bullet/bullet
+/Ydieresis/space 164/currency 166/brokenbar 168/dieresis/copyright/ordfeminine 172/logicalnot
+/hyphen/registered/macron/degree/plusminus/twosuperior/threesuperior/acute
+/mu 183/periodcentered/cedilla/onesuperior/ordmasculine 188/onequarter/onehalf/threequarters
+ 192/Agrave/Aacute/Acircumflex/Atilde/Adieresis/Aring/AE/Ccedilla
+/Egrave/Eacute/Ecircumflex/Edieresis/Igrave/Iacute/Icircumflex/Idieresis
+/Eth/Ntilde/Ograve/Oacute/Ocircumflex/Otilde/Odieresis/multiply
+/Oslash/Ugrave/Uacute/Ucircumflex/Udieresis/Yacute/Thorn/germandbls
+/agrave/aacute/acircumflex/atilde/adieresis/aring/ae/ccedilla
+/egrave/eacute/ecircumflex/edieresis/igrave/iacute/icircumflex/idieresis
+/eth/ntilde/ograve/oacute/ocircumflex/otilde/odieresis/divide
+/oslash/ugrave/uacute/ucircumflex/udieresis/yacute/thorn/ydieresis
+]
+>>
+endobj
+3 0 obj
+<<
+/Type /Page
+/Parent 8 0 R
+/Resources 6 0 R
+/Contents 5 0 R
+/Thumb 4 0 R
+>>
+endobj
+9 0 obj
+<<
+/Type /Page
+/Parent 8 0 R
+/Resources 12 0 R
+/Contents 11 0 R
+/Thumb 10 0 R
+>>
+endobj
+8 0 obj
+<<
+/Type /Pages
+/Kids [3 0 R 9 0 R ]
+/Count 2
+/MediaBox [0 0 612 792 ]
+>>
+endobj
+14 0 obj
+<<
+/Type /Catalog
+/Pages 8 0 R
+>>
+endobj
+15 0 obj
+<<
+/CreationDate (D:19960122134956)
+/Producer (Acrobat Distiller 2.0 for Windows)
+>>
+endobj
+xref
+0 16
+0000000000 65535 f
+0000000017 00000 n
+0000000182 00000 n
+0000014438 00000 n
+0000000736 00000 n
+0000001475 00000 n
+0000010930 00000 n
+0000013032 00000 n
+0000014645 00000 n
+0000014540 00000 n
+0000011038 00000 n
+0000011526 00000 n
+0000012923 00000 n
+0000013136 00000 n
+0000014742 00000 n
+0000014798 00000 n
+trailer
+<<
+/Size 16
+/Root 14 0 R
+/Info 15 0 R
+/ID [<8866656ed921f89a687510227a0994ed><8866656ed921f89a687510227a0994ed>]
+>>
+startxref
+14905
+%%EOF
+14 0 obj
+<< 
+/Type /Catalog 
+/Pages 8 0 R 
+/Outlines 16 0 R 
+/OpenAction [ 3 0 R /FitBH -32768 ] 
+>> 
+endobj
+15 0 obj
+<< 
+/CreationDate (D:19960122134956)
+/Producer (Acrobat Distiller 2.0 for Windows)
+/ModDate (D:19960122154958)
+>> 
+endobj
+16 0 obj
+<< 
+/Count 0 
+/Type /Outlines 
+>> 
+endobj
+xref
+0 1 
+0000000000 65535 f
+14 3 
+0000015393 00000 n
+0000015510 00000 n
+0000015648 00000 n
+trailer
+<<
+/Size 17
+/Info 15 0 R 
+/Root 14 0 R 
+/Prev 14905 
+/ID[<8866656ed921f89a687510227a0994ed><385ed07cd3d747e9e9ec082e97c60383>]
+>>
+startxref
+15705
+%%EOF

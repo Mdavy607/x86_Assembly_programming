@@ -1,0 +1,23 @@
+06/25/96 17:01:27: Starting build.
+06/25/96 17:01:27: Connecting to index.
+06/25/96 17:01:28: Searching: D:\PCINTERN.CD\BOOKFILE
+06/25/96 17:01:28: Indexing 4 documents.
+06/25/96 17:01:29: Extracting from d:\pcintern.cd\bookfile\appendix.pdf.
+06/25/96 17:01:46: D:\PCINTERN.CD\BOOKFILE\APPENDIX.PDF: Page 48 had an error.
+06/25/96 17:02:33: Extracting from d:\pcintern.cd\bookfile\index_pc.pdf.
+06/25/96 17:02:35: Extracting from d:\pcintern.cd\bookfile\pcintern.pdf.
+06/25/96 17:05:07: Search engine is reextracting text from D:\PCINTERN.CD\BOOKFILE\PCINTERN.PDF after writing a temporary index.
+06/25/96 17:05:07: Extracting from d:\pcintern.cd\bookfile\pcintern.pdf.
+06/25/96 17:07:24: Writing this portion of D:\PCINTERN.CD\BOOKFILE\PCINTERN.PDF to index; the rest will be done later.
+06/25/96 17:07:24: Extracting from d:\pcintern.cd\bookfile\proglist.pdf.
+06/25/96 17:08:03: Extracting from d:\pcintern.cd\bookfile\pcintern.pdf.
+06/25/96 17:09:08: D:\PCINTERN.CD\BOOKFILE\PCINTERN.PDF: Page 1034 had an error.
+06/25/96 17:10:26: Removing index entries for changed or deleted documents.
+06/25/96 17:10:26: Removing unnecessary index entries.
+06/25/96 17:10:26: Waiting for about 20 seconds to perform routine index update.
+06/25/96 17:10:47:   Total Acrobat files in all directories: 4
+06/25/96 17:10:47:   Total new files: 4
+06/25/96 17:10:47:   Total pages indexed: 2272
+06/25/96 17:10:47:   Total number of files skipped: 0
+06/25/96 17:10:47:   Total deleted files: 0
+06/25/96 17:10:47: Index Build Successful.

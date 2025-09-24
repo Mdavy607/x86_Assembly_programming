@@ -1,0 +1,8663 @@
+%PDF-1.1
+%‚„œ”
+1 0 obj
+[/CalRGB
+<<
+/WhitePoint [0.9505 1 1.089]
+/Gamma [1.8 1.8 1.8]
+/Matrix [0.4497 0.2446 0.02518 0.3163 0.672 0.1412 0.1845 0.08334 0.9227]
+>>
+]
+endobj
+2 0 obj
+<<
+/Filter [/ASCII85Decode /LZWDecode ]
+/Length 459
+>>
+stream
+J,g]g+e/h_!_gCtO=0f)$P%cIi8Zdfc5&3j_8$7g.@L`YKUJNGBP\poR=_;Dl'P(T
+(7Boo^^S:71(MN]ZQX/+Cbu.lK"p74pe1T%s.DY%&\1TdJhr54.M9au6>79n6`Q:4
+PbLSZTLEE(8E@'*1mg_*eTnN*;*'V3+gm-EEetX%;Bo$ur2ss*N`.-!.kG_q6GDD'
+dKoL!8Ka#EV,@V!\j8ZFbp6EE<9cn=N6j<M8Q?[#7"dq'1>0nf;(&;QU6bUD')c@\
+9-d\DA=cZ0Q>gIM$$;cd2O@&a;X,Nn_a<?V-PVE%?Sf]idH6WRZqHGq]Zm<uCi"]?
+Stg(<gV-H9NB<SA\T=sN)Il%(BDIak7/H&mV!kmDUo4X;8;]V>P(]I1aRc(K1^ue>
+gF/(+GaKo$qneLWDrQ#;5\S(\$q'LM9bYJX9N;hHO_e;>`Y"/'J:I~>
+endstream
+endobj
+4 0 obj
+<<
+/Filter /LZWDecode
+/Width 77
+/Height 99
+/BitsPerComponent 8
+/ColorSpace [/Indexed /DeviceRGB 255 2 0 R]
+/Length 642
+>>
+stream
+Äö8$ÑBaP∏d.àDbQ84>)åFb—ò‰vêH`±πñ1$â+ r©4zI,ñƒÊx:≤m
+õNeSy”^{3ò¡%$"_E§P©4∏¨÷s	ùNÈÚπº˙yIîTjıJç2#YûTÎì⁄Ù6èeÑP"î:¨b’e∂Y ï©ıŒ≠]ü›e¥;EÓ]ª€ÊU,Kç‡0€^2ëâñaÒÿã˛Wz…Â.yjﬁføÀU≥—<ÖﬂEí—»ı2j>FÎÆÿ^ß{-¶œ_óé_07˙Ü€'gÃÍ!õ≠\^„†ﬂW4Y∫|˛≈!∏ÃÓY~nF€L‚enWå.±∫XÏ6O'N])€Ó8]èz©ÀÎ⁄;9øO/Èé˘ÒsˇOW∆Ã5/ÀÙ≥'≥®ª?Pè¡hÍ¡¶
+”…6pä@›:À&ßC/rEA™2úÒ9ésﬂπØ≥rú>DL ¡⁄KD*ljö9ÑK	7Kô¡—c¨qÑäÁ¬Òºq#1jª Ã√lè$>1˚Y%8“√¥–ã÷ﬁΩMtÉ.I∞îæÔ¥4π˙ãKöÄ√C1ãÂÆ”öÒ*ŒÍÇ€B»§œKL‘òÌœoÙxﬁ…Ãr∞«s§?œ1É™Îœê“P¥5:·œ≠"∫Prº"ΩÓs•=(0√˚8”ËÇŸ∑è,Œ…’-AX◊u‚∂ÚÙ6öµÏ„Cœ“ƒ¯≠±5uBPÛ[I◊’¸|˙Ã1: ˇN÷Dô÷Ë‰=1Ÿ,≈og’µqt)sÑQKÿ≠= ÛÃîE/H?¥‹?uMnÏT∆@Súè#.≠≠ÉDPÂP¯9Lı›·ÒÆ#‚pn+† 
+endstream
+endobj
+5 0 obj
+<<
+/Length 13737
+>>
+stream
+1 g
+1 792 621.69 -804.54 re
+F
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 755.43 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 747.871 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 746.04 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 738.481 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*                     S E R U T I L . C                              */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 736.65 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 729.091 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**------------------------------------------------------------------**/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 727.26 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 719.701 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Task           : Functions for direct access to                    */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 717.87 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 710.311 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*                  serial port                                       */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 708.48 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 700.921 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**------------------------------------------------------------------**/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 699.09 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 691.531 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Author         : Michael Tischer / Bruno Jennrich                  */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 689.7 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 682.141 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Developed on   : 04/08/1994                                        */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 680.31 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 672.751 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Last update    : 04/07/1995                                        */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 670.92 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 663.361 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**------------------------------------------------------------------**/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 661.53 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 653.971 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* COMPILER       : Borland C++ 3.1, Microsoft Visual C++  1.5        */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 652.14 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 644.581 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 642.75 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 635.191 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#ifndef __SERUTIL_C                          /* Can also be #included */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 633.36 107.16 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 625.801 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#define __SERUTIL_C)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 614.58 101.52 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 607.021 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#include <conio.h>)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 605.19 112.8 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 597.631 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#include "serutil.h")Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 595.8 112.8 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 588.241 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#include "irqutil.h")Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 586.41 90.24 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 578.851 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#include "win.h")Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 567.63 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 560.071 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 558.24 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 550.681 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* ser_UARTType : Get type of UART chip                               */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 548.85 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 541.291 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**------------------------------------------------------------------**/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 539.46 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 531.901 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Input  : iSerPort     - base port of interface being tested        */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 530.07 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 522.511 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Output : 0 \(NOSER\)    - no UART chip found                         */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 520.68 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 513.121 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*          1 \(INS8250\)  - INS8250 or INS8250-B chip                  */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 511.29 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 503.731 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*          2 \(NS16450\)  - INS8250A, INS82C50A, NS16450, NS16C450     */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 501.9 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 494.341 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*          3 \(NS16550A\) - NS16550A chip                              */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 492.51 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 484.951 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*          4 \(NS16C552\) - NS16C552 chip                              */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 483.12 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 475.561 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 473.73 180.48 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 466.171 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(INT ser_UARTType\( INT iSerPort \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 464.34 5.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 456.781 Tm
+0 Tr
+0 g
+({)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 454.95 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 447.391 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  /*- Check base capabilities ----------------------------------------*/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 436.17 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 428.611 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  outp\( iSerPort + SER_LINE_CONTROL, 0xAA \);     /* Divisor latch set */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 426.78 360.96 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 419.221 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  if\( inp\( iSerPort + SER_LINE_CONTROL \) != 0xAA \) return NOSER;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 408 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 400.441 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  outp\( iSerPort + SER_DIVISOR_MSB, 0x55 \);        /* Specify divisor */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 398.61 355.32 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 391.051 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  if\( inp\( iSerPort + SER_DIVISOR_MSB \) != 0x55 \) return NOSER;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 379.83 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 372.271 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  outp\( iSerPort + SER_LINE_CONTROL, 0x55 \);   /* Clear divisor latch */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 370.44 360.96 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 362.881 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  if\( inp\( iSerPort + SER_LINE_CONTROL \) != 0x55 \) return NOSER;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 351.66 236.88 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 344.101 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  outp\( iSerPort + SER_IRQ_ENABLE, 0x55 \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 342.27 349.68 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 334.711 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  if\( inp\( iSerPort + SER_IRQ_ENABLE \) != 0x05 \) return NOSER;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 323.49 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 315.931 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  outp\( iSerPort + SER_FIFO, 0 \);               /* Clear FIFO and IRQ */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 314.1 219.96 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 306.541 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  outp\( iSerPort + SER_IRQ_ENABLE, 0 \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 304.71 310.2 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 297.151 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  if\( inp\( iSerPort + SER_IRQ_ID \) != 1 \) return NOSER;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 285.93 253.8 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 278.371 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  outp\( iSerPort + SER_MODEM_CONTROL, 0xF5 \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 276.54 366.6 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 268.981 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  if\( inp\( iSerPort + SER_MODEM_CONTROL \) != 0x15 \) return NOSER;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 257.76 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 250.201 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  outp\( iSerPort + SER_MODEM_CONTROL, SER_MCR_LOOP \);      /* Looping */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 248.37 208.68 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 240.811 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  inp\( iSerPort + SER_MODEM_STATUS \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 238.98 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 231.421 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  if\( \( inp\( iSerPort + SER_MODEM_STATUS \) & 0xF0 \) != 0 \) return NOSER;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 220.2 253.8 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 212.641 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  outp\( iSerPort + SER_MODEM_CONTROL, 0x1F \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 210.81 344.04 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 203.251 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  if\( \( inp\( iSerPort + SER_MODEM_STATUS \) & 0xF0 \) != 0xF0 \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 201.42 107.16 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 193.861 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(      return NOSER;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 182.64 372.24 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 175.081 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  outp\( iSerPort + SER_MODEM_CONTROL, SER_MCR_DTR | SER_MCR_RTS \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 163.86 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 156.301 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  outp\( iSerPort + SER_SCRATCH, 0x55 \); /* Scratch register detected? */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 154.47 344.04 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 146.911 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  if\( inp\( iSerPort + SER_SCRATCH \) != 0x55 \) return INS8250;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 145.08 203.04 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 137.521 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  outp\( iSerPort + SER_SCRATCH, 0 \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 126.3 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 118.741 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  outp\( iSerPort + SER_FIFO, 0xCF \);               /* FIFO detected ? */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 116.91 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 109.351 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  if\( \( inp\( iSerPort + SER_IRQ_ID \) & 0xC0 \) != 0xC0 \) return NS16450;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 107.52 186.12 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 99.961 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  outp\( iSerPort + SER_FIFO, 0 \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 98.13 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 90.571 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                             /* Alternate function register detected? */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 88.74 327.12 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 81.181 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  outp\( iSerPort + SER_LINE_CONTROL, SER_LCR_SETDIVISOR \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 79.35 231.24 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 71.791 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  outp\( iSerPort + SER_2FUNCTION, 0x07 \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 69.96 265.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 62.401 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  if\( inp\( iSerPort + SER_2FUNCTION \) != 0x07 \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 60.57 16.92 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 53.011 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  {)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 51.18 242.52 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 43.621 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    outp\( iSerPort + SER_LINE_CONTROL, 0 \);)Tj
+ET
+endstream
+endobj
+6 0 obj
+<<
+/ProcSet [/PDF /Text]
+/ColorSpace <</DefaultRGB 1 0 R>>
+/Font <<
+/F2 7 0 R
+>>
+>>
+endobj
+10 0 obj
+<<
+/Filter /LZWDecode
+/Width 77
+/Height 99
+/BitsPerComponent 8
+/ColorSpace [/Indexed /DeviceRGB 255 2 0 R]
+/Length 661
+>>
+stream
+Äö8$ÑBaP∏d.àDbQ84>)åFb—ò‰vêH`±∏"≤L¨k %R)dI-òDeÚhûi5õJg1â<Çg(ùOg∆)/îÕi4
+4∂ëM®HÍ58E>©MíJÈtö›nÅ+Ø◊,´r:íÿ-Väº*≥mÖS#h= ·GÑ]°3{º2Èï\¶ó´m˛qÇ¡”/ñJæâi†“ÊÿùC{¥bÒx[ÕrŸòœdnÍ*ª}óCg9<¶˚ó‘F†∏öı~wâ€—3r Œ“ã±âLÏô\~œw£∂Î¥1ÌÜ=Z¥Ú¶7K∑W[≥•g.≥y›≥ ’˜∏˜àñ„YöÛ˜wúú¶gù≤ÌÙ{˚ÆÊó’”’hsnÁj¶€9o[ì ©ÀÀÍæ?≠ÄkπØ3Œ·≥-b`Ê¡n@˛∑Ïc"ˆ¥–õ@í√QA≤Ã@˝.ÆÀJ©©Ó¸\Ù¿	Î§ë)„Ê±AÃXë?ëƒ,–3˙æê™	≈“2e%@≤dhÜGRsS)'“§™Ï,*‘¥Æ¨r‰º≤æ3”≤Ãå∑¬±ö˝+9íˆµ1ì⁄√…¨W	0S4‡£-Ú ≈?Àt?@ê≥¢…6Ìkm9πdÉGL1LﬁÎKQ≥àê∆∞52¿E/L*,¨aRº)R†sÌKµmW–≤]PÚLRO:TwY¢i¸„;“,Â(ÕÆ€ﬂTPçäXÚT—ÕH˝%^Ju´±k÷ÒÛ∆¸D÷EELpî=;XO¢«=Û≠'[\ ÔU+‘]A^2ılø2•3—’=Q_\-¸a,‡v%MjPÿBx^u]ÎAPñä›Ö"€Á\∫óäbxÂ•è!7ıKëR%ÄÄ
+endstream
+endobj
+11 0 obj
+<<
+/Length 15194
+>>
+stream
+1 g
+1 792 621.69 -804.54 re
+F
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 755.43 112.8 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 747.871 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    return NS16550A;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 746.04 16.92 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 738.481 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  })Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 736.65 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 729.091 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  outp\( iSerPort + SER_LINE_CONTROL, 0 \);                    /* Reset */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 727.26 214.32 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 719.701 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  outp\( iSerPort + SER_2FUNCTION, 0 \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 717.87 101.52 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 710.311 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  return NS16C552;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 708.48 5.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 700.921 Tm
+0 Tr
+0 g
+(})Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 689.7 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 682.141 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 680.31 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 672.751 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* ser_Init : Initialize serial port                                  */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 670.92 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 663.361 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**------------------------------------------------------------------**/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 661.53 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 653.971 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Input  : iSerPort - base port of interface                         */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 652.14 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 644.581 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*                     being initialized.                             */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 642.75 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 635.191 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*          lBaud    - baud rate \( from 1 - 115200 \)                  */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 633.36 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 625.801 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*          bParams  - bit mask of remaining parameters               */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 623.97 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 616.411 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*                     \(s. SER_LCR_... bits\)                          */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 614.58 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 607.021 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Output : TRUE  - port initialized successfully                     */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 605.19 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 597.631 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*          FALSE - no port found                                     */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 595.8 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 588.241 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 586.41 332.76 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 578.851 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(INT ser_Init\( INT  iSerPort, LONG lBaudRate, BYTE bParams \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 577.02 90.24 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 569.461 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+({ WORD uDivisor;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 567.63 231.24 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 560.071 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  if\( ser_UARTType\( iSerPort \) != NOSER \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 558.24 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 550.681 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  {                                    /* Calculate baud rate divisor */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 548.85 287.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 541.291 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    uDivisor = \( WORD \)\( SER_MAXBAUD / lBaudRate \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 539.46 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 531.901 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    outp\( iSerPort + SER_LINE_CONTROL,       /* Enable divisor access */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 530.07 355.32 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 522.511 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                inp\( SER_LINE_CONTROL \) | SER_LCR_SETDIVISOR \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 520.68 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 513.121 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                                             /* Set baud rate divisor */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 511.29 332.76 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 503.731 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    outp\( iSerPort + SER_DIVISOR_LSB, LOBYTE\( uDivisor \) \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 501.9 332.76 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 494.341 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    outp\( iSerPort + SER_DIVISOR_MSB, HIBYTE\( uDivisor \) \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 492.51 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 484.951 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                                            /* Disable divisor access */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 483.12 214.32 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 475.561 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    outp\( iSerPort + SER_LINE_CONTROL,)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 473.73 360.96 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 466.171 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                inp\( SER_LINE_CONTROL \) & ~SER_LCR_SETDIVISOR \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 454.95 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 447.391 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  /* Set other parameters only after resetting baud rate latch,       */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 445.56 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 438.001 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  /* because this operation clears all port parameters!               */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 436.17 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 428.611 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  /* Set transmission parameters other than baud rate                 */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 426.78 276.36 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 419.221 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    outp\( iSerPort + SER_LINE_CONTROL, bParams \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 417.39 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 409.831 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                            /* Read a byte, to reverse possible error */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 408 197.4 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 400.441 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    inp\( iSerPort + SER_TXBUFFER \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 398.61 90.24 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 391.051 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    return TRUE;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 389.22 16.92 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 381.661 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  })Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 379.83 84.6 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 372.271 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  return FALSE;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 370.44 5.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 362.881 Tm
+0 Tr
+0 g
+(})Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 351.66 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 344.101 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 342.27 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 334.711 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* ser_FIFOLevel : Set FIFO buffer size                               */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 332.88 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 325.321 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**------------------------------------------------------------------**/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 323.49 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 315.931 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Input : 0 - FIFO buffer size = 0, disable and reset \(1 byte\)       */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 314.1 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 306.541 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*         SER_FIFO_TRIGGER4/8/14 - size = 4, 8 or 14 bytes           */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 304.71 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 297.151 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 295.32 265.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 287.761 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(VOID ser_FIFOLevel\( INT iSerPort, BYTE bLevel \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 285.93 5.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 278.371 Tm
+0 Tr
+0 g
+({)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 276.54 389.16 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 268.981 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  if\( bLevel \) outp\( iSerPort + SER_FIFO, bLevel | SER_FIFO_ENABLE \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 267.15 366.6 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 259.591 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  else         outp\( iSerPort + SER_FIFO, SER_FIFO_RESETRECEIVE |)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 257.76 377.88 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 250.201 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                                          SER_FIFO_RESETTRANSMIT \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 248.37 5.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 240.811 Tm
+0 Tr
+0 g
+(})Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 229.59 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 222.031 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 220.2 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 212.641 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* ser_IsDataAvailable : Is data available to be read?                */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 210.81 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 203.251 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**------------------------------------------------------------------**/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 201.42 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 193.861 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Input  : iSerPort - base port of interface being checked.          */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 192.03 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 184.471 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Output : == 0 : No byte available to be read                       */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 182.64 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 175.081 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*          != 0 : Byte is available                                  */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 173.25 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 165.691 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**------------------------------------------------------------------**/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 163.86 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 156.301 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Info : A byte is sent bit by bit, and becomes                      */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 154.47 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 146.911 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*        a complete byte again only when the receiving port          */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 145.08 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 137.521 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*        has combined the individual bits. This is what is           */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 135.69 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 128.131 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*        being checked by this function.                             */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 126.3 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 118.741 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 116.91 219.96 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 109.351 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(INT ser_IsDataAvailable\( INT iSerPort \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 107.52 5.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 99.961 Tm
+0 Tr
+0 g
+({)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 98.13 372.24 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 90.571 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  return inp\( iSerPort + SER_LINE_STATUS \) & SER_LSR_DATARECEIVED;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 88.74 5.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 81.181 Tm
+0 Tr
+0 g
+(})Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 69.96 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 62.401 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 60.57 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 53.011 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* ser_IsWritingPossible : Can port send next byte ?                  */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 51.18 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 43.621 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**------------------------------------------------------------------**/)Tj
+ET
+endstream
+endobj
+12 0 obj
+<<
+/ProcSet [/PDF /Text]
+/ColorSpace <</DefaultRGB 1 0 R>>
+/Font <<
+/F2 7 0 R
+>>
+>>
+endobj
+14 0 obj
+<<
+/Filter /LZWDecode
+/Width 77
+/Height 99
+/BitsPerComponent 8
+/ColorSpace [/Indexed /DeviceRGB 255 2 0 R]
+/Length 644
+>>
+stream
+Äö8$ÑBaP∏d.àDbQ84>)åFb—ò‰vêH`±∏"±Yì5‰Ú©L¶K&òK$Û	tä$ÅÃ`Û§™Y6åN!ì9îk@âI%tàù.ÉßB™4 |Bk+¢Ig’Hm
+°N¨‘Î:„^Ω(¢ÃÂ≥˘l∫iG†YË”ö-ñ9róÃ≠∂€e™so¶R´tJ∆◊>∞‡ÒL-ﬁçQ≤Z+wjÏK#îä^3âƒˆz±⁄nÏ€5õ”j5,.'[ä◊c6LuKU"ÕeÍ€}>ﬁ=B´ÁØ3ÕÎ9∑’Ù˚˝™·∏é€´9=V≥eØ≈Î˚MóR/—–Í\lC%æ™˙+ôŸ÷ãù¡ûÁΩ˝8ÓüìœıA˜øûˇÚ®Î!/¢"À¿H”¸Ú•õÑ√,kí∂5(‚xÚ3˝
+!NóØÔ:¸’π:¥œ∏p+ˇæ.kÓæ/p√3∏Í¸È¡∞käª?qÇ ˆEP€ ˘4¨‹s!íâ»Èç$øI‹øÃ,˛E»CŸ=´„æ2ã	2p‹•06íÙÖºNÛ–‹Æ´¨fùLŒÇ1	∞êö_*≈Ûö˙æ¡ÛR‚å»3„ù-œ‹¸P¥*#%≥Û‚≤—íb	6(Ú ÙÏ–o] Ω«P“…;QÒ$⁄´N”ÓTÃ[≤Ó—TùGR.t#B·Eíu!=MÔõ™ù«™dπV’’{”X÷Õ£Õ^Rµ^T¥uˆ∑ñáiQo3Y≈n\–êR5ª9∆—%a+ÎCId‹RRõ`Lˆ¢'o°nî›:€ó%/¥∂Ö¢€À≥m«Q≤›YÛ˝‹§‡¯EòÊ`íM·áa6Æ" ‚r.+ãbËR
+endstream
+endobj
+15 0 obj
+<<
+/Length 15532
+>>
+stream
+1 g
+1 792 621.69 -804.54 re
+F
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 755.43 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 747.871 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Input  : iSerPort - base port of interface being checked.          */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 746.04 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 738.481 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Output : == 0 : Byte cannot be sent.                               */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 736.65 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 729.091 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*          != 0 : Port ready to send.                                */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 727.26 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 719.701 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**------------------------------------------------------------------**/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 717.87 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 710.311 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Info : A serial port should not be used                            */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 708.48 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 700.921 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*        to send a byte in the following cases:                      */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 699.09 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 691.531 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*        1. A received byte has not yet been "retrieved"             */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 689.7 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 682.141 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*           by the port.                                             */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 680.31 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 672.751 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*        2. An old send request has not yet been completed.          */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 670.92 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 663.361 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 661.53 231.24 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 653.971 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(INT ser_IsWritingPossible\( INT iSerPort \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 652.14 5.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 644.581 Tm
+0 Tr
+0 g
+({)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 642.75 372.24 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 635.191 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  return \( inp\( iSerPort + SER_LINE_STATUS \) & SER_LSR_TSREMPTY \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 633.36 5.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 625.801 Tm
+0 Tr
+0 g
+(})Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 614.58 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 607.021 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 605.19 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 597.631 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* ser_IsModemStatusSet : Check status of input lines                 */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 595.8 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 588.241 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**------------------------------------------------------------------**/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 586.41 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 578.851 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Input : iSerPort    - base port of interface.                      */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 577.02 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 569.461 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*         bTestStatus - Bit pattern of lines being tested            */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 567.63 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 560.071 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*                       \(CTS, DSR, RI, CD\)                           */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 558.24 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 550.681 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 548.85 327.12 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 541.291 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(INT ser_IsModemStatusSet\( INT iSerPort, BYTE bTestStatus \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 539.46 5.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 531.901 Tm
+0 Tr
+0 g
+({)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 530.07 389.16 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 522.511 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  return \( \( BYTE \)inp\( iSerPort + SER_MODEM_STATUS \) & bTestStatus \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 520.68 141 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 513.121 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(          == bTestStatus;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 511.29 5.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 503.731 Tm
+0 Tr
+0 g
+(})Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 492.51 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 484.951 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 483.12 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 475.561 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* ser_SetModemControl : Set signal lines for communication with      */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 473.73 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 466.171 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*                       modem etc.                                   */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 464.34 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 456.781 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**------------------------------------------------------------------**/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 454.95 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 447.391 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Input : iSerPort    - base port of interface.                      */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 445.56 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 438.001 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*         bNewControl - New status of DTR, RTS etc. lines            */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 436.17 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 428.611 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 426.78 327.12 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 419.221 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(VOID ser_SetModemControl\( INT iSerPort, BYTE bNewControl \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 417.39 5.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 409.831 Tm
+0 Tr
+0 g
+({)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 408 293.28 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 400.441 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  outp\( iSerPort + SER_MODEM_CONTROL, bNewControl \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 398.61 5.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 391.051 Tm
+0 Tr
+0 g
+(})Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 379.83 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 372.271 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 370.44 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 362.881 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* ser_WriteByte : Send a byte                                        */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 361.05 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 353.491 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**------------------------------------------------------------------**/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 351.66 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 344.101 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Input : iSerPort - base port of interface through which            */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 342.27 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 334.711 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*                    a byte is being sent.                           */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 332.88 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 325.321 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*         bData    - byte to be sent                                 */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 323.49 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 315.931 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*         uTimeOut - number of passes through loop                   */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 314.1 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 306.541 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*                    after which a timeout error occurs              */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 304.71 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 297.151 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*                    if the send was unsuccessful \(if                */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 295.32 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 287.761 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*                    iTimeOut = 0 the system waits "forever".\)       */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 285.93 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 278.371 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*         bSigMask - bit mask of signal lines being tested           */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 276.54 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 268.981 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*                    \(RTS, CTS, CD, RI\)                              */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 267.15 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 259.591 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*         bSigVals - signal line status after applying               */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 257.76 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 250.201 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*                    above mask.                                     */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 248.37 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 240.811 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Output : == 0 - byte was sent                                      */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 238.98 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 231.421 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*          != 0 - error                                              */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 229.59 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 222.031 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 220.2 332.76 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 212.641 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(INT ser_WriteByte\( INT iSerPort, BYTE bData, UINT uTimeOut,)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 210.81 276.36 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 203.251 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                   BYTE bSigMask, BYTE bSigVals \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 201.42 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 193.861 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+({ if\( uTimeOut \)                                      /* Timeout loop */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 192.03 16.92 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 184.471 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  {)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 182.64 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 175.081 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    while\( !ser_IsWritingPossible\( iSerPort \) && uTimeOut \) uTimeOut--;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 173.25 236.88 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 165.691 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    if\( !uTimeOut \) return SER_ERRTIMEOUT;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 163.86 16.92 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 156.301 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  })Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 154.47 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 146.911 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  else while\( !ser_IsWritingPossible\( iSerPort \) \);          /* Wait! */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 135.69 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 128.131 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                                                 /* Test signal lines */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 126.3 377.88 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 118.741 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  if\( \( \( BYTE \) inp\( iSerPort + SER_MODEM_STATUS \) & bSigMask \) ==)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 116.91 152.28 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 109.351 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                 bSigVals \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 107.52 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 99.961 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                {                     /* Pass byte being sent to port */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 98.13 242.52 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 90.571 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    outp\( iSerPort + SER_TXBUFFER, bData \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 88.74 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 81.181 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                                                 /* Return port error */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 79.35 360.96 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 71.791 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    return inp\( iSerPort + SER_LINE_STATUS \) & SER_LSR_ERRORMSK;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 69.96 16.92 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 62.401 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  })Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 60.57 163.56 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 53.011 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  else return SER_ERRSIGNALS;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 51.18 5.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 43.621 Tm
+0 Tr
+0 g
+(})Tj
+ET
+endstream
+endobj
+16 0 obj
+<<
+/ProcSet [/PDF /Text]
+/ColorSpace <</DefaultRGB 1 0 R>>
+/Font <<
+/F2 7 0 R
+>>
+>>
+endobj
+18 0 obj
+<<
+/Filter /LZWDecode
+/Width 77
+/Height 99
+/BitsPerComponent 8
+/ColorSpace [/Indexed /DeviceRGB 255 2 0 R]
+/Length 631
+>>
+stream
+Äö8$ÑBaP∏d.àDbQ84>)åFb—ò‰vêH`±πñ1$V5Â0I\S-âL&R©íU/VNg2È‹Ía&ì¡ßÙÖ'6ÑŒËP∫æâ§Q†Ù™M>Hò–™Uh=b>Øÿ'9Ωr+üN,—
+ıÜu<•ZnK5∂qö\Ô7ö‹zÌï’)s:}˛NØ‹%óŸM≤⁄•íÍÂëûÕÓ4Î2ÉÕﬂ-p¨µÉòûÍmıluO3£àÎq˚d^Ò¥ÿ∆3€ã>Ú◊’eıWŒó5ÇíÏ∏˜+~_i^‰o≥˝-gRπQÕ⁄πΩônwªö∆¬0<Óﬂ/£∞Âu¢U>SÕ¶Á]˜pﬂO´kˆ ÔªµOú~ò–ßã€8…1m[í˘@œ√¸´;n‘ê;	˚¯ BO3–Ò1+BÓ1p£¡¡QBöºOkÜÛæœ¨FÑEQ[z…∞)§c¥LDmCÀ€¶©≈Õ ´0Ò[†n¬¥‚@ê≤≈ƒH£öA-√Jô,RÉRÁ¢+ÎM ©n∫C(»ÚbM!±3+&—±œÑ58≤ÛtÏ√R¥Q-îÆ¥Ã
+$Z¯≥Æ3ñ¸À2≥4-å:ÍLëÏß5#„@6œ,√tGD≈…Dk≥î‹iSÔÏY"#ØeA∞Pl9Œîåˇ$I|«=’"õ<p¬¥Ò◊0+´[Gs<KQ7ìKˇA7‘ƒÛdÀÚ›fŸr¬AG≠÷"éª¬ñµã`X6„Ôo=lÕI◊ƒç5œzÁUç¸∫ı[JÑ≤»H7w∂v=∂–;Ù3§øŸŒdÂ?]◊√ÉGÿCÈÖ[¯bÄÄ
+endstream
+endobj
+19 0 obj
+<<
+/Length 15799
+>>
+stream
+1 g
+1 792 621.69 -804.54 re
+F
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 746.04 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 738.481 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 736.65 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 729.091 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* ser_ReadByte : Receive byte                                        */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 727.26 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 719.701 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**------------------------------------------------------------------**/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 717.87 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 710.311 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Input  : iSerPort - base port of interface through which           */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 708.48 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 700.921 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*                     a byte is being received.                      */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 699.09 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 691.531 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*          pData    - address of byte accepting                      */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 689.7 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 682.141 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*                     received byte.                                 */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 680.31 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 672.751 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*          uTimeOut - number of passes through loop                  */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 670.92 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 663.361 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*                     after which a timeout error occurs             */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 661.53 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 653.971 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*                     if the send was unsuccessful. \(If              */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 652.14 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 644.581 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*                     iTimeOut = 0 the system waits "forever".\)      */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 642.75 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 635.191 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*          bSigMask - bit mask of signal lines being tested          */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 633.36 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 625.801 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*                     \(RTS, CTS, CD, RI\)                             */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 623.97 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 616.411 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*          bSigVals - signal line status after applying              */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 614.58 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 607.021 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*                    above mask.                                     */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 605.19 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 597.631 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Output : == 0 - byte was sent                                      */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 595.8 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 588.241 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*          != 0 - error                                              */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 586.41 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 578.851 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 577.02 332.76 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 569.461 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(INT ser_ReadByte\( INT iSerPort, PBYTE pData, UINT uTimeOut,)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 567.63 270.72 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 560.071 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                  BYTE bSigMask, BYTE bSigVals \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 558.24 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 550.681 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+({ if\( uTimeOut \)                                      /* Timeout loop */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 548.85 16.92 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 541.291 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  {)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 539.46 389.16 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 531.901 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    while\( !ser_IsDataAvailable\( iSerPort \) && uTimeOut \) uTimeOut--;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 530.07 236.88 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 522.511 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    if\( !uTimeOut \) return SER_ERRTIMEOUT;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 520.68 16.92 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 513.121 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  })Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 511.29 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 503.731 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  else while\( !ser_IsDataAvailable\( iSerPort \) \);            /* Wait! */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 492.51 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 484.951 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                                                 /* Test signal lines */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 483.12 377.88 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 475.561 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  if\( \( \( BYTE \) inp\( iSerPort + SER_MODEM_STATUS \) & bSigMask \) ==)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 473.73 112.8 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 466.171 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(          bSigVals \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 464.34 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 456.781 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  {                                     /* Read byte received by port */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 454.95 293.28 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 447.391 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    *pData = \( BYTE \)inp\( iSerPort + SER_RXBUFFER \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 445.56 360.96 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 438.001 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    return inp\( iSerPort + SER_LINE_STATUS \) & SER_LSR_ERRORMSK;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 436.17 16.92 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 428.611 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  })Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 426.78 163.56 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 419.221 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  else return SER_ERRSIGNALS;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 417.39 5.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 409.831 Tm
+0 Tr
+0 g
+(})Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 398.61 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 391.051 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 389.22 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 381.661 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* ser_WritePacket : Send data packet                                 */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 379.83 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 372.271 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**------------------------------------------------------------------**/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 370.44 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 362.881 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Input  : iSerPort - base port of interface through which           */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 361.05 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 353.491 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*                     data is being sent.                            */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 351.66 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 344.101 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*          pData    - address of data being sent                     */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 342.27 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 334.711 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*          iLen     - >= 0 : Number of bytes being sent.             */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 332.88 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 325.321 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*                      < 0 : Buffer size = strlen\( pData \)           */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 323.49 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 315.931 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*          uTimeOut - number of passes through loop                  */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 314.1 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 306.541 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*                     after which a timeout error occurs             */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 304.71 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 297.151 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*                     if the send was unsuccessful. \(If              */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 295.32 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 287.761 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*                     iTimeOut = 0 the system waits "forever".\)      */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 285.93 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 278.371 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*          bSigMask - bit mask of signal lines being tested          */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 276.54 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 268.981 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*                     \(RTS, CTS, CD, RI\)                             */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 267.15 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 259.591 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*          bSigVals - signal line status after applying              */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 257.76 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 250.201 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*                     above mask.                                    */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 248.37 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 240.811 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Output : == 0 - byte was sent                                      */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 238.98 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 231.421 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*          != 0 - error                                              */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 229.59 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 222.031 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 220.2 321.48 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 212.641 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(INT ser_WritePacket\( INT iSerPort, PBYTE pData, INT iLen,)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 210.81 366.6 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 203.251 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                    UINT uTimeOut, BYTE bSigMask, BYTE bSigVals \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 201.42 62.04 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 193.861 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+({ INT i, e;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 192.03 344.04 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 184.471 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  if\( iLen < 0 \) { iLen = 0; while\( pData[ iLen ] \) iLen++; })Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 182.64 163.56 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 175.081 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  for\( i = 0; i < iLen; i++ \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 173.25 214.32 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 165.691 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    if\( \( e = ser_WriteByte\( iSerPort,)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 163.86 225.6 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 156.301 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                             pData[ i ],)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 154.47 214.32 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 146.911 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                             uTimeOut,)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 145.08 214.32 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 137.521 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                             bSigMask,)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 135.69 327.12 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 128.131 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                             bSigVals \) \) != 0 \) return e;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 126.3 118.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 118.741 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  return SER_SUCCESS;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 116.91 5.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 109.351 Tm
+0 Tr
+0 g
+(})Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 98.13 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 90.571 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 88.74 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 81.181 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* ser_ReadPacket : Receive data packet                               */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 79.35 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 71.791 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**------------------------------------------------------------------**/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 69.96 411.72 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 62.401 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Input  : iSerPort - base port of interface through which            */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 60.57 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 53.011 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*                     data is being received.                        */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 51.18 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 43.621 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*          pData    - address of data being sent                     */)Tj
+ET
+endstream
+endobj
+20 0 obj
+<<
+/ProcSet [/PDF /Text]
+/ColorSpace <</DefaultRGB 1 0 R>>
+/Font <<
+/F2 7 0 R
+>>
+>>
+endobj
+22 0 obj
+<<
+/Filter /LZWDecode
+/Width 77
+/Height 99
+/BitsPerComponent 8
+/ColorSpace [/Indexed /DeviceRGB 255 2 0 R]
+/Length 638
+>>
+stream
+Äö8$ÑBaP∏d.àDbQ84>)åFb—ò‰vêH`±∏Z≤¨ìJeÜºÆEíBer…l∫3õÀ¶“¯<∆#6ùŒ'Sπ„^}?ñÕeT©úöã=éM$¥¯˝"eßS¶ıä•%A•A'ZMfìE£ƒ*Uª=v´¶ÿ¶í “«T¥‹(vËú˙S
+•÷ØëŒ¬ÿ´vº<√èØ\©ó]éÌ@∞◊q2yU◊;ó…⁄$¯¨Ñá7•è_∞ÿ-D3O¨¨c5∞=>È≥ä»2õååww∏⁄Ì®êjj·ïﬁD8<ú'3EŒó…/˙L\_◊∂«f9zŒ{?‹ÿq´Ûõø;•Ã„∫-UÍ…r•ŸıûúDf˜§‚·¸ˆnüˆ Íøê™Ï¢Ë⁄Ü∏º[i4»kÊ≤ªØ2¶∂>PCd»/+õ8Í</Î~‘¡âó™
+‰ øÒ<ø≈£îÑ00≤ÿ6Ï{ÇÎ≈ÕúG$q„ÎºäíÏ Æ¨ÀƒÎHlìÚ¡øpˇ…œÙ•
+#3π¬1w7≤‚˚ 'OÇÅ¥∞Àª!)≥KbLí¨ΩÕË§õ(IÒd¢˘N≥ƒ8π≠œ∏âÃu>=S]≠MQå‘æKk$G«0k|Æ91ªbÍRê¬ë@Jê•#I/J
+Ô;H‘b’$»Æ¸ ®—Œ‰M&F√0¿∏mC˜;E≥Ãß:?”‹äSıÇ’a“ÖLæB6
+4®«\>ûQµ;'eNC¯ÚŸmû¸)íuW?L/±LZu«n:)ÂU≤”m1Zs!j=î$˚{5‘U]O›I^€7¬ﬂYÆ$\≥?XÛÖ!VåIáKXfâ!(
+endstream
+endobj
+23 0 obj
+<<
+/Length 15559
+>>
+stream
+1 g
+1 792 621.69 -804.54 re
+F
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 755.43 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 747.871 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*          iLen     - Size of receive buffer                         */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 746.04 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 738.481 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*          uTimeOut - number of passes through loop                  */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 736.65 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 729.091 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*                     after which a timeout error occurs             */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 727.26 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 719.701 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*                     if the send was unsuccessful. \(If              */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 717.87 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 710.311 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*                     iTimeOut = 0 the system waits "forever".\)      */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 708.48 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 700.921 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*          bSigMask - bit mask of signal lines being tested          */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 699.09 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 691.531 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*                     \(RTS, CTS, CD, RI\)                             */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 689.7 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 682.141 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*          bSigVals - signal line status after applying              */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 680.31 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 672.751 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*                     above mask.                                    */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 670.92 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 663.361 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Output : == 0 - byte was sent                                      */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 661.53 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 653.971 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*          != 0 - error                                              */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 652.14 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 644.581 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 642.75 315.84 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 635.191 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(INT ser_ReadPacket\( INT iSerPort, PBYTE pData, INT iLen,)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 633.36 360.96 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 625.801 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                   UINT uTimeOut, BYTE bSigMask, BYTE bSigVals \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 623.97 62.04 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 616.411 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+({ INT i, e;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 614.58 163.56 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 607.021 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  for\( i = 0; i < iLen; i++ \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 605.19 208.68 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 597.631 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    if\( \( e = ser_ReadByte\( iSerPort,)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 595.8 219.96 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 588.241 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                           &pData[ i ],)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 586.41 208.68 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 578.851 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                            uTimeOut,)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 577.02 208.68 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 569.461 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                            bSigMask,)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 567.63 321.48 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 560.071 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                            bSigVals \) \) != 0 \) return e;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 558.24 118.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 550.681 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  return SER_SUCCESS;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 548.85 5.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 541.291 Tm
+0 Tr
+0 g
+(})Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 530.07 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 522.511 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 520.68 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 513.121 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* ser_CLRIRQ : Disable serial interrupt requests to                  */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 511.29 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 503.731 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*              IRQ controller.                                       */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 501.9 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 494.341 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**------------------------------------------------------------------**/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 492.51 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 484.951 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Input : iSerPort - base port of interface that can no longer       */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 483.12 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 475.561 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*                    issue IRQs to IRQ controller.                   */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 473.73 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 466.171 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 464.34 174.84 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 456.781 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(VOID ser_CLRIRQ\( INT iSerPort \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 454.95 5.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 447.391 Tm
+0 Tr
+0 g
+({)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 445.56 208.68 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 438.001 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  outp\( iSerPort + SER_MODEM_CONTROL,)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 436.17 383.52 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 428.611 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(        inp\( iSerPort + SER_MODEM_CONTROL \) & ~SER_MCR_IRQENABLED \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 426.78 5.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 419.221 Tm
+0 Tr
+0 g
+(})Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 408 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 400.441 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 398.61 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 391.051 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* ser_SETIRQ : Enable serial interrupt requests to                   */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 389.22 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 381.661 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*              IRQ controller.                                       */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 379.83 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 372.271 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**------------------------------------------------------------------**/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 370.44 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 362.881 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Input : iSerPort - base port of interface that must                */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 361.05 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 353.491 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*                    issue IRQs to IRQ controller.                   */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 351.66 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 344.101 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 342.27 174.84 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 334.711 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(VOID ser_SETIRQ\( INT iSerPort \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 332.88 5.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 325.321 Tm
+0 Tr
+0 g
+({)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 323.49 208.68 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 315.931 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  outp\( iSerPort + SER_MODEM_CONTROL,)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 314.1 377.88 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 306.541 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(        inp\( iSerPort + SER_MODEM_CONTROL \) | SER_MCR_IRQENABLED \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 304.71 5.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 297.151 Tm
+0 Tr
+0 g
+(})Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 285.93 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 278.371 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 276.54 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 268.981 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* ser_SetIRQHandler : Set interrupt handler                          */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 267.15 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 259.591 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**------------------------------------------------------------------**/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 257.76 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 250.201 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Input  : iSerPort  - base port of serial interface                 */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 248.37 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 240.811 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*                      for which interrupt handler                   */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 238.98 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 231.421 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*                      is being set.                                 */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 229.59 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 222.031 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*          iSerIRQ   - IRQ\(!\) line reserved for port.                */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 220.2 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 212.641 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*          lpHandler - address of interrupt handler.                 */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 210.81 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 203.251 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*          bEnablers - conditions initiating                         */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 201.42 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 193.861 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*                      an IRQ \(see SER_IER_... bits\)                 */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 192.03 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 184.471 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Output : Address of old IRQ handler                                */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 182.64 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 175.081 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 173.25 310.2 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 165.691 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(VOID \( _interrupt _FP *ser_SetIRQHandler\( INT iSerPort,)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 163.86 310.2 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 156.301 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                                           INT iSerIRQ,)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 154.47 349.68 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 146.911 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                        VOID \( _interrupt _FP *lpHandler \) \(\),)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 145.08 355.32 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 137.521 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                                          BYTE bEnablers \) \) \(\))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 135.69 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 128.131 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(   {                                              /* Set IRQ enablers */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 126.3 265.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 118.741 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  outp\( iSerPort + SER_IRQ_ENABLE, bEnablers \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 116.91 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 109.351 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  ser_SETIRQ\( iSerPort \);             /* Issue IRQs to IRQ controller */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 107.52 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 99.961 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                              /* Set handler \(IRQ is "enabled" there\) */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 98.13 259.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 90.571 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  return irq_SetHandler\( iSerIRQ, lpHandler \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 88.74 5.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 81.181 Tm
+0 Tr
+0 g
+(})Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 69.96 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 62.401 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 60.57 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 53.011 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* ser_RestoreIRQHandler : Restore old IRQ handler                    */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 51.18 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 43.621 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**------------------------------------------------------------------**/)Tj
+ET
+endstream
+endobj
+24 0 obj
+<<
+/ProcSet [/PDF /Text]
+/ColorSpace <</DefaultRGB 1 0 R>>
+/Font <<
+/F2 7 0 R
+>>
+>>
+endobj
+26 0 obj
+<<
+/Filter /LZWDecode
+/Width 77
+/Height 99
+/BitsPerComponent 8
+/ColorSpace [/Indexed /DeviceRGB 255 2 0 R]
+/Length 673
+>>
+stream
+Äö8$ÑBaP∏d.àDbQ84>)åFb—ò‰vêH`±∏"±Yì5‰94∂O/ó •”	Lä	$äM%≥)¨“y5ëN!Ë,¶{Dï–&–äg%§LßÙi›.G(ïK'ï™Mfª1ØW+6jC+´F)∂ä,∆ì>¥ƒ©±9ÌJ„πÀ-:˝ÚÔºﬂÔ˜:≠n!`ªXÓ≤ÊıE¨VÌëÃl^aZÃ`·5I›√{ß‡†t+ıO7o£◊ß‘´6ã]W◊Ïdñuä√_≈nvõú§7'±÷“ıúØC–ryS¸5á‚”≤ı& 1œ„Bv{ÆÊﬁ≈∏ÔY7Ò8ﬂè3d≤˙{=œ€qúT}˛Ôù/IHùu~±XïÓÜ˝¥p¨“=P ˚≠œî˛!L„T‘5|ºéBπBçÑª1…ÆˆC cêÛD0“⁄ÏD∞6≈:k‰H‚!å‚ﬁ®FP+‚Æ±t*ØÙ_F.c$¬æ±‚•GÌ{£Cé\%Cqúë8“Zt«πí|°≠R‰ª/"ë¿Ì≠ì,m §¨Ñì∫Jõ‰ß∫åÏ®è;o‹÷Ö=ì,^ÛNÚ˚"ﬂIåJ⁄◊LS¸c>∑¨;h™DÛï˙.èÃèHè≤∞‹<´¬›”è:.Ú´¥jÀ8Fr;DŸ–3ˇ’U[˛À∂”tÆÎ:Q´–ø“+«¨˝aAFÍtáFRv*ÙﬂŒsÙ˛›’ıŒ¯B’ÂkT√vÑ€iM65≥Z%Mù]©T{°◊íîûÒ‹Hã‚¸9Ãƒ‡®[ïjÒy]Tªæ€SWÀπL‹w•ÁnÀ/’Ÿ!WTı˝÷∏KMr¬7e“É–±•'&?L’aUˆ›NéI5.6å‡Sìn–“ÿ:?ìOFSïDYf!ó Ë
+endstream
+endobj
+27 0 obj
+<<
+/Length 15274
+>>
+stream
+1 g
+1 792 621.69 -804.54 re
+F
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 755.43 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 747.871 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Input  : iSerPort  - base port of serial interface whose           */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 746.04 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 738.481 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*                      old interrupt handler is being restored       */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 736.65 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 729.091 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*          iSerIRQ   - IRQ line reserved for port.                   */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 727.26 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 719.701 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*          lpHandler - address of old interrupt handler .            */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 717.87 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 710.311 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 708.48 231.24 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 700.921 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(VOID ser_RestoreIRQHandler\( INT iSerPort,)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 699.09 225.6 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 691.531 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                            INT iSerIRQ,)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 689.7 270.72 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 682.141 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(         VOID \( _interrupt _FP *lpHandler \) \(\) \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 680.31 5.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 672.751 Tm
+0 Tr
+0 g
+({)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 670.92 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 663.361 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  ser_CLRIRQ\( iSerPort \);           /* No more IRQs to IRQ controller */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 661.53 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 653.971 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                              /* Set handler and clear all "enablers" */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 652.14 310.2 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 644.581 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  ser_SetIRQHandler\( iSerPort, iSerIRQ, lpHandler, 0 \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 642.75 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 635.191 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  irq_Disable\( iSerIRQ \);      /* Also disable IRQs by the controller */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 633.36 5.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 625.801 Tm
+0 Tr
+0 g
+(})Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 614.58 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 607.021 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 605.19 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 597.631 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* ser_PrintError : Output error message                              */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 595.8 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 588.241 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**------------------------------------------------------------------**/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 586.41 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 578.851 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Input  : pWin - address of window where output should appear       */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 577.02 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 569.461 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*                 or ZERO for output to screen.                      */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 567.63 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 560.071 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*             e - error                                              */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 558.24 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 550.681 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 548.85 236.88 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 541.291 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(VOID ser_PrintError\( PWINDOW pWin, INT e \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 539.46 5.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 531.901 Tm
+0 Tr
+0 g
+({)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 530.07 73.32 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 522.511 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  switch\( e \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 520.68 16.92 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 513.121 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  {)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 511.29 169.2 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 503.731 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    case SER_LSR_DATARECEIVED:)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 501.9 242.52 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 494.341 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(         win_printf\( pWin, "Old data!\\n" \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 492.51 56.4 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 484.951 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    break;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 483.12 135.36 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 475.561 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    case SER_ERRTIMEOUT:)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 473.73 259.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 466.171 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(         win_printf\( pWin, "Timeout error! "\);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 464.34 56.4 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 456.781 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    break;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 454.95 135.36 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 447.391 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    case SER_ERRSIGNALS:)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 445.56 248.16 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 438.001 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(         win_printf\( pWin, "Signal lines!"\);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 436.17 56.4 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 428.611 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    break;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 426.78 67.68 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 419.221 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    default:)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 417.39 203.04 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 409.831 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(      if\( e & SER_LSR_OVERRUNERROR \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 408 276.36 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 400.441 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(          win_printf\( pWin, "Overrun error!\\n" \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 398.61 197.4 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 391.051 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(      if\( e & SER_LSR_PARITYERROR \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 389.22 270.72 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 381.661 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(          win_printf\( pWin, "Parity error!\\n" \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 379.83 203.04 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 372.271 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(      if\( e & SER_LSR_FRAMINGERROR \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 370.44 276.36 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 362.881 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(          win_printf\( pWin, "Framing error!\\n" \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 361.05 197.4 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 353.491 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(      if\( e & SER_LSR_BREAKDETECT \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 351.66 270.72 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 344.101 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(          win_printf\( pWin, "Break detect!\\n" \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 342.27 16.92 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 334.711 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  })Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 332.88 5.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 325.321 Tm
+0 Tr
+0 g
+(})Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 314.1 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 306.541 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 304.71 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 297.151 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* ser_PrintModemStatus : Display status of signal lines              */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 295.32 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 287.761 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**------------------------------------------------------------------**/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 285.93 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 278.371 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Input  :     pWin - Address of window where output should appear   */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 276.54 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 268.981 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*                     or ZERO for output to screen.                  */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 267.15 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 259.591 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*          iSerPort - base port of interface whose                   */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 257.76 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 250.201 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*                     line statuses are being displayed.             */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 248.37 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 240.811 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 238.98 310.2 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 231.421 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(VOID ser_PrintModemStatus\( PWINDOW pWin, INT iSerPort \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 229.59 50.76 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 222.031 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+({ BYTE b;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 220.2 276.36 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 212.641 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  b = \( BYTE \)inp\( iSerPort + SER_MODEM_STATUS \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 210.81 366.6 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 203.251 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  win_printf\(pWin,"%s", b & SER_MSR_DCTS ? "DCTS :" : " CTS :" \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 201.42 338.4 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 193.861 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  win_printf\(pWin,"%s\\n", b & SER_MSR_CTS ? "[X]" : "[ ]" \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 192.03 366.6 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 184.471 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  win_printf\(pWin,"%s", b & SER_MSR_DDSR ? "DDSR :" : " DSR :" \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 182.64 338.4 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 175.081 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  win_printf\(pWin,"%s\\n", b & SER_MSR_DSR ? "[X]" : "[ ]" \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 173.25 360.96 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 165.691 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  win_printf\(pWin,"%s", b & SER_MSR_DRI ? "DRI  :" : " RI  :" \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 163.86 332.76 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 156.301 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  win_printf\(pWin,"%s\\n", b & SER_MSR_RI ? "[X]" : "[ ]" \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 154.47 360.96 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 146.911 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  win_printf\(pWin,"%s", b & SER_MSR_DCD ? "DCD  :" : " CD  :" \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 145.08 338.4 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 137.521 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  win_printf\(pWin, "%s\\n", b & SER_MSR_CD ? "[X]" : "[ ]" \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 135.69 5.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 128.131 Tm
+0 Tr
+0 g
+(})Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 116.91 411.72 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 109.351 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************7************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 107.52 411.72 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 99.961 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* ser_PrintLineStatus : Display port status                           */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 98.13 411.72 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 90.571 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**-------------------------------------------------------------------**/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 88.74 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 81.181 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Input  :     pWin - Address of window where output should appear   */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 79.35 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 71.791 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*                     or ZERO for output to screen.                  */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 69.96 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 62.401 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*          iSerPort - base port of interface whose                   */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 60.57 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 53.011 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*                     internal statuses are being displayed.         */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 51.18 411.72 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 43.621 Tm
+0 Tr
+0 g
+0.001 Tc
+(/***********************************************************************/)Tj
+ET
+endstream
+endobj
+28 0 obj
+<<
+/ProcSet [/PDF /Text]
+/ColorSpace <</DefaultRGB 1 0 R>>
+/Font <<
+/F2 7 0 R
+>>
+>>
+endobj
+30 0 obj
+<<
+/Filter /LZWDecode
+/Width 77
+/Height 99
+/BitsPerComponent 8
+/ColorSpace [/Indexed /DeviceRGB 255 2 0 R]
+/Length 616
+>>
+stream
+Äö8$ÑBaP∏d.àDbQ84>)åFb—ò‰vêH`±∏*±YìJeRâK^[.ñI§Q˘, O3úM ìyå∫o*ü…Ë˘Ã*I0üO¶T™e
+óEàQ‚S˙U
+ë(®AÍPâ‰ÓÉW¨√kuj≈zm0¢Xh—ô]V”jä¡ËYe¢yo∏\bîÈµª]µVÎJly≠[%∑ÏD#
+†’0òŸr…O∑RÔL|&˘ü∂ÿ.{ù∂˚Ãe y⁄Â“á;’5ıô:vcâåi¥;}dO±ﬁÌ„úbIó¥`˘Y*G#ùeç\¥]÷°y„Òv9ˇÖR√¯jôÌW}öË54_?O⁄±mπúŒOœïı˚˜¢1º^fí˛æ™‰§¿(£H⁄≤p*÷»;pRu#–;71œ:Êû¨∞∫›´/ñØ@âzŒª≤Î‚BÛ7,,ô≈T	¡âã›=)[÷úEÆ‹4˜6´s
+/I¨e1q¥4ƒ=≤˜¥Ml‚±Ô‘î’ n‰™„JÚ¬JÊπ2Í¨˚K”∆Ë¿lfÚ0ëÏ`è7rÑ≤ã«Ú¨$È21ä»µ–úé»≠rË—¢˙ªH“íE8∫Ìµ>Pc‘ø4¥Ñõ-MËì¯≥?—´Õ©Õ%@Ôı+Pƒt´e:Kµ5? Up§%D“;·V¬me+≈£œ±≠úoP!îÏ¶±∫ïR˜¥.≠Ö5≥”’XÀ5ıˆ∞G´;ÄÜ◊ˆ!gU÷ÑøCARçb¢R,˝{c€ï≠Ω[€Võ`‘;ˆ≈¡6u4©{*7≈Û}!ï•È~_∏ÄÄ
+endstream
+endobj
+31 0 obj
+<<
+/Length 14349
+>>
+stream
+1 g
+1 792 621.69 -804.54 re
+F
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 755.43 304.56 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 747.871 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(VOID ser_PrintLineStatus\( PWINDOW pWin, INT iSerPort \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 746.04 50.76 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 738.481 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+({ BYTE b;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 736.65 276.36 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 729.091 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  b = \( BYTE \)inp\( iSerPort + SER_MODEM_STATUS \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 727.26 225.6 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 719.701 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  win_printf\(pWin, "Data received %s\\n",)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 717.87 349.68 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 710.311 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                   b & SER_LSR_DATARECEIVED ? "[X]" : "[ ]" \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 708.48 225.6 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 700.921 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  win_printf\(pWin, "Overrun error %s\\n",)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 699.09 344.04 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 691.531 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                  b & SER_LSR_OVERRUNERROR ? "[X]" : "[ ]" \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 689.7 225.6 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 682.141 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  win_printf\(pWin, "Parity error  %s\\n",)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 680.31 344.04 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 672.751 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                  b & SER_LSR_PARITYERROR  ? "[X]" : "[ ]" \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 670.92 225.6 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 663.361 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  win_printf\(pWin, "Framing error %s\\n",)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 661.53 344.04 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 653.971 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                  b & SER_LSR_FRAMINGERROR ? "[X]" : "[ ]" \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 652.14 225.6 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 644.581 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  win_printf\(pWin, "Break detect  %s\\n",)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 642.75 338.4 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 635.191 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                  b & SER_LSR_BREAKDETECT ? "[X]" : "[ ]" \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 633.36 225.6 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 625.801 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  win_printf\(pWin, "THR empty     %s\\n",)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 623.97 321.48 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 616.411 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                  b & SER_LSR_THREMPTY ? "[X]" : "[ ]" \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 614.58 225.6 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 607.021 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  win_printf\(pWin, "TSR empty     %s\\n",)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 605.19 321.48 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 597.631 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                  b & SER_LSR_TSREMPTY ? "[X]" : "[ ]" \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 595.8 5.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 588.241 Tm
+0 Tr
+0 g
+(})Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 577.02 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 569.461 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 567.63 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 560.071 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* ser_GetBaud : Get current baud rate for port                       */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 558.24 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 550.681 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**------------------------------------------------------------------**/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 548.85 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 541.291 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Input  : iSerPort - Base address of port whose                     */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 539.46 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 531.901 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*                     baud rate is being determined.                 */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 530.07 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 522.511 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Output : baud rate                                                 */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 520.68 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 513.121 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 511.29 180.48 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 503.731 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(LONG ser_GetBaud\( INT iSerPort \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 501.9 90.24 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 494.341 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+({ UINT uDivisor;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 492.51 95.88 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 484.951 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  BYTE bSettings;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 473.73 73.32 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 466.171 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  _disable\(\);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 464.34 327.12 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 456.781 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  bSettings = \( BYTE \) inp\( iSerPort + SER_LINE_CONTROL \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 454.95 394.8 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 447.391 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  outp\( iSerPort + SER_LINE_CONTROL, bSettings | SER_LCR_SETDIVISOR \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 445.56 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 438.001 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                                            /* Read baud rate divisor */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 436.17 321.48 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 428.611 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  uDivisor = MAKEWORD\( inp\( iSerPort + SER_DIVISOR_MSB \),)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 426.78 332.76 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 419.221 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                       inp\( iSerPort + SER_DIVISOR_LSB \) \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 408 276.36 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 400.441 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  outp\( iSerPort + SER_LINE_CONTROL, bSettings \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 398.61 67.68 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 391.051 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  _enable\(\);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 389.22 265.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 381.661 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  if\( uDivisor \) return SER_MAXBAUD / uDivisor;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 379.83 67.68 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 372.271 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  return 0L;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 370.44 5.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 362.881 Tm
+0 Tr
+0 g
+(})Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 351.66 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 344.101 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 342.27 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 334.711 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* ser_PrintCardSettings : Display transmission parameters            */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 332.88 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 325.321 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*                         of port                                    */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 323.49 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 315.931 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**------------------------------------------------------------------**/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 314.1 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 306.541 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Input  :     pWin - Address of window where output should appear   */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 304.71 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 297.151 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*                     or ZERO for output to screen.                  */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 295.32 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 287.761 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*          iSerPort - base port of interface whose                   */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 285.93 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 278.371 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*                     transmission parameters are being displayed.   */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 276.54 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 268.981 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 267.15 315.84 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 259.591 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(VOID ser_PrintCardSettings\( PWINDOW pWin, INT iSerPort \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 257.76 5.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 250.201 Tm
+0 Tr
+0 g
+({)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 248.37 95.88 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 240.811 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  LONG lBaudRate;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 238.98 95.88 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 231.421 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  BYTE bSettings;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 229.59 78.96 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 222.031 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  INT WordLen;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 210.81 203.04 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 203.251 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  switch\( ser_UARTType\( iSerPort \) \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 201.42 16.92 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 193.861 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  {)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 192.03 84.6 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 184.471 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    case NOSER:)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 182.64 282 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 175.081 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(         win_printf\(pWin, " No port detected!\\n"\);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 173.25 90.24 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 165.691 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(         return;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 163.86 95.88 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 156.301 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    case INS8250:)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 154.47 282 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 146.911 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(         win_printf\(pWin, " INS8250 UART chip\\n"\);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 145.08 84.6 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 137.521 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(         break;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 135.69 95.88 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 128.131 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    case NS16450:)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 126.3 282 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 118.741 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(         win_printf\(pWin, " NS16450 UART chip\\n"\);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 116.91 84.6 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 109.351 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(         break;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 107.52 101.52 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 99.961 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    case NS16550A:)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 98.13 287.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 90.571 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(         win_printf\(pWin, " NS16550A UART chip\\n"\);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 88.74 84.6 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 81.181 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(         break;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 79.35 101.52 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 71.791 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    case NS16C552:)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 69.96 287.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 62.401 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(         win_printf\(pWin, " NS16C552 UART chip\\n"\);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 60.57 84.6 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 53.011 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(         break;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 51.18 16.92 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 43.621 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  })Tj
+ET
+endstream
+endobj
+32 0 obj
+<<
+/ProcSet [/PDF /Text]
+/ColorSpace <</DefaultRGB 1 0 R>>
+/Font <<
+/F2 7 0 R
+>>
+>>
+endobj
+36 0 obj
+<<
+/Filter /LZWDecode
+/Width 77
+/Height 99
+/BitsPerComponent 8
+/ColorSpace [/Indexed /DeviceRGB 255 2 0 R]
+/Length 421
+>>
+stream
+Äö8$ÑBaP∏d.àDbQ84>)åFb—ò‰vêH`±∏≤M'í´Ú©DÆ["çA‰Úit“S,úJ¶Ú˘Ñ&I=†Ddì9}w:öÕ(î$˛S
+úA'Sôµ2NóIepZçJë<´Ea2 ›"∑cÉY¨4ÿDŒì^ÆŸmp ƒ.âdª›Óp;¨2›Z©`owÀµÀÉäS•∫ırkà´‰0w‹îãJ≠[´˘™5Ô/zº—Ì¯˘Ω?J™Kg:<Â¬’1¬ŸoõÜ:ßYÃ«≤¯Ω∆´ïë€lı7) ﬂÿıÒé?9?•ﬂ¯|ËWCò‘hzç~n6üáÍw{q?éÖ\∞y¢^_U”€ñ˜»}üè“;Û˚p;‹_˛øÔ‹¸¿o¥
+˙@Ôå˜¡olıAÔ4"Ò¬n‹*øÆd2ˇClL:ÚCÔ\BÛƒn4KDË¸RÍ≈qdZ˙≈ÎcFkdkFÓ‰r¬Gpªù8≤Å!2≤#%#2C%2q‹u…“c=( íÑ≠ Kú≤µÀk∫´KÍd¬”J≤ƒúÄÄ
+endstream
+endobj
+37 0 obj
+<<
+/Length 4508
+>>
+stream
+1 g
+1 792 621.69 -804.54 re
+F
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 755.43 214.32 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 747.871 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  lBaudRate = ser_GetBaud\( iSerPort \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 746.04 287.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 738.481 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  win_printf\(pWin, " Baud rate %ld\\n", lBaudRate \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 727.26 327.12 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 719.701 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  bSettings = \( BYTE \) inp\( iSerPort + SER_LINE_CONTROL \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 717.87 270.72 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 710.311 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  WordLen = 5 + \( bSettings & SER_LCR_WORDLEN \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 708.48 282 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 700.921 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  win_printf\(pWin, " Data bits : %d\\n", WordLen \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 699.09 225.6 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 691.531 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  win_printf\(pWin, " Stop bits  : %s\\n",)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 689.7 287.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 682.141 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                    bSettings & SER_LCR_2STOPBITS ?)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 680.31 327.12 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 672.751 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                    \( WordLen == 5 ? "1.5" : "2" \) : "1"\);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 670.92 197.4 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 663.361 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  win_printf\(pWin, " Parity   : "\);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 661.53 231.24 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 653.971 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  switch\( bSettings & SER_LCR_PARITYMSK \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 652.14 16.92 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 644.581 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  {)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 642.75 298.92 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 635.191 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    case SER_LCR_ODDPARITY:  win_printf\(pWin, "odd"\);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 633.36 344.04 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 625.801 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    case SER_LCR_EVENPARITY: win_printf\(pWin, "even"\); break;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 623.97 377.88 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 616.411 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    case SER_LCR_PARITYSET:  win_printf\(pWin, "always set"\); break;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 614.58 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 607.021 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    case SER_LCR_PARITYCLR:  win_printf\(pWin, "always cleared"\); break;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 605.19 214.32 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 597.631 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    default: win_printf\(pWin, "none"\);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 595.8 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 588.241 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(      }                                  /* PARITYON = 0 => No parity */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 577.02 141 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 569.461 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  win_printf\(pWin, "\\n"\);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 567.63 208.68 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 560.071 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  if\( bSettings & SER_LCR_SENDBREAK \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 558.24 259.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 550.681 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(      win_printf\(pWin, "Send break signal\\n"\);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 548.85 5.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 541.291 Tm
+0 Tr
+0 g
+(})Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 539.46 33.84 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 531.901 Tm
+0 Tr
+0 g
+0.001 Tc
+(#endif)Tj
+ET
+endstream
+endobj
+38 0 obj
+<<
+/ProcSet [/PDF /Text]
+/ColorSpace <</DefaultRGB 1 0 R>>
+/Font <<
+/F2 7 0 R
+>>
+>>
+endobj
+7 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F2
+/Encoding 39 0 R
+/BaseFont /Courier
+>>
+endobj
+39 0 obj
+<<
+/Type /Encoding
+/Differences [
+ 0/grave/acute/circumflex/tilde/macron/breve/dotaccent/dieresis
+/ring/cedilla/hungarumlaut/ogonek/caron/dotlessi/bullet/bullet
+/bullet/bullet/bullet/bullet/bullet/bullet/bullet/bullet
+/bullet/bullet/bullet/bullet/bullet/bullet/bullet/bullet
+ 39/quotesingle 96/grave 127/bullet/bullet/bullet/quotesinglbase/florin/quotedblbase
+/ellipsis/dagger/daggerdbl/circumflex/perthousand/Scaron/guilsinglleft/OE
+/bullet/bullet/bullet/bullet/quoteleft/quoteright/quotedblleft/quotedblright
+/bullet/endash/emdash/tilde/trademark/scaron/guilsinglright/oe
+/bullet/bullet/Ydieresis/space 164/currency 166/brokenbar 168/dieresis/copyright
+/ordfeminine 172/logicalnot/hyphen/registered/macron/degree/plusminus/twosuperior
+/threesuperior/acute/mu 183/periodcentered/cedilla/onesuperior/ordmasculine 188/onequarter
+/onehalf/threequarters 192/Agrave/Aacute/Acircumflex/Atilde/Adieresis/Aring
+/AE/Ccedilla/Egrave/Eacute/Ecircumflex/Edieresis/Igrave/Iacute
+/Icircumflex/Idieresis/Eth/Ntilde/Ograve/Oacute/Ocircumflex/Otilde
+/Odieresis/multiply/Oslash/Ugrave/Uacute/Ucircumflex/Udieresis/Yacute
+/Thorn/germandbls/agrave/aacute/acircumflex/atilde/adieresis/aring
+/ae/ccedilla/egrave/eacute/ecircumflex/edieresis/igrave/iacute
+/icircumflex/idieresis/eth/ntilde/ograve/oacute/ocircumflex/otilde
+/odieresis/divide/oslash/ugrave/uacute/ucircumflex/udieresis/yacute
+/thorn/ydieresis
+]
+>>
+endobj
+3 0 obj
+<<
+/Type /Page
+/Parent 8 0 R
+/Resources 6 0 R
+/Contents 5 0 R
+/Thumb 4 0 R
+>>
+endobj
+9 0 obj
+<<
+/Type /Page
+/Parent 8 0 R
+/Resources 12 0 R
+/Contents 11 0 R
+/Thumb 10 0 R
+>>
+endobj
+13 0 obj
+<<
+/Type /Page
+/Parent 8 0 R
+/Resources 16 0 R
+/Contents 15 0 R
+/Thumb 14 0 R
+>>
+endobj
+17 0 obj
+<<
+/Type /Page
+/Parent 8 0 R
+/Resources 20 0 R
+/Contents 19 0 R
+/Thumb 18 0 R
+>>
+endobj
+21 0 obj
+<<
+/Type /Page
+/Parent 8 0 R
+/Resources 24 0 R
+/Contents 23 0 R
+/Thumb 22 0 R
+>>
+endobj
+25 0 obj
+<<
+/Type /Page
+/Parent 8 0 R
+/Resources 28 0 R
+/Contents 27 0 R
+/Thumb 26 0 R
+>>
+endobj
+29 0 obj
+<<
+/Type /Page
+/Parent 34 0 R
+/Resources 32 0 R
+/Contents 31 0 R
+/Thumb 30 0 R
+>>
+endobj
+35 0 obj
+<<
+/Type /Page
+/Parent 34 0 R
+/Resources 38 0 R
+/Contents 37 0 R
+/Thumb 36 0 R
+>>
+endobj
+8 0 obj
+<<
+/Type /Pages
+/Kids [3 0 R 9 0 R 13 0 R 17 0 R 21 0 R 25 0 R ]
+/Count 6
+/Parent 33 0 R
+>>
+endobj
+34 0 obj
+<<
+/Type /Pages
+/Kids [29 0 R 35 0 R ]
+/Count 2
+/Parent 33 0 R
+>>
+endobj
+33 0 obj
+<<
+/Type /Pages
+/Kids [8 0 R 34 0 R ]
+/Count 8
+/MediaBox [0 0 612 792 ]
+>>
+endobj
+40 0 obj
+<<
+/Type /Catalog
+/Pages 33 0 R
+>>
+endobj
+41 0 obj
+<<
+/CreationDate (D:19960308145454)
+/Producer (Acrobat Distiller 2.0 for Windows)
+>>
+endobj
+xref
+0 42
+0000000000 65535 f
+0000000017 00000 n
+0000000182 00000 n
+0000119836 00000 n
+0000000736 00000 n
+0000001544 00000 n
+0000015340 00000 n
+0000118298 00000 n
+0000120681 00000 n
+0000119938 00000 n
+0000015448 00000 n
+0000016276 00000 n
+0000031530 00000 n
+0000120043 00000 n
+0000031639 00000 n
+0000032450 00000 n
+0000048042 00000 n
+0000120149 00000 n
+0000048151 00000 n
+0000048949 00000 n
+0000064808 00000 n
+0000120255 00000 n
+0000064917 00000 n
+0000065722 00000 n
+0000081341 00000 n
+0000120361 00000 n
+0000081450 00000 n
+0000082290 00000 n
+0000097624 00000 n
+0000120467 00000 n
+0000097733 00000 n
+0000098516 00000 n
+0000112925 00000 n
+0000120886 00000 n
+0000120796 00000 n
+0000120574 00000 n
+0000113034 00000 n
+0000113622 00000 n
+0000118189 00000 n
+0000118402 00000 n
+0000120985 00000 n
+0000121042 00000 n
+trailer
+<<
+/Size 42
+/Root 40 0 R
+/Info 41 0 R
+/ID [<b34bffed5dee042ab926d74133901973><b34bffed5dee042ab926d74133901973>]
+>>
+startxref
+121149
+%%EOF
+40 0 obj
+<< 
+/Type /Catalog 
+/Pages 33 0 R 
+/Outlines 42 0 R 
+/OpenAction [ 3 0 R /FitBH -32768 ] 
+>> 
+endobj
+41 0 obj
+<< 
+/CreationDate (D:19960308145454)
+/Producer (Acrobat Distiller 2.0 for Windows)
+/ModDate (D:19960308172920)
+>> 
+endobj
+42 0 obj
+<< 
+/Count 0 
+/Type /Outlines 
+>> 
+endobj
+xref
+0 1 
+0000000000 65535 f
+40 3 
+0000122158 00000 n
+0000122276 00000 n
+0000122414 00000 n
+trailer
+<<
+/Size 43
+/Info 41 0 R 
+/Root 40 0 R 
+/Prev 121149 
+/ID[<b34bffed5dee042ab926d74133901973><22079ca559e31cb1c4e28ccf50ffee30>]
+>>
+startxref
+122471
+%%EOF

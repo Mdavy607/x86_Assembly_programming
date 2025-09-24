@@ -1,0 +1,14372 @@
+%PDF-1.1
+%‚„œ”
+1 0 obj
+[/CalRGB
+<<
+/WhitePoint [0.9505 1 1.089]
+/Gamma [1.8 1.8 1.8]
+/Matrix [0.4497 0.2446 0.02518 0.3163 0.672 0.1412 0.1845 0.08334 0.9227]
+>>
+]
+endobj
+2 0 obj
+<<
+/Filter [/ASCII85Decode /LZWDecode ]
+/Length 459
+>>
+stream
+J,g]g+e/h_!_gCtO=0f)$P%cIi8Zdfc5&3j_8$7g.@L`YKUJNGBP\poR=_;Dl'P(T
+(7Boo^^S:71(MN]ZQX/+Cbu.lK"p74pe1T%s.DY%&\1TdJhr54.M9au6>79n6`Q:4
+PbLSZTLEE(8E@'*1mg_*eTnN*;*'V3+gm-EEetX%;Bo$ur2ss*N`.-!.kG_q6GDD'
+dKoL!8Ka#EV,@V!\j8ZFbp6EE<9cn=N6j<M8Q?[#7"dq'1>0nf;(&;QU6bUD')c@\
+9-d\DA=cZ0Q>gIM$$;cd2O@&a;X,Nn_a<?V-PVE%?Sf]idH6WRZqHGq]Zm<uCi"]?
+Stg(<gV-H9NB<SA\T=sN)Il%(BDIak7/H&mV!kmDUo4X;8;]V>P(]I1aRc(K1^ue>
+gF/(+GaKo$qneLWDrQ#;5\S(\$q'LM9bYJX9N;hHO_e;>`Y"/'J:I~>
+endstream
+endobj
+4 0 obj
+<<
+/Filter /LZWDecode
+/Width 77
+/Height 99
+/BitsPerComponent 8
+/ColorSpace [/Indexed /DeviceRGB 255 2 0 R]
+/Length 579
+>>
+stream
+Äö8$ÑBaP∏d.àDbQ84>)åFb—ò‰vêH`±πñ1$à´ê9\≤MÉKeÒ9îû*ö¡%sÜº‚w=ùœ•RÍÚ=(ÜPÊr)$ÊóOÅ“*:åﬁçV•O•ïö’BëEû¡ËUHï~[]ÇÿÏë
+mÆNâ .€ù.•1†“ßS˚Í˚ô›Ê6ôvey£]hˆ˙-ÅCü‚/U;mû√ñÃ_r4LÊgç⁄≠P›;/£éhg6ãt√[d¡kÈêú∂ee€Â-7ö€s’cÔ€¯¶ááƒ◊V˜º¨W"GŒóÏz]ﬂY”Ñgù~ƒµê´˜al/äŸÊ≈˙5=_á’UΩˆ˙˛€’Û}v›¸ΩﬂL=ˇöí∏,”|˚?ØÍ÷’?Jr≤Úµks¥≠µåõÓ◊¿-™n√:ìﬁÏ∂ä„∏Ó¡Í“¿ˇDOlëAPõêøÒ<YE…˘∆ú^Ã¬M‘Q¬ê⁄l¯≥˚≈G»¨äÍHõ˜¡dF·>-¸öﬁ±™ª√*íõ˘Bì›»Ô<¬à≠∞ÑªD,;«≤∆ÔMÛƒ≥≈Æúâ1ŒÛÛ#ÆLìô(5	¨±%,€Õ2∏ì¨8±/
+‰ÿ¬QM2ﬁ;‹ì4åLNtã	*7åtø§≤|à?ãÑKQSÀäSPFUZÒ¶r\†Â$‘µ_Y£µ“ì3◊íB˝ARΩâa§2l◊-ƒpÙ€8£Ì;6ïº¯§ÿ-Ω}&Ze∂ı[ÔE√C€®Z
+endstream
+endobj
+5 0 obj
+<<
+/Length 13857
+>>
+stream
+1 g
+1 792 621.69 -804.54 re
+F
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 755.43 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 747.871 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 746.04 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 738.481 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*                   D S P U T I L  . C                               */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 736.65 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 729.091 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**------------------------------------------------------------------**/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 727.26 411.72 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 719.701 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*  Task        : Provides functions for programming the SoundBlaster */ )Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 717.87 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 710.311 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*                DSP.                                                */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 708.48 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 700.921 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**------------------------------------------------------------------**/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 699.09 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 691.531 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*  Author          : Michael Tischer / Bruno Jennrich                */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 689.7 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 682.141 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*  Developed on    : 3/20/1994                                       */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 680.31 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 672.751 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*  Last update     : 8/17/1995                                       */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 670.92 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 663.361 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**------------------------------------------------------------------**/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 661.53 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 653.971 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Note: If this module is compiled with the defined icon             */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 652.14 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 644.581 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*       DSP_VERSIONONLY only the functions necessary for             */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 642.75 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 635.191 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*       determining the version will be compiled                     */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 633.36 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 625.801 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 623.97 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 616.411 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#ifndef __DSPUTIL_C               /* DSPUTIL.C can also be #Included! */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 614.58 107.16 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 607.021 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#define __DSPUTIL_C)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 595.8 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 588.241 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*-- Add Include files -----------------------------------------------*/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 577.02 90.24 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 569.461 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#include <dos.h>)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 567.63 84.6 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 560.071 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#include <io.h>)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 558.24 101.52 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 550.681 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#include <stdio.h>)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 548.85 101.52 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 541.291 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#include <errno.h>)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 530.07 112.8 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 522.511 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#include "dsputil.h")Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 520.68 112.8 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 513.121 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#include "dmautil.h")Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 511.29 112.8 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 503.731 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#include "mixutil.h")Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 501.9 112.8 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 494.341 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#include "irqutil.h")Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 483.12 101.52 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 475.561 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#define _SB_NONE 0)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 473.73 287.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 466.171 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#define _SB_1XX 1   /* DSP versions 1.00 to 1.99 */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 464.34 287.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 456.781 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#define _SB_2XX 2   /* DSP versions 2.00 to 2.99 */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 454.95 287.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 447.391 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#define _SB_3XX 3   /* DSP versions 3.00 to 3.99 */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 445.56 287.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 438.001 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#define _SB_4XX 4   /* DSP versions 4.00 to 4.99 */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 436.17 248.16 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 428.611 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#define _SB_XXX 5   /* DSP version > 4.99 */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 417.39 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 409.831 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*-- Global Variables ------------------------------------------------*/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 408 287.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 400.441 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(static LPCHAR pDspNames[ ]= { "Unknown sound card",)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 398.61 276.36 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 391.051 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                              "SB 1.5 or SB MCV",)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 389.22 219.96 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 381.661 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                              "SB 2.0",)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 379.83 298.92 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 372.271 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                              "SB Pro or SB Pro MCV",)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 370.44 276.36 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 362.881 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                              "SB 16, SB 16 ASP",)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 361.05 231.24 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 353.491 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                              "> SB16" };)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 342.27 107.16 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 334.711 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(SBBASE _FP DSPBASE;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 323.49 129.72 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 315.931 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#ifndef DSP_VERSIONONLY)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 314.1 225.6 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 306.541 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(VOID \( _FP *lpUserFunc \)\( LONG \) = NULL;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 304.71 248.16 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 297.151 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(VOID \( _FP *lpDSP4UserFunc \)\( BYTE \) = NULL;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 295.32 242.52 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 287.761 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(VOID \( _interrupt _FP *lpOldInt \)\(\) = NULL;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 276.54 157.92 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 268.981 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(static LONG lIRQServed = 0L;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 267.15 169.2 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 259.591 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(static LONG lOldIRQServed =0L;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 257.76 33.84 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 250.201 Tm
+0 Tr
+0 g
+0.001 Tc
+(#endif)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 238.98 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 231.421 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*-- Functions -------------------------------------------------------*/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 220.2 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 212.641 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 210.81 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 203.251 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* dsp_SetBase : Set SB Base structure for use of  dsp_???            */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 201.42 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 193.861 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*               functions.                                           */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 192.03 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 184.471 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**------------------------------------------------------------------**/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 182.64 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 175.081 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Input : pSBBASE - Address of structure initialized by              */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 173.25 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 165.691 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*                   'SB_SetEnviron'.                                 */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 163.86 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 156.301 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*         iReset  - Reset DSP                                        */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 154.47 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 146.911 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Output :                  == 0 - DSP functions were initialized    */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 145.08 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 137.521 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*                                  properly                          */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 135.69 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 128.131 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*           DSP_ERRRESET    == 1 - Error resetting DSP               */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 126.3 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 118.741 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*           DSP_ERRVERSION  == 2 - Error determining version number  */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 116.91 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 109.351 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*                           ==-1 - No SBBASE structure passed        */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 107.52 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 99.961 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*                                  or iDspPort == -1                 */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 98.13 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 90.571 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 88.74 270.72 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 81.181 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(WORD dsp_SetBase\( PSBBASE pSBBASE, WORD iReset \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 79.35 5.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 71.791 Tm
+0 Tr
+0 g
+({)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 69.96 84.6 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 62.401 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  if\( pSBBASE \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 60.57 186.12 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 53.011 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    if\( pSBBASE->iDspPort != -1 \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 51.18 28.2 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 43.621 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    {)Tj
+ET
+endstream
+endobj
+6 0 obj
+<<
+/ProcSet [/PDF /Text]
+/ColorSpace <</DefaultRGB 1 0 R>>
+/Font <<
+/F2 7 0 R
+>>
+>>
+endobj
+10 0 obj
+<<
+/Filter /LZWDecode
+/Width 77
+/Height 99
+/BitsPerComponent 8
+/ColorSpace [/Indexed /DeviceRGB 255 2 0 R]
+/Length 633
+>>
+stream
+Äö8$ÑBaP∏d.àDbQ84>)åFb—ò‰vêH`±∏2≤L¨ÇI‰“)dIïIe∆W*ïÀ`í˘K^o8ôÕ&≤yıâ:ûMh¥J4¢áEùDi4™:≠QèT‡≥I≈n±≠VÈ“ôÕ>ΩeØÀ≠6∏TnªM¥["îô˝πqπBm‘{Õ"˚}∞ﬂ‰U:wRÖS0ÿ|F2”/¶„£îk+X eÓy´Ù óbœ’3íKKK»Z,∑Yı.s?ºœ4Ò-û3%®UsX.*ÅªŒKot∂√ÉôLÏóä≠◊kÆ≤H6ˆ˛.ÊôÕÁt¢u»G[œŒÓ8˘øjBËÚ≥¸Z6Ü9∑Ñ€˜WDá!Tﬂs¨w˜Ó£èSZÔ¶:¯<´‘¨¡p<˜¿≠ıºHÕB®kdœ,œã—<.‹ Ò/C¨±*Œb÷ŸEQL´∑1*.Ô8Ã¨.À√(cR˝ªé3XﬂEqæ04C;Ô‰î◊=≤Drè¡ÏõA&9J“&ÒDä¸Àq„Ãà?0õ˙ı7Ô¨§‰¥¢¯∏JrD(µÑ‚Ü6≠dá"4R{.À/\ì=3˚›
+;É∞æ>–,˙⁄=í¨Ω,ì…IOt§5KR™|÷ÿQŒ% ñFÙ√ëESKƒ¬ﬂÆL§Ãû≥‘¸ﬂV2µuG/ıíºL[UJu¥†èEŒÃ}#£3,bÿ∑
+º……÷mïfF≥£7≥Ñ±+TQ5¨Ø—o§kCìS˝D1ÕLô?*[”øıkŸ”»["·@3ÈA≤U√©wW’F¬ﬂé˘qß∑%ÀQR¯EÖV¯b€á!(
+endstream
+endobj
+11 0 obj
+<<
+/Length 15193
+>>
+stream
+1 g
+1 792 621.69 -804.54 re
+F
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 755.43 141 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 747.871 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(      DSPBASE = *pSBBASE;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 746.04 321.48 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 738.481 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(      if\( iReset \) if\( dsp_Reset\(\) \) return DSP_ERRRESET;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 736.65 338.4 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 729.091 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(      if\( dsp_GetVersion\( pSBBASE \) \) return DSP_ERRVERSION;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 727.26 242.52 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 719.701 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(      if\( pSBBASE->uDspVersion >= DSP_4XX \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 717.87 208.68 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 710.311 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(        if\( pSBBASE->iDspDmaW == -1 \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 708.48 282 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 700.921 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(            pSBBASE->iDspDmaW = pSBBASE->iDspDmaB;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 689.7 129.72 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 682.141 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#ifndef DSP_VERSIONONLY)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 680.31 203.04 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 672.751 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(      mix_SetBase\( pSBBASE, FALSE \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 670.92 33.84 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 663.361 Tm
+0 Tr
+0 g
+0.001 Tc
+(#endif)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 652.14 141 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 644.581 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(      DSPBASE = *pSBBASE;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 642.75 124.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 635.191 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(      return NO_ERROR;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 633.36 28.2 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 625.801 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    })Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 623.97 84.6 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 616.411 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  return ERROR;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 614.58 5.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 607.021 Tm
+0 Tr
+0 g
+(})Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 595.8 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 588.241 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 586.41 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 578.851 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* dsp_write :  Pass data to DSP                                      */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 577.02 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 569.461 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**------------------------------------------------------------------**/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 567.63 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 560.071 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Input :  iVal - data byte or command to be sent                    */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 558.24 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 550.681 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Output : == 0 - Could not send data                                */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 548.85 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 541.291 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*          <> 0 - Sent data to DSP                                   */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 539.46 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 531.901 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 530.07 152.28 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 522.511 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(WORD dsp_Write\( WORD iVal \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 520.68 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 513.121 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+({ WORD cx = 65535U;       /* Internal counter == 0 => transfer error! */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 511.29 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 503.731 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(            /* Read Write-Status and wait until OK. Decrement counter */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 501.9 389.16 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 494.341 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  while\( \( inp\( DSPBASE.iDspPort + DSP_WRITESTATUS \) & 0x80 \) && cx \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 492.51 50.76 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 484.951 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    cx--;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 483.12 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 475.561 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(         /* Counter != 0, then Write-Status within predetermined time */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 473.73 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 466.171 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(         /*               transfer of a data byte is allowed:         */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 464.34 389.16 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 456.781 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  if\( cx \) outp\( DSPBASE.iDspPort + DSP_WRITECMDDATA, \( BYTE \)iVal \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 454.95 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 447.391 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  return cx;                     /* Return counter as error indicator */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 445.56 5.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 438.001 Tm
+0 Tr
+0 g
+(})Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 426.78 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 419.221 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 417.39 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 409.831 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* dsp_Read : Read data from DSP                                      */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 408 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 400.441 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**------------------------------------------------------------------**/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 398.61 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 391.051 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Input :  pVal - Address of  'int' that is to accept the            */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 389.22 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 381.661 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*                 read value \('Output parameter'\)                    */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 379.83 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 372.271 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Output : == 0 - DSP does not provide data                          */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 370.44 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 362.881 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*          <> 0 - DSP provides data                                  */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 361.05 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 353.491 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**------------------------------------------------------------------**/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 351.66 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 344.101 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Info : - Reading out DSP data only makes sense when a              */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 342.27 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 334.711 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*          corresponding query command was sent beforehand.          */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 332.88 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 325.321 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 323.49 152.28 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 315.931 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(WORD dsp_Read\( PBYTE pVal \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 314.1 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 306.541 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+({ WORD cx = 65535U ;      /* Internal counter == 0 => transfer error! */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 304.71 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 297.151 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(             /* Read Read-Status and wait until OK. Decrement counter */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 295.32 389.16 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 287.761 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  while\( !\( inp\( DSPBASE.iDspPort + DSP_READSTATUS \) & 0x80 \) && cx \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 285.93 50.76 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 278.371 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    cx--;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 276.54 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 268.981 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(     /* Counter != 0, then Read-Status within predetermined time OK:  */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 267.15 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 259.591 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(     /* reading a data byte is allowed:                               */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 257.76 372.24 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 250.201 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  if\( cx \) *pVal = \( BYTE \)inp\( DSPBASE.iDspPort + DSP_READDATA \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 248.37 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 240.811 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  return cx;                     /* Return counter as error indicator */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 238.98 5.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 231.421 Tm
+0 Tr
+0 g
+(})Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 220.2 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 212.641 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 210.81 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 203.251 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* dsp_Reset : Reset DSP to original status                           */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 201.42 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 193.861 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**-------------------------------------------------------------------*/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 192.03 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 184.471 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Output : NO_ERROR\( 0 \) - Reset executed properly                   */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 182.64 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 175.081 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*           ERROR \( -1 \)  - Reset not executed                       */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 173.25 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 165.691 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**------------------------------------------------------------------**/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 163.86 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 156.301 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Info : - Reset Sequence - Send 1 first, then 0 to Reset-Port of    */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 154.47 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 146.911 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*                           DSP then DSP readout and wait for        */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 145.08 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 137.521 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*                           reception of 0xAA.                       */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 135.69 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 128.131 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 126.3 124.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 118.741 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(WORD dsp_Reset\( VOID \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 116.91 90.24 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 109.351 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+({ BYTE bVal = 0;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 107.52 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 99.961 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                                     /* Write 1, then 0 to Reset-Port */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 98.13 236.88 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 90.571 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  outp\( DSPBASE.iDspPort + DSP_RESET, 1 \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 88.74 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 81.181 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  inp\( DSPBASE.iDspPort + DSP_RESET \);        /* wait at least 3      */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 79.35 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 71.791 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  inp\( DSPBASE.iDspPort + DSP_RESET \);        /* microseconds         */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 69.96 214.32 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 62.401 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  inp\( DSPBASE.iDspPort + DSP_RESET \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 60.57 236.88 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 53.011 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  outp\( DSPBASE.iDspPort + DSP_RESET, 0 \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 51.18 214.32 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 43.621 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  inp\( DSPBASE.iDspPort + DSP_RESET \);)Tj
+ET
+endstream
+endobj
+12 0 obj
+<<
+/ProcSet [/PDF /Text]
+/ColorSpace <</DefaultRGB 1 0 R>>
+/Font <<
+/F2 7 0 R
+>>
+>>
+endobj
+14 0 obj
+<<
+/Filter /LZWDecode
+/Width 77
+/Height 99
+/BitsPerComponent 8
+/ColorSpace [/Indexed /DeviceRGB 255 2 0 R]
+/Length 627
+>>
+stream
+Äö8$ÑBaP∏d.àDbQ84>)åFb—ò‰vêH`±∏±X◊ìJd≤y<ñQ&ëGdí˘|™m+öÀf1yú¶a5èM¶(ÙˆÖ:ïJ'2π¸ì4ÇN£S∫§bgU¨B™ıö‰éª_ÑQß4ö≤ÀO∞W≠6∫Ω6óL©[•¥äÌn!qµ√.◊ô›∂õ>∑BÍV»çöiÉ∏Y±â&.˘éà—©ye}o≈R∞4[Ω˛]JÜd/∞lÆkc£‡5T9uŒeNæc)÷|µ¬£õÿÿß˚çåB{áÃÍÚº,6û—Ω÷7t|‰"ü•ŸŸ5◊Àıˇáì¢o+ñﬁt+/ß÷Ù*ù\/¡™®‘9∫Lß{z˜ˆ‡¸O7S¨⁄k˛;/›Wí˛™ŒãX‡;NsäÛ@¨ãH–8ml◊4∞ã54
+õÿ‘6œCnÃ¨l —!Ø˚>˚DÉF˘ƒè!0‘V¬æn[∞ÈDÆCÀ8-ZÚÚ'≥ò˛≈è´Û˚"!.‰G%≈ª'∏¨;n®&ÔÛBÎ∫Í[Ö≈œ\Ø,Û‹˛JÓ3kJ1 @‰±qÑ¥ÕêÉ”):oL∆ëN1S&–Œ‰®À¿¨ºN»Ω	
+Kœº–ÈOÎÎ@ƒ5 â≈îúCK$2T∑@JO›+L+NÙe‘qƒ˚¥“E=PK’by(.PdÁ’–≥∫˙÷¶∫ˆÁπjc’0◊J%]◊2Kcƒ÷LU+;…ƒÜåPÙÕõ)ÿµ’™äSO£≠
+ΩÙ˝Æª.+√ËT◊
+cpVV¸auZˆ@^„oZ∑Ûbﬁó≈€wO–•USﬂtæÅ`h˛É`ˆ6Ñ† 
+endstream
+endobj
+15 0 obj
+<<
+/Length 15293
+>>
+stream
+1 g
+1 792 621.69 -804.54 re
+F
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 755.43 214.32 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 747.871 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  inp\( DSPBASE.iDspPort + DSP_RESET \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 746.04 214.32 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 738.481 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  inp\( DSPBASE.iDspPort + DSP_RESET \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 736.65 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 729.091 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  dsp_Read\( &bVal \);                           /* Read value from DSP */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 727.26 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 719.701 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  return \(bVal == 0xAA\) ? NO_ERROR : ERROR;     /* Value = 0xAA => OK */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 717.87 5.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 710.311 Tm
+0 Tr
+0 g
+(})Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 699.09 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 691.531 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 689.7 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 682.141 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* dsp_GetVersion : Get DSP version number                            */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 680.31 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 672.751 Tm
+0 Tr
+0 g
+0.001 Tc
+(/*--------------------------------------------------------------------*/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 670.92 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 663.361 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Input  : pSBBASE - Address of Sbase structure to be                */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 661.53 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 653.971 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*                    initialized                                     */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 652.14 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 644.581 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Output :  NO_ERROR \( 0 \)       - no error                          */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 642.75 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 635.191 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*           DSP_ERRVERSION \( 2 \) - transfer error                    */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 633.36 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 625.801 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**------------------------------------------------------------------**/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 623.97 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 616.411 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Info : - Along with the uDsp version field, the name of the        */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 614.58 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 607.021 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*          detected SoundBlaster card is also specified              */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 605.19 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 597.631 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 595.8 208.68 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 588.241 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(WORD dsp_GetVersion\( PSBBASE pSBBASE\))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 586.41 90.24 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 578.851 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+({ BYTE bV1, bV2;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 577.02 389.16 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 569.461 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  if\( dsp_Write\(DSP_GETVERSION\) && dsp_Read\(&bV1\) && dsp_Read\(&bV2\) \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 567.63 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 560.071 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  {                                              /* Make version word */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 558.24 270.72 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 550.681 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    pSBBASE->uDspVersion = MAKEWORD\( bV1, bV2 \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 548.85 366.6 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 541.291 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    if\(\(bV1>=1\)&&\(bV1<=4\)\)  pSBBASE->pDspName = pDspNames[ bV1 ];)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 539.46 394.8 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 531.901 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    else                    pSBBASE->pDspName = pDspNames[ _SB_NONE ];)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 530.07 112.8 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 522.511 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    return NO_ERROR;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 520.68 16.92 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 513.121 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  })Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 511.29 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 503.731 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  return DSP_ERRVERSION;               /* Error transferring DSP data */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 501.9 5.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 494.341 Tm
+0 Tr
+0 g
+(})Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 483.12 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 475.561 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#ifndef DSP_VERSIONONLY                   /* Use only version control */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 473.73 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 466.171 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 464.34 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 456.781 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* dsp_AdjustFrq : Adjust frequency to sound card                     */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 454.95 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 447.391 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**------------------------------------------------------------------**/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 445.56 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 438.001 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Input :   pFrq    - Address of  INT containing the desired         */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 436.17 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 428.611 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*                     frequency                                      */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 426.78 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 419.221 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*           iADC    - Record \(TRUE\) or playback \(FALSE\)              */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 417.39 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 409.831 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*           iStereo - Stereo mode \(TRUE/FALSE\)                       */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 408 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 400.441 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Output : TRUE - Mono/Stereo valid                                  */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 398.61 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 391.051 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*           FALSE - no stereo mode                                   */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 389.22 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 381.661 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**------------------------------------------------------------------**/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 379.83 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 372.271 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Info : This function checks whether the given frequency            */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 370.44 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 362.881 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*        can be used on the current SoundBlaster card, otherwise     */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 361.05 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 353.491 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*        it sets the greatest possible frequency.                    */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 351.66 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 344.101 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*        If an attempt is made to enable stereo mode on a card that  */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 342.27 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 334.711 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*        doesn't allow it, the value FALSE is returned.              */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 332.88 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 325.321 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*        Some of the high frequencies can only be used by the        */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 323.49 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 315.931 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*        HI-SPEED commands.                                          */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 314.1 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 306.541 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 304.71 315.84 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 297.151 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(WORD dsp_AdjustFrq\( PWORD pFrq, INT iADC, PINT pStereo \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 295.32 5.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 287.761 Tm
+0 Tr
+0 g
+({)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 285.93 67.68 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 278.371 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  if\( iADC \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 276.54 16.92 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 268.981 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  {)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 267.15 225.6 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 259.591 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    if\( DSPBASE.uDspVersion >= DSP_4XX \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 257.76 28.2 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 250.201 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    {)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 248.37 282 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 240.811 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(      *pFrq = *pFrq > FRQ4_ADC ? FRQ4_ADC : *pFrq;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 238.98 101.52 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 231.421 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(      return TRUE;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 229.59 28.2 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 222.031 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    })Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 220.2 225.6 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 212.641 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    if\( DSPBASE.uDspVersion >= DSP_3XX \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 210.81 28.2 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 203.251 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    {)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 201.42 112.8 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 193.861 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(      if\( *pStereo \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 192.03 372.24 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 184.471 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(        *pFrq = *pFrq > FRQ3_STEREO_ADC ? FRQ3_STEREO_ADC : *pFrq;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 182.64 56.4 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 175.081 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(      else)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 173.25 372.24 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 165.691 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(        *pFrq = *pFrq > FRQ3_HIMONO_ADC ? FRQ3_HIMONO_ADC : *pFrq;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 163.86 101.52 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 156.301 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(      return TRUE;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 154.47 28.2 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 146.911 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    })Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 145.08 225.6 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 137.521 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    if\( DSPBASE.uDspVersion >= DSP_201 \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 135.69 28.2 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 128.131 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    {)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 126.3 372.24 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 118.741 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(      *pFrq = *pFrq > FRQ2p_HIMONO_ADC ? FRQ2p_HIMONO_ADC : *pFrq;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 116.91 112.8 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 109.351 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(      if\( *pStereo \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 107.52 39.48 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 99.961 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(      {)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 98.13 219.96 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 90.571 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(        *pStereo = FALSE; return FALSE;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 88.74 39.48 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 81.181 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(      })Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 79.35 101.52 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 71.791 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(      return TRUE;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 69.96 28.2 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 62.401 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    })Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 60.57 225.6 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 53.011 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    if\( DSPBASE.uDspVersion >= DSP_1XX \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 51.18 28.2 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 43.621 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    {)Tj
+ET
+endstream
+endobj
+16 0 obj
+<<
+/ProcSet [/PDF /Text]
+/ColorSpace <</DefaultRGB 1 0 R>>
+/Font <<
+/F2 7 0 R
+>>
+>>
+endobj
+18 0 obj
+<<
+/Filter /LZWDecode
+/Width 77
+/Height 99
+/BitsPerComponent 8
+/ColorSpace [/Indexed /DeviceRGB 255 2 0 R]
+/Length 552
+>>
+stream
+Äö8$ÑBaP∏d.àDbQ84>)åFb—ò‰vêH`±∏2≤MìI⁄ÚyLÆ	,ñAUíÈIî ¶≥π¥Ú}õÃß2âlÆa:ü√(4ödéõOÑRÊí˙ÑÇ•UüUÎ∫Œ∑\Ø‘*ÙXd∆√Nâ◊¨Ò’Æ;R¢–Ë÷IÖëL∏QÌ—;mÓ1}øP!∂¨CT¬¬∞¯òmjsÑ∆AÏs´åœîÀKsÂ.…ë•BÛî+¥£s”OÏwmÉ†ÑÎˆ-ùæ^ÀÓe˘kˆÀk=Ñ·)™Ö∏§‹*{¯¨G[∞ﬂs2yYVk?aËÔ˘Z^d≥µÔÏÎΩÕ7#Sœ™¯zÆ¶„3t«—µïüeŒÔ‡Ó≈˙>ãﬂ™d¿øÃäÚ˜?&º∆@ÏK˚£)ã¯ø¿´‰"âA,*Hﬁ4Ètú?Í§6∆ß”‰‚æ+“±∞0˚bàEI,:Â¨˛ﬁE±Ç‡∏dBÛ=1cr—ƒ±´m¬njJ·≥0‘F˜…n#‚ö≈D1)…RT§Ú¶í£:“Cä#R◊H¨4√6ÚLòπHMSÉ3>“dæ∑3”dÉ®ÛKˆ=Îì≈1¥3„?OÙ£:M<û‘N–Ñàµ—03oG‰—Òú´GÕë<|ÎÕk[ÃÆ¥m5Rs
+nœÆ±§ÕT≥t‰áKº≠XÀú´F£n≠j˘TpA◊Ú4eDTl°`ÿVEe;÷eõg  
+endstream
+endobj
+19 0 obj
+<<
+/Length 13946
+>>
+stream
+1 g
+1 792 621.69 -804.54 re
+F
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 755.43 338.4 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 747.871 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(      *pFrq = *pFrq > FRQ1_MONO_ADC ? FRQ1_MONO_ADC : *pFrq;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 746.04 112.8 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 738.481 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(      if\( *pStereo \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 736.65 39.48 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 729.091 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(      {)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 727.26 219.96 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 719.701 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(        *pStereo = FALSE; return FALSE;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 717.87 39.48 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 710.311 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(      })Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 708.48 101.52 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 700.921 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(      return TRUE;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 699.09 28.2 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 691.531 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    })Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 689.7 16.92 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 682.141 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  })Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 680.31 33.84 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 672.751 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  else)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 670.92 16.92 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 663.361 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  {)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 661.53 225.6 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 653.971 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    if\( DSPBASE.uDspVersion >= DSP_4XX \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 652.14 28.2 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 644.581 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    {)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 642.75 282 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 635.191 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(      *pFrq = *pFrq > FRQ4_DAC ? FRQ4_DAC : *pFrq;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 633.36 101.52 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 625.801 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(      return TRUE;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 623.97 28.2 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 616.411 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    })Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 605.19 225.6 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 597.631 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    if\( DSPBASE.uDspVersion >= DSP_3XX \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 595.8 28.2 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 588.241 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    {)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 586.41 112.8 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 578.851 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(      if\( *pStereo \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 577.02 372.24 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 569.461 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(        *pFrq = *pFrq > FRQ3_STEREO_DAC ? FRQ3_STEREO_DAC : *pFrq;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 567.63 56.4 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 560.071 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(      else)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 558.24 372.24 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 550.681 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(        *pFrq = *pFrq > FRQ3_HIMONO_DAC ? FRQ3_HIMONO_DAC : *pFrq;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 548.85 101.52 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 541.291 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(      return TRUE;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 539.46 28.2 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 531.901 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    })Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 520.68 225.6 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 513.121 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    if\( DSPBASE.uDspVersion >= DSP_201 \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 511.29 28.2 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 503.731 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    {)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 501.9 372.24 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 494.341 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(      *pFrq = *pFrq > FRQ2p_HIMONO_DAC ? FRQ2p_HIMONO_DAC : *pFrq;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 492.51 112.8 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 484.951 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(      if\( *pStereo \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 483.12 39.48 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 475.561 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(      {)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 473.73 219.96 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 466.171 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(        *pStereo = FALSE; return FALSE;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 464.34 39.48 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 456.781 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(      })Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 454.95 101.52 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 447.391 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(      return TRUE;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 445.56 28.2 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 438.001 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    })Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 436.17 225.6 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 428.611 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    if\( DSPBASE.uDspVersion >= DSP_1XX \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 426.78 28.2 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 419.221 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    {)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 417.39 338.4 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 409.831 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(      *pFrq = *pFrq > FRQ1_MONO_DAC ? FRQ1_MONO_DAC : *pFrq;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 408 112.8 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 400.441 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(      if\( *pStereo \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 398.61 39.48 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 391.051 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(      {)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 389.22 219.96 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 381.661 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(        *pStereo = FALSE; return FALSE;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 379.83 39.48 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 372.271 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(      })Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 370.44 101.52 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 362.881 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(      return TRUE;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 361.05 28.2 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 353.491 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    })Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 351.66 16.92 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 344.101 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  })Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 342.27 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 334.711 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  return FALSE;                                 /* DSP-Version < 1.00 */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 332.88 5.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 325.321 Tm
+0 Tr
+0 g
+(})Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 314.1 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 306.541 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 304.71 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 297.151 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* dsp4_DACFrq : Set output frequency for DSP4.00                     */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 295.32 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 287.761 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**------------------------------------------------------------------**/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 285.93 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 278.371 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Input  : uFrq - output frequency to be set in Hertz [Hz]           */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 276.54 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 268.981 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Output : NO_ERROR\( 0 \)        - Frequency set                      */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 267.15 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 259.591 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*          DSP_ERR4DACFRQ \( 4 \) - Transfer error                     */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 257.76 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 250.201 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**------------------------------------------------------------------**/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 248.37 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 240.811 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Info : - This function only available for DSP4.00 and above!       */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 238.98 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 231.421 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 229.59 163.56 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 222.031 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(WORD dsp4_DACFrq\( WORD uFrq \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 220.2 5.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 212.641 Tm
+0 Tr
+0 g
+({)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 210.81 186.12 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 203.251 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  if\( dsp_Write\( DSP4_DACFRQ \) &&)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 201.42 203.04 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 193.861 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(      dsp_Write\( HIBYTE\( uFrq \) \) &&)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 192.03 293.28 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 184.471 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(      dsp_Write\( LOBYTE\( uFrq \) \) \) return NO_ERROR;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 182.64 135.36 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 175.081 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  return DSP_ERR4DACFRQ;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 173.25 5.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 165.691 Tm
+0 Tr
+0 g
+(})Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 154.47 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 146.911 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 145.08 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 137.521 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* dsp4_ADCFrq : Set Input frequency of DSP4.00                       */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 135.69 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 128.131 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**------------------------------------------------------------------**/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 126.3 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 118.741 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Input :  uFrq - input frequency to be set in Hertz                 */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 116.91 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 109.351 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Output : NO_ERROR\( 0 \)        - Frequency set                      */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 107.52 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 99.961 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*          DSP_ERR4ADCFRQ \( 5 \) - transfer errorr                    */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 98.13 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 90.571 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**------------------------------------------------------------------**/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 88.74 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 81.181 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Info : - This function only available for DSP4.00 and above!       */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 79.35 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 71.791 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 69.96 163.56 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 62.401 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(WORD dsp4_ADCFrq\( WORD uFrq \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 60.57 5.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 53.011 Tm
+0 Tr
+0 g
+({)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 51.18 186.12 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 43.621 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  if\( dsp_Write\( DSP4_ADCFRQ \) &&)Tj
+ET
+endstream
+endobj
+20 0 obj
+<<
+/ProcSet [/PDF /Text]
+/ColorSpace <</DefaultRGB 1 0 R>>
+/Font <<
+/F2 7 0 R
+>>
+>>
+endobj
+22 0 obj
+<<
+/Filter /LZWDecode
+/Width 77
+/Height 99
+/BitsPerComponent 8
+/ColorSpace [/Indexed /DeviceRGB 255 2 0 R]
+/Length 621
+>>
+stream
+Äö8$ÑBaP∏d.àDbQ84>)åFb—ò‰vêH`±∏*±X◊ìJ%y<Æ[*ëF°2ô§∫i)í…ßSπå*I6ù–eÛŸ˛âGÜQ©∏<íY
+ß≈(pjåzïL¨5ÁÛyÑ¬o8†…k0JuéSäVÁ9’≤y,ÆXeT+]Z1<ÇZÏ:≠Êã∂ÀpWªù≤W~ëU·x,Eö?R√€∞xÍl"€íÀ¡ËU‹v*Ûp∫Á:Õó)ñé—≠6rªQ°Ïtëåˆ∂k∂√”ÒïMm˛!å¥e∂9™&÷]«”ƒ∏‹ùLÁAoÕÛ1˝*E´#K‡›∑ô.≈ón€\∑πJU«s‡º_/ù˜SΩ¬Ÿ|oRˇe/UÅ‰{°Ωˇ◊+˙‚¨Ô˙&˛@JL
+ƒ∑éΩ∂,›0Õ⁄d™5êkË¬/Ø 8ê<$ªË·¬.◊>∞öŒ˘¥
+Ûƒ≥,∞T¬∆PÃiE03D‹Ω-õˇD´~é«–„! ´RB9 IHc∆pÑo êìhÕ9ÒÍÅ,∞m”…≤º¬¥æäÈ/KÔ$«2Gs:¬Ø«Û\?∫	¨F◊ÆãÆ€√l¸=ŒÓ„è¥ØÖ‰?’ Ø O=COœCF˛´jmRÙ{àŸ4R+§’PSîô&‘rUK$IÚú-UïT%À⁄ı-÷î≥¢ˆŒO›ràƒM‘›.:ï<Çç“u¸yBPµ›u:Mƒ˘3œJÖö©””RgC≤ÙK›^¨VÌµ`⁄TeúÒ”ÙÑ5cµî“≈7ø´hÀù;d3±]waDƒ=}@˜‰OˆUóÅ'ÿ"ÄÄ
+endstream
+endobj
+23 0 obj
+<<
+/Length 14537
+>>
+stream
+1 g
+1 792 621.69 -804.54 re
+F
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 755.43 203.04 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 747.871 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(      dsp_Write\( HIBYTE\( uFrq \) \) &&)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 746.04 293.28 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 738.481 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(      dsp_Write\( LOBYTE\( uFrq \) \) \) return NO_ERROR;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 736.65 135.36 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 729.091 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  return DSP_ERR4ADCFRQ;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 727.26 5.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 719.701 Tm
+0 Tr
+0 g
+(})Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 708.48 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 700.921 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 699.09 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 691.531 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* dsp_SetFrq : Set input/output frequency of DSP                     */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 689.7 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 682.141 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**------------------------------------------------------------------**/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 680.31 417.36 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 672.751 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Input  :  pFrq - Address of WORD that contains the input/output    */  )Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 670.92 411.72 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 663.361 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*                  frequency in Hertz [Hz]. After the call for this  */ )Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 661.53 411.72 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 653.971 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*                  function this WORD contains the frequency that is */ )Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 652.14 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 644.581 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*                  actually being  used.                             */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 642.75 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 635.191 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Output :  NO_ERROR\( 0 \)    - Frequency set                         */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 633.36 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 625.801 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*           DSP_ERRFRQ \( 3 \) - transfer error                        */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 623.97 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 616.411 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**------------------------------------------------------------------**/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 614.58 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 607.021 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Info : - With DSP3.XX, the frequency can be set in 256 increments. */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 605.19 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 597.631 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*          This function returns the frequency that is actually      */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 595.8 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 588.241 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*          being used.                                               */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 586.41 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 578.851 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 577.02 163.56 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 569.461 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(WORD dsp_SetFrq\( PWORD pFrq \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 567.63 5.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 560.071 Tm
+0 Tr
+0 g
+({)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 558.24 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 550.681 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  BYTE bTC;                                          /* Time constant */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 548.85 372.24 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 541.291 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  bTC = \(BYTE\)\( 256L - \( \( 1000000L + \( *pFrq / 2 \) \) / *pFrq \) \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 539.46 338.4 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 531.901 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  if\( dsp_Write\( DSP_SETTIMECONSTANT \) && dsp_Write\( bTC \) \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 530.07 16.92 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 522.511 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  {)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 520.68 282 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 513.121 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    *pFrq = \( WORD \) \( 1000000L / \(256L - bTC \) \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 511.29 112.8 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 503.731 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    return NO_ERROR;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 501.9 16.92 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 494.341 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  })Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 492.51 84.6 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 484.951 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  return ERROR;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 483.12 5.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 475.561 Tm
+0 Tr
+0 g
+(})Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 464.34 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 456.781 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 454.95 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 447.391 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* dsp_CanStereo: Supports current sound card stereo mode?            */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 445.56 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 438.001 Tm
+0 Tr
+0 g
+0.001 Tc
+(/*--------------------------------------------------------------------*/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 436.17 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 428.611 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Output : TRUE  - Stereo mode supported \(starting with DSP3.00\)     */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 426.78 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 419.221 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*          FALSE - Stereo mode not supported.                        */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 417.39 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 409.831 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 408 146.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 400.441 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(WORD dsp_CanStereo\( void \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 398.61 5.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 391.051 Tm
+0 Tr
+0 g
+({)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 389.22 332.76 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 381.661 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  return \( DSPBASE.uDspVersion >= DSP_3XX \) ? TRUE : FALSE;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 379.83 5.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 372.271 Tm
+0 Tr
+0 g
+(})Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 361.05 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 353.491 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 351.66 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 344.101 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* dsp_HIMONOADCFrq : Is specified frequency a HISPEED frequency?     */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 342.27 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 334.711 Tm
+0 Tr
+0 g
+0.001 Tc
+(/*--------------------------------------------------------------------*/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 332.88 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 325.321 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Output : Frequency for mono recordings                             */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 323.49 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 315.931 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 314.1 203.04 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 306.541 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(WORD dsp_IsHIMONOADCFrq\( WORD uFrq \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 304.71 5.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 297.151 Tm
+0 Tr
+0 g
+({)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 295.32 293.28 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 287.761 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  if\( DSPBASE.uDspVersion <= DSP_1XX \) return FALSE;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 285.93 214.32 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 278.371 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  if\( DSPBASE.uDspVersion <= DSP_201 \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 276.54 225.6 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 268.981 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    return \( uFrq <= FRQ2p_HIMONO_ADC \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 267.15 214.32 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 259.591 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  if\( DSPBASE.uDspVersion <= DSP_3XX \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 257.76 219.96 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 250.201 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    return \( uFrq <= FRQ3_HIMONO_ADC \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 248.37 214.32 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 240.811 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  if\( DSPBASE.uDspVersion <= DSP_4XX \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 238.98 180.48 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 231.421 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    return \( uFrq <= FRQ4_ADC \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 229.59 78.96 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 222.031 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  return TRUE;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 220.2 5.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 212.641 Tm
+0 Tr
+0 g
+(})Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 201.42 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 193.861 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 192.03 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 184.471 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* dsp_HIMONODACFrq : Is specified frequency a HISPEED frequency?     */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 182.64 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 175.081 Tm
+0 Tr
+0 g
+0.001 Tc
+(/*--------------------------------------------------------------------*/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 173.25 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 165.691 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Output : Frequency for Mono playback                               */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 163.86 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 156.301 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 154.47 203.04 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 146.911 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(WORD dsp_IsHIMONODACFrq\( WORD uFrq \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 145.08 5.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 137.521 Tm
+0 Tr
+0 g
+({)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 135.69 293.28 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 128.131 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  if\( DSPBASE.uDspVersion <= DSP_1XX \) return FALSE;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 126.3 214.32 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 118.741 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  if\( DSPBASE.uDspVersion <= DSP_201 \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 116.91 225.6 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 109.351 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    return \( uFrq <= FRQ2p_HIMONO_DAC \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 107.52 214.32 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 99.961 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  if\( DSPBASE.uDspVersion <= DSP_3XX \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 98.13 219.96 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 90.571 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    return \( uFrq <= FRQ3_HIMONO_DAC \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 88.74 214.32 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 81.181 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  if\( DSPBASE.uDspVersion <= DSP_4XX \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 79.35 180.48 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 71.791 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    return \( uFrq <= FRQ4_DAC \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 69.96 78.96 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 62.401 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  return TRUE;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 60.57 5.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 53.011 Tm
+0 Tr
+0 g
+(})Tj
+ET
+endstream
+endobj
+24 0 obj
+<<
+/ProcSet [/PDF /Text]
+/ColorSpace <</DefaultRGB 1 0 R>>
+/Font <<
+/F2 7 0 R
+>>
+>>
+endobj
+26 0 obj
+<<
+/Filter /LZWDecode
+/Width 77
+/Height 99
+/BitsPerComponent 8
+/ColorSpace [/Indexed /DeviceRGB 255 2 0 R]
+/Length 633
+>>
+stream
+Äö8$ÑBaP∏d.àDbQ84>)åFb—ò‰vêH`±πñ1$k´íôT™-ñÀ&3	î∫W&É '∏dÍc5ïÕ%Ûh$˛É<ë¡®4z<¶ùN¶”)í˙ÖRo7çR+SÿD⁄±[íŒ¨πE
+ag°K-TZ•í«oÇXÆπ%F´w©’jÙ˚Õ⁄9rπ…ß’	˝Z€O√‹ñ]E¬–ÏÛ\MÉ	´“îLUwKØÁ±˘^Åw•aÙ6Ëe£'QöZuò ‘ngÆØd∂êù6Ó≥€Â,⁄.„W ¡ÒrYı'õtÁÙ:8-M≠àâuÌúxæ:Å≤◊d:˚ç’ˇß‘äS|¸ÍWéŸ
+Ω„,]mñc±ùÜ˘4~*˜rp∫Øãƒª@å2ˆ¯∑Ì”åÿøÆãzı°∞zBˇ1∞ÇC	BÕ„‡˝£ŒcNéÆL‘Ô∏nD˙ª¨ƒD”ΩO∫¢C»§BÏ,—r#BÒ{˜ºÏA√1õ∂ÕC&º1"¢™Îr»≤<ê∏…KΩJkÏ¿l¨e(§Ò3ñ—≥åõ(¸=Ú‚>ˆæã¬å◊«éìZô0ë"Ü·M±153 
+Ì#–{à¯æåÃΩ
+Khº[-OD*¸∂Û√ß OçC≥=“î""€1ÌÃ„&9Út¢¡Ã®Ì-Ã»ù='ƒ4jÛ8MÛmƒ”¨ö≠ƒq%G≥”€CU≈oïKSWËïO–≠I<∏œ‚–µÃâ„`Ú≈ÖêÒLklŸ5÷Ù+œl°MÎWG[è¸Ó’>Ù‹∆L7
+‰´#ﬂk—◊ÇàXm√÷V·CœO5Á\8U€u-˜¨É‡EªÖL¯e◊á!(
+endstream
+endobj
+27 0 obj
+<<
+/Length 14857
+>>
+stream
+1 g
+1 792 621.69 -804.54 re
+F
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 755.43 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 747.871 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 746.04 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 738.481 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* dsp_MaxBits : Determine highest sample resolution                  */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 736.65 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 729.091 Tm
+0 Tr
+0 g
+0.001 Tc
+(/*--------------------------------------------------------------------*/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 727.26 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 719.701 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Output : Maximum number of bits in a sample \(8, 16\)                */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 717.87 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 710.311 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 708.48 129.72 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 700.921 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(int dsp_MaxBits\( VOID \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 699.09 5.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 691.531 Tm
+0 Tr
+0 g
+({)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 689.7 298.92 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 682.141 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  return \( DSPBASE.uDspVersion >= DSP_4XX \) ? 16 : 8;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 680.31 5.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 672.751 Tm
+0 Tr
+0 g
+(})Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 661.53 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 653.971 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 652.14 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 644.581 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* dsp_SetSpeaker : Switch DSP output on/off.                         */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 642.75 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 635.191 Tm
+0 Tr
+0 g
+0.001 Tc
+(/*--------------------------------------------------------------------*/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 633.36 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 625.801 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Input  : iState - == 0 Switch DSP output off                       */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 623.97 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 616.411 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*                   <> 0 DSP Switch output on                        */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 614.58 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 607.021 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Output : NO_ERROR\( 0 \)        - Speaker switched                   */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 605.19 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 597.631 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*          DSP_ERRSPEAKER \( 6 \) - transfer error                     */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 595.8 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 588.241 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 586.41 191.76 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 578.851 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(WORD dsp_SetSpeaker\( WORD iState \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 577.02 5.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 569.461 Tm
+0 Tr
+0 g
+({)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 567.63 360.96 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 560.071 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(   return dsp_Write\( iState ? DSP_SPEAKERON : DSP_SPEAKEROFF \) ?)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 558.24 169.2 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 550.681 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    NO_ERROR : DSP_ERRSPEAKER;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 548.85 5.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 541.291 Tm
+0 Tr
+0 g
+(})Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 530.07 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 522.511 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 520.68 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 513.121 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* dsp_SetTransferSize : Send number of bytes to be transferred to DSP*/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 511.29 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 503.731 Tm
+0 Tr
+0 g
+0.001 Tc
+(/*--------------------------------------------------------------------*/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 501.9 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 494.341 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Input  : uSize - Number of bytes in transfer                       */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 492.51 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 484.951 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Output : NO_ERROR\( 0 \)         - Number set                        */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 483.12 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 475.561 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*          DSP_ERRTRANSSIZE\( 7 \) - transfer error                    */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 473.73 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 466.171 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 464.34 214.32 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 456.781 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(WORD dsp_SetTransferSize\( WORD uSize \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 454.95 5.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 447.391 Tm
+0 Tr
+0 g
+({)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 445.56 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 438.001 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(   if\( uSize \)              /* Continue only if number != 0 is passed */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 436.17 22.56 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 428.611 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(   {)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 426.78 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 419.221 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(      uSize--;                                /* number - 1 is passed */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 417.39 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 409.831 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(      if\( dsp_Write\( DSP_SETTRANSFERSIZE \) &&     /* Send DSP command */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 408 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 400.441 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(      dsp_Write\( LOBYTE\( uSize \) \) &&                 /* send LO byte */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 398.61 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 391.051 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(      dsp_Write\( HIBYTE\( uSize \) \) \)                  /* send HI byte */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 389.22 135.36 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 381.661 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(        return NO_ERROR;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 379.83 169.2 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 372.271 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(      return DSP_ERRTRANSSIZE;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 370.44 22.56 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 362.881 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(   })Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 361.05 141 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 353.491 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(   return DSP_ERRILLSIZE;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 351.66 5.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 344.101 Tm
+0 Tr
+0 g
+(})Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 332.88 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 325.321 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 323.49 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 315.931 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* dsp_IrqHandler : Demo DSP Interrupt Handler                        */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 314.1 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 306.541 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**------------------------------------------------------------------**/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 304.71 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 297.151 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Info : - This is an ordinary interrupt handler.                    */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 295.32 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 287.761 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*          To simplify the programming of a custom handler,          */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 285.93 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 278.371 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*          in this handler all the necessary steps have been taken   */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 276.54 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 268.981 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*          to confirm the interrupts. Afterwards, a user function    */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 267.15 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 259.591 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*          can be called.                                            */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 257.76 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 250.201 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 248.37 208.68 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 240.811 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(VOID _interrupt _FP dsp_IrqHandler\( \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 238.98 5.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 231.421 Tm
+0 Tr
+0 g
+({)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 229.59 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 222.031 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  lIRQServed++;                  /* Increase number of previous calls */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 210.81 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 203.251 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  if\( DSPBASE.uDspVersion >= 0x0400 \)          /* DSP version >= 4.00 */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 201.42 73.32 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 193.861 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  { BYTE who;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 192.03 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 184.471 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                                        /* Which chip triggered IRQ ? */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 182.64 253.8 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 175.081 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    who = \( BYTE \)mix_Read\( MIX4_IRQSOURCE \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 163.86 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 156.301 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                                   /* Call user function if available */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 154.47 265.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 146.911 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    if\( lpDSP4UserFunc \) lpDSP4UserFunc\( who \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 145.08 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 137.521 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                                        /* 8 bit DMA or Midi transfer */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 135.69 344.04 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 128.131 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    if \(who & MIX4_IRQ8DMA \)  inp\( DSPBASE.iDspPort + 0x0e \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 126.3 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 118.741 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                                                        /* 16 bit DMA */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 116.91 344.04 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 109.351 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    if \(who & MIX4_IRQ16DMA \) inp\( DSPBASE.iDspPort + 0x0f \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 107.52 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 99.961 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                                                      /* MPU-401 UART */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 98.13 304.56 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 90.571 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    if \(who & MIX4_IRQMPU \)   inp\( DSPBASE.iMpuPort \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 88.74 16.92 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 81.181 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  })Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 79.35 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 71.791 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                                /* IRQ-Acknowledge all other DSPs.    */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 69.96 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 62.401 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                                   /* Only causes: Midi and 8 bit DMA */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 60.57 214.32 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 53.011 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  else inp\( DSPBASE.iDspPort + 0x0e \);)Tj
+ET
+endstream
+endobj
+28 0 obj
+<<
+/ProcSet [/PDF /Text]
+/ColorSpace <</DefaultRGB 1 0 R>>
+/Font <<
+/F2 7 0 R
+>>
+>>
+endobj
+30 0 obj
+<<
+/Filter /LZWDecode
+/Width 77
+/Height 99
+/BitsPerComponent 8
+/ColorSpace [/Indexed /DeviceRGB 255 2 0 R]
+/Length 653
+>>
+stream
+Äö8$ÑBaP∏d.àDbQ84>)åFb—ò‰vêH`±∏2≤M'ÇIÂ9TöEíKÊQ9åRT◊ó+'©‰∂w8ü«¶≥π\˙o3éPÈ∏E*ôOÅ”™ ïNë1úÀkR…Ω{.ß…'í ÍÀd±ŸÏ÷õÆÅoçAl˚}“·VÜ’o˚’ÓC5Ø⁄kíõñ˝Q√’Ø∏öLñÎg»[m˚u≥çÉŸ∞∑‘#A∞…kUπÌñQ£ÆÂ,ôåeR`îŒu±^ŒaûïœÎtJŒüπëmv—.ié Í≠Y>O/#‚Ò°ïç-y∫Í›3¥ªK°ôÿQË›éµÔ©ù¨⁄∑ˆ‹óóÉ“‹ΩŸΩ_r!ΩÌÕ∞ì+Ó.Ì¿Éê?ØåÚ7Ì3v÷!k[¸ü8nÎíÊ≤Ns-æ®¬6π∂,≥7.ÏSºæDo{DŸ2q*Ë≈H¨Z°9dS
+∆çT(Ôº{V∑(,˙Ó∏o håHNÛ Õ<N¥9«ÏÛ2›4Õ„e)¡ÖB€”,ºQ"¸AR\êÎ∞q‚å∞PË◊ØËöã2»´ÚÙ¸53EÏD;)Kçå»‡*sƒÚÛ¡tGAEÙD[EETdJÍJ´õ—:=íú‚ã»µ.º∑îﬂ)3írΩ6£‘‹ÔRøpãÔ"µ0ÎNÏIí∫π$Rkd}0=2¥ŒãÀoÛ™…1DQ(¥u‘a"@l3	FS)BqúqXœ(¸˜`⁄å-?c[.$OnZ≥’¬€¥TıÉB◊Ì{√k°ê—5÷SCÔYΩê"_5TTùÌoﬁî!y 3ß'Oä+QeNW0W8U≈á8¯Ç#GP¯ñ'ãb8≈≠ç!X§çé!h
+endstream
+endobj
+31 0 obj
+<<
+/Length 14138
+>>
+stream
+1 g
+1 792 621.69 -804.54 re
+F
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 755.43 248.16 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 747.871 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  if\( lpUserFunc \) lpUserFunc\( lIRQServed \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 736.65 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 729.091 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                        /* Signal end of IRQ to interrupt controller */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 727.26 186.12 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 719.701 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  irq_SendEOI\( DSPBASE.iDspIrq \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 717.87 5.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 710.311 Tm
+0 Tr
+0 g
+(})Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 699.09 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 691.531 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 689.7 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 682.141 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* dsp_RestoreIrqHandler : Restore original IRQ handler.              */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 680.31 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 672.751 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 670.92 191.76 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 663.361 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(VOID dsp_RestoreIrqHandler\( VOID \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 661.53 5.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 653.971 Tm
+0 Tr
+0 g
+({)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 652.14 259.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 644.581 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  irq_SetHandler\( DSPBASE.iDspIrq, lpOldInt \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 642.75 5.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 635.191 Tm
+0 Tr
+0 g
+(})Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 623.97 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 616.411 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 614.58 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 607.021 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* dsp_InitIrqHandler : Set up custom DSP-IRQ handler.                */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 605.19 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 597.631 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 595.8 174.84 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 588.241 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(VOID dsp_InitIrqHandler\( VOID \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 586.41 5.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 578.851 Tm
+0 Tr
+0 g
+({)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 577.02 360.96 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 569.461 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(   lpOldInt = irq_SetHandler\( DSPBASE.iDspIrq, dsp_IrqHandler \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 567.63 5.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 560.071 Tm
+0 Tr
+0 g
+(})Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 548.85 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 541.291 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 539.46 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 531.901 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* dsp_SetUserIRQ : Specify user-defined IRQ function.                */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 530.07 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 522.511 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**------------------------------------------------------------------**/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 520.68 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 513.121 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Input : lpFunc - Address of user function.                         */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 511.29 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 503.731 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Info  : - The function specified here is called by custom          */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 501.9 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 494.341 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*           DSP-Handler. PROTOTYPE: void far User\( LONG irqcnt \){}   */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 492.51 411.72 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 484.951 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*           The number of previous IRQ calls is passed to the user   */ )Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 483.12 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 475.561 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*           function. The call of the custom function is interrupted */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 473.73 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 466.171 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*           by 'dsp_SetUserIRQ\(NULL\);'                               */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 464.34 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 456.781 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 454.95 282 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 447.391 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(VOID dsp_SetUserIRQ\( VOID \( _FP *lpFunc\)\( LONG \) \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 445.56 5.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 438.001 Tm
+0 Tr
+0 g
+({)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 436.17 124.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 428.611 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  lpUserFunc = lpFunc;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 426.78 5.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 419.221 Tm
+0 Tr
+0 g
+(})Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 408 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 400.441 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 398.61 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 391.051 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* dsp4_SetUserIRQ : Specify user-defined IRQ function.               */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 389.22 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 381.661 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**------------------------------------------------------------------**/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 379.83 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 372.271 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Input : lpFunc - Address of user function.                         */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 370.44 411.72 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 362.881 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Info  : - The function specified here is called by the custom DSP  */ )Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 361.05 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 353.491 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*           handler. PROTOTYPE: void far DSP4User\( BYTE who \){}      */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 351.66 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 344.101 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*           The number of previous IRQ calls is passed to the user   */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 342.27 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 334.711 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*           function. The call of the custom function is interrupted */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 332.88 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 325.321 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*           by 'dsp4_SetUserIRQ\(NULL\);'                              */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 323.49 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 315.931 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 314.1 287.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 306.541 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(VOID dsp4_SetUserIRQ\( VOID \( _FP *lpFunc\)\( BYTE \) \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 304.71 5.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 297.151 Tm
+0 Tr
+0 g
+({)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 295.32 146.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 287.761 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  lpDSP4UserFunc = lpFunc;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 285.93 5.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 278.371 Tm
+0 Tr
+0 g
+(})Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 267.15 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 259.591 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 257.76 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 250.201 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* dsp_WaitForNextIRQ : Wait for next interrupt triggered by DSP      */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 248.37 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 240.811 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**------------------------------------------------------------------**/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 238.98 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 231.421 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Input  : pDoSomething - Address of a function to be executed while */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 229.59 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 222.031 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*                         waiting.                                   */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 220.2 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 212.641 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*          lPar         - Parameter to be passed to the function     */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 210.81 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 203.251 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Output : TRUE  : Since the last call of  WaitForNextIRQ more than  */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 201.42 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 193.861 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*                  1 IRQ call has passed.                            */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 192.03 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 184.471 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*          FALSE : Since the last call of  WaitForNextIRQ only       */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 182.64 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 175.081 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*                  1 IRQ call has passed.                            */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 173.25 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 165.691 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 163.86 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 156.301 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(WORD dsp_WaitForNextIRQ\( VOID \( _FP *lpDoSomething\)\( LONG \), LONG lPar \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 154.47 67.68 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 146.911 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+({ WORD iRet;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 135.69 253.8 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 128.131 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  iRet = \( lIRQServed - lOldIRQServed > 1L \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 126.3 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 118.741 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  lOldIRQServed = lIRQServed;          /* save current counter status */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 116.91 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 109.351 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                            /* Execute loop until IRQ counter changes */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 107.52 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 99.961 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  while\( lOldIRQServed == lIRQServed \)               /* Call function */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 98.13 259.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 90.571 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    if\( lpDoSomething \) lpDoSomething\( lPar \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 79.35 78.96 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 71.791 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  return iRet;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 69.96 5.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 62.401 Tm
+0 Tr
+0 g
+(})Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 51.18 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 43.621 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+endstream
+endobj
+32 0 obj
+<<
+/ProcSet [/PDF /Text]
+/ColorSpace <</DefaultRGB 1 0 R>>
+/Font <<
+/F2 7 0 R
+>>
+>>
+endobj
+36 0 obj
+<<
+/Filter /LZWDecode
+/Width 77
+/Height 99
+/BitsPerComponent 8
+/ColorSpace [/Indexed /DeviceRGB 255 2 0 R]
+/Length 634
+>>
+stream
+Äö8$ÑBaP∏d.àDbQ84>)åFb—ò‰vêH`±∏±X◊ìI•yTÆU)îÀ•≤(¸Y6úI‚ì©,ÊCòÃ(3\“ó–Ês	îgíS©ÙÈEVç ®’ÎP ÕnΩÆ◊ÏMy$ﬁ´f¥YÁ∂ô‘ﬁ€VûF*4ö•&€D¶P©u8ıÜ«^øEÓ7¯EfßoÑ`Ôó¸5Óâæb0ò-ÍLóa$yÖ´=nµÁmˆ…ÌBmvñ›≥QL¶ÆèÆ±‹Ëµ,∂'aõŒbË;xn∑yﬂ‡7:çü‰dÆ[j\+TÖÚØºﬁ˚©∆›vìÕ›
+e/´M1∑|∆&—,Á°∑ÆW{ì·⁄∏ø.>ìÁÈâP1Ã__pˇ$N¥ ﬁ≤Î√v¢πÔC@∆2Ík*Ô@h$°Pú(¬æ0[Ï˙¥PÎ¬Â¬ËÎŸ∂oüµ–¥Bˇ∂é€¯‘Ø/db¸8\O?≠[[¥lØ«lÀúÓ4±£ƒàB3Œ“∂(äÚÑº·∆±¸ •<íQ&¥Ú4®Å≈R¸√/CÏ“¬—¨—¥ €@3cô')Jl”KÒ8Ô¡ÔƒfÚΩLÑi>#ã£ß:µä¸»≠LÌ¨ëGP,±B,îÉ±I?0Àì4è£ê”JúôƒjΩ¨Ràã≥<≈Ò¬ÓÃΩd€..Ïy)°è{ «’tRç»è{Ãú*KvÃOReF◊∫1îMTA“ÂJÆK≥ïZ⁄ÆêUõDO÷=@¡2÷¨b≥¡UÙÌµL≠Å@ˆt|¥ÃV|Î‹W^6˝u] ºÚêPS•‹öﬂ2ï€¬∏&ÉCB¡ÖaxdYáL2¢
+endstream
+endobj
+37 0 obj
+<<
+/Length 14737
+>>
+stream
+1 g
+1 792 621.69 -804.54 re
+F
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 755.43 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 747.871 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* dsp_InitWaitForIRQ : Adjust Interrupt counter                      */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 746.04 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 738.481 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 736.65 174.84 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 729.091 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(VOID dsp_InitWaitForIRQ\( VOID \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 727.26 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 719.701 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+({                      /* old counter status = current counter status */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 717.87 163.56 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 710.311 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  lOldIRQServed = lIRQServed;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 708.48 5.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 700.921 Tm
+0 Tr
+0 g
+(})Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 689.7 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 682.141 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 680.31 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 672.751 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* dsp_8DAC : Direct 8 Bit "Digital->Analog Conversion" \(Output\)      */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 670.92 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 663.361 Tm
+0 Tr
+0 g
+0.001 Tc
+(/*--------------------------------------------------------------------*/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 661.53 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 653.971 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Input  : bVal - 8 bit value to be output                           */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 652.14 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 644.581 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Output : NO_ERROR \( 0 \)  - Able to output byte                     */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 642.75 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 635.191 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*          DSP_ERR8DAC\( 9 \)- transfer error                          */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 633.36 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 625.801 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 623.97 146.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 616.411 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(WORD dsp_8DAC\( BYTE bVal \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 614.58 5.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 607.021 Tm
+0 Tr
+0 g
+({)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 605.19 321.48 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 597.631 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  return \( dsp_Write\( DSP_8DAC \) && dsp_Write\( bVal \) \) ?)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 595.8 152.28 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 588.241 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(   NO_ERROR  : DSP_ERR8DAC;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 586.41 5.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 578.851 Tm
+0 Tr
+0 g
+(})Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 567.63 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 560.071 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 558.24 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 550.681 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* dsp_8ADC : Direct 8 Bit "Analog->Digital Conversion" \(Samples\)     */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 548.85 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 541.291 Tm
+0 Tr
+0 g
+0.001 Tc
+(/*--------------------------------------------------------------------*/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 539.46 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 531.901 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Input  : pVal - Address of byte to receive converted value         */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 530.07 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 522.511 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Output : NO_ERROR \( 0 \)    - Able to read byte                     */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 520.68 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 513.121 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*          DSP_ERR8ADC\( 10 \) - transfer error                        */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 511.29 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 503.731 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 501.9 152.28 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 494.341 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(WORD dsp_8ADC\( PBYTE pVal \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 492.51 5.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 484.951 Tm
+0 Tr
+0 g
+({)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 483.12 315.84 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 475.561 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  return \( dsp_Write\( DSP_8ADC \) && dsp_Read\( pVal \) \) ?)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 473.73 152.28 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 466.171 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(   NO_ERROR  : DSP_ERR8DAC;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 464.34 5.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 456.781 Tm
+0 Tr
+0 g
+(})Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 445.56 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 438.001 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 436.17 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 428.611 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* dsp_PLAY : Play musical data of an array                           */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 426.78 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 419.221 Tm
+0 Tr
+0 g
+0.001 Tc
+(/*--------------------------------------------------------------------*/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 417.39 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 409.831 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Input  : pBuffer - Address of array containing musical data        */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 408 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 400.441 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*          uSize    - Size of array                                  */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 398.61 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 391.051 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*          uDelay   - Value for delay loop \(for frequency\)           */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 389.22 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 381.661 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Output : NO_ERROR \( 0 \)     - Able to output byte                  */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 379.83 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 372.271 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*          DSP_ERRPLAY \( 11 \) - transfer error                       */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 370.44 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 362.881 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 361.05 310.2 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 353.491 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(WORD dsp_PLAY\( PBYTE pBuffer, WORD uSize, WORD uDelay \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 351.66 62.04 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 344.101 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+({ WORD i,j;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 332.88 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 325.321 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  if\( dsp_SetSpeaker\( ON \) \) return DSP_ERRPLAY;   /* Sound output on */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 323.49 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 315.931 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  for\( i = 0; i < uSize; i++ \)         /* Output every single byte... */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 314.1 16.92 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 306.541 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  {)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 304.71 304.56 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 297.151 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    if\( dsp_8DAC\( pBuffer[ i ] \) \) return DSP_ERRPLAY;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 295.32 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 287.761 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    for\( j = 0; j < uDelay; j++ \);                    /* ... and wait */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 285.93 16.92 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 278.371 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  })Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 276.54 276.36 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 268.981 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  if\( dsp_SetSpeaker\( OFF \) \) return DSP_ERRPLAY;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 267.15 101.52 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 259.591 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  return NO_ERROR;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 257.76 5.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 250.201 Tm
+0 Tr
+0 g
+(})Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 238.98 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 231.421 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 229.59 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 222.031 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* dsp_RECORD : Recording musical data in an array                    */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 220.2 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 212.641 Tm
+0 Tr
+0 g
+0.001 Tc
+(/*--------------------------------------------------------------------*/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 210.81 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 203.251 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Input  : pBuffer  - Address of array that receives musical data    */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 201.42 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 193.861 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*          uSize    - Size of array                                  */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 192.03 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 184.471 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*          uDelay   - Value for delay loop \(for frequency\)           */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 182.64 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 175.081 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Output : NO_ERROR \( 0 \)       - Able to output byte                */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 173.25 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 165.691 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*          DSP_ERRRECORD \( 12 \) - transfer error                     */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 163.86 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 156.301 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 154.47 321.48 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 146.911 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(WORD dsp_RECORD\( PBYTE pBuffer, WORD uSize, WORD uDelay \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 145.08 67.68 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 137.521 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+({ WORD i, j;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 135.69 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 128.131 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                /* DSP speaker must be switched off during recording! */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 126.3 287.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 118.741 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  if\( dsp_SetSpeaker\( OFF \) \) return DSP_ERRRECORD;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 116.91 169.2 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 109.351 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  for\( i = 0; i < uSize; i++ \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 107.52 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 99.961 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  {                                                        /* Read... */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 98.13 327.12 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 90.571 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(     if\( dsp_8ADC\( &pBuffer[ i ] \) \) return DSP_ERRRECORD;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 88.74 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 81.181 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(     for\( j = 0; j < uDelay; j++ \);                   /* ... and wait */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 79.35 16.92 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 71.791 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  })Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 69.96 101.52 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 62.401 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  return NO_ERROR;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 60.57 5.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 53.011 Tm
+0 Tr
+0 g
+(})Tj
+ET
+endstream
+endobj
+38 0 obj
+<<
+/ProcSet [/PDF /Text]
+/ColorSpace <</DefaultRGB 1 0 R>>
+/Font <<
+/F2 7 0 R
+>>
+>>
+endobj
+40 0 obj
+<<
+/Filter /LZWDecode
+/Width 77
+/Height 99
+/BitsPerComponent 8
+/ColorSpace [/Indexed /DeviceRGB 255 2 0 R]
+/Length 633
+>>
+stream
+Äö8$ÑBaP∏d.àDbQ84>)åFb—ò‰vêH`±∏"≤L◊ì´%©\¶&ïL%r(lnS2óÕ'Py$Ó}5ÉLg4)EãD°K)zÊ9=£Aeê™ù:©L+Uπl∆e[∞IË5ÌBØgë¬fı µ¢)f∑YÁµ´å˙·uª^/{‘“˘}ê‹Î◊I≈zg\∫\dï\∂/Ç™Œ%¯<l&ˇé»ÿ©í[$ˇ/ö…‘Ëô;¢ˇ£–ƒ±ôÀÙ#%T ÷"xåN≈Øã£Ri¥ Vnóø«[Î8|M~≈7‘Ìj˘}∂>›†∑\25-vÁ_.œuh<|6Ó[]’Œπúÿüè…‹ox o´€ªƒ™éücÒ”i|ÒØﬁ∂–5Í<ÿænÇ«∂œ2≤„A‹˜∑–ã÷›B*{Ü¸7/Í”$T8Ñ24DÂ<Ù>äƒÎ,ˆBPÃ'≥ÆR˛?Í≥¶Õøq4f€µÃÃ Æ«(l‚∂å#¡ #–*î¬∏ãd	∑OtY
+8î0†:è”XÿK,T†Ì∆≤‚˙¡F1⁄	20≥KÔ56≤ºi¿”4y9<≥§ÍÍ?B#<ÃÆtÏÙ?Ï€N,kq?ƒ|—PRÖ5≥J¸$ı∞(Ã£î-1E$±˚≠/Q‘fõQ´öµ¨3u+œ≥3Á,“b√-ø“’9÷ÌïrÀWu‘[+WÔÑaU!SELÔ’e.ù–Ìµâ^W∂ÖlÔ÷mBàIÃDê¿3Ï£H–”Nå{%∏ı=ó/K≠çüD⁄t≥au–≈Ñ°≠tÎX—Uh£ª/÷å;≈y_	ùë»˜
+1QE8DOÖC¯d9áCH
+endstream
+endobj
+41 0 obj
+<<
+/Length 14855
+>>
+stream
+1 g
+1 792 621.69 -804.54 re
+F
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 755.43 304.56 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 747.871 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+( /* Which buffer part should be loaded/saved next ? */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 746.04 95.88 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 738.481 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(INT iBufCnt = 0; )Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 727.26 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 719.701 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 717.87 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 710.311 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* dsp_InitBuffers: Prepare buffer for DSP record/play                */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 708.48 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 700.921 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 699.09 157.92 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 691.531 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(VOID dsp_InitBuffers\( VOID \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 689.7 5.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 682.141 Tm
+0 Tr
+0 g
+({)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 680.31 78.96 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 672.751 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  iBufCnt = 0;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 670.92 5.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 663.361 Tm
+0 Tr
+0 g
+(})Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 652.14 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 644.581 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 642.75 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 635.191 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* dsp_FileOpen: Open file for DSP record/playback                    */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 633.36 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 625.801 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**------------------------------------------------------------------**/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 623.97 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 616.411 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Input  : pFile   - File name                                       */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 614.58 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 607.021 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*          iADC    - Record \(TRUE\) / Playback \(FALSE\)                */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 605.19 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 597.631 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*          pHandle - Address of INT for receiving the file handle    */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 595.8 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 588.241 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Output : 0    - no error                                           */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 586.41 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 578.851 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*          <> 0 - occurred DOSERROR                                  */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 577.02 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 569.461 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 567.63 310.2 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 560.071 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(INT dsp_FileOpen\( PCHAR pFile, INT iADC, PINT pHandle \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 558.24 5.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 550.681 Tm
+0 Tr
+0 g
+({)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 548.85 338.4 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 541.291 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  if\( iADC \) return _dos_creat\( pFile, _A_NORMAL, pHandle \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 539.46 321.48 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 531.901 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  else       return _dos_open \( pFile, O_RDWR, pHandle \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 530.07 5.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 522.511 Tm
+0 Tr
+0 g
+(})Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 511.29 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 503.731 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 501.9 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 494.341 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* dsp_FileClose: Close DSP Record/playback file                      */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 492.51 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 484.951 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**------------------------------------------------------------------**/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 483.12 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 475.561 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Input  : iHandle - File handle                                     */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 473.73 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 466.171 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Output :    0    - no error                                        */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 464.34 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 456.781 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*          <> 0    - occurred DOSERROR                               */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 454.95 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 447.391 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 445.56 180.48 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 438.001 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(INT dsp_FileClose\( INT iHandle \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 436.17 5.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 428.611 Tm
+0 Tr
+0 g
+({)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 426.78 174.84 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 419.221 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  return _dos_close\( iHandle \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 417.39 5.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 409.831 Tm
+0 Tr
+0 g
+(})Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 398.61 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 391.051 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 389.22 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 381.661 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* dsp_ReadHeader : Read header                                       */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 379.83 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 372.271 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**------------------------------------------------------------------**/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 370.44 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 362.881 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Input  : iHandle - File handle                                     */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 361.05 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 353.491 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*          pDRP    - Address of RECPLAY structure to receive header  */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 351.66 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 344.101 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Output : Number of read characters                                 */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 342.27 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 334.711 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 332.88 287.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 325.321 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(INT dsp_ReadHeader\( INT iHandle, PDSPRECPLAY pDRP \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 323.49 50.76 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 315.931 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+({ WORD n;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 314.1 344.04 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 306.541 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  _dos_read\( iHandle, &pDRP[ 0 ], sizeof\( DSPRECPLAY \), &n \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 304.71 62.04 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 297.151 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  return n;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 295.32 5.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 287.761 Tm
+0 Tr
+0 g
+(})Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 276.54 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 268.981 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 267.15 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 259.591 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* dsp_WriteHeader : Write header                                     */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 257.76 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 250.201 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**------------------------------------------------------------------**/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 248.37 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 240.811 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Input  : iHandle - File handle                                     */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 238.98 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 231.421 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*          pDRP    - Address of RECPLAY structure containing the     */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 229.59 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 222.031 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*                    header                                          */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 220.2 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 212.641 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Output : Number of written characters                              */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 210.81 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 203.251 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 201.42 293.28 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 193.861 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(INT dsp_WriteHeader\( INT iHandle, PDSPRECPLAY pDRP \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 192.03 50.76 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 184.471 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+({ WORD n;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 182.64 355.32 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 175.081 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(   _dos_write\( iHandle, &pDRP[ 0 ], sizeof\( DSPRECPLAY \), &n \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 173.25 62.04 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 165.691 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  return n;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 163.86 5.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 156.301 Tm
+0 Tr
+0 g
+(})Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 145.08 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 137.521 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 135.69 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 128.131 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* dsp_ReadBuffer : Read next block for playback                      */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 126.3 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 118.741 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**------------------------------------------------------------------**/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 116.91 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 109.351 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Input  : iHandle   - File handle                                   */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 107.52 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 99.961 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*          lpBuffer  - Address of memory                             */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 98.13 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 90.571 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*          iHalfSize - \(Size of memory\) / 2                          */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 88.74 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 81.181 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Output : Number of read characters                                 */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 79.35 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 71.791 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**------------------------------------------------------------------**/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 69.96 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 62.401 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Note   : This function automatically keeps track of whether the    */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 60.57 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 53.011 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*          first or second half of the buffer needs to be read. To   */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 51.18 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 43.621 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*          do this, all the  loaded buffers are counted. The         */)Tj
+ET
+endstream
+endobj
+42 0 obj
+<<
+/ProcSet [/PDF /Text]
+/ColorSpace <</DefaultRGB 1 0 R>>
+/Font <<
+/F2 7 0 R
+>>
+>>
+endobj
+44 0 obj
+<<
+/Filter /LZWDecode
+/Width 77
+/Height 99
+/BitsPerComponent 8
+/ColorSpace [/Indexed /DeviceRGB 255 2 0 R]
+/Length 651
+>>
+stream
+Äö8$ÑBaP∏d.àDbQ84>)åFb—ò‰vêH`±∏R≤L◊VJ%Ry4≤Q)ñÃ r…<ÜI	öKÂ39Ñ÷e:ñ ÁshÑ∆EGÉ…'Û)›.W3ß‘iï
+lv7.ß–ÂU’B∑[ü“)U⁄Eñ7öŸ≠QX<“õAµ—!¥j¶cZÇQØ+ù√qã⁄/¯∂˜Ñ£ÕÒV.◊ç«Y¨uZvR¡RÀÂk—¨5÷ÌwÆ]q÷<å#»iq:l5j}p’HË∑I}
+”±kÍo3⁄a™≈\.õÀ~”Å”‰y1Dó%Ö÷0Ω∑Å<Ï^k‹¯ûÎ=∂‚xn˙	ÏÉΩ∏éU˙ﬁ=Øí˝ÓÎ˜5éó¢1Ç¯Òæ÷xùÔ‰‰3m[˙Á?hCŒÕ™∞*ÿ˙+SÊ˙7r¬Pú*æ*êÀ,¨√PÃ8Ã=0ªÃ÷40$¬ë˘7mÉÜ˝4ÆÛ@Ï∫Ô€H˚?Ò[£!Qì2¶7©„À≠QìÎ¡-ª	«ê\ÑœEÎs^¯…qdöÜIêåLÙIí∫.À”Æ…¿é‘rÌMÚ<¸/RﬂILDnÙLÍJ%:¢3¬>∂ŒÚ$À8≤HÂ4œ“,º¿Ø≠ky:Àåç8/Nª-:t= @,zã>OLbÊ”Po≥œ%7Ó2óN¢3Û)U∫˚8Uuj≠W≥Ì‹jÿÃê˚4Í“ÏƒOWPì4À2ƒÇ÷∆»√YCÌQ"Ôsd¢î(»Ã’Æ≈À∂”Î®ˆdG =©züV”\Yi§/dg¡èdÛH%“ï«C¡ÓsóAµÕe≈JÀ¸ß};`We˝o–‘b¸≤ZPEÎPﬁ˜√ôã_8ƒ±çb¯‚ÄÄ
+endstream
+endobj
+45 0 obj
+<<
+/Length 15417
+>>
+stream
+1 g
+1 792 621.69 -804.54 re
+F
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 755.43 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 747.871 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*          decision as to which part of the buffer will be loaded    */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 746.04 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 738.481 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*          with new data is made based on the "evenness" of this     */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 736.65 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 729.091 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*          counter.                                                  */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 727.26 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 719.701 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 717.87 366.6 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 710.311 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(INT dsp_ReadBuffer\( INT iHandle, LPBYTE lpBuffer, INT iHalfSize \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 708.48 50.76 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 700.921 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+({ WORD n;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 699.09 118.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 691.531 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  _dos_read\( iHandle,)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 689.7 372.24 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 682.141 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(           \( LPVOID \)&lpBuffer[ \( iBufCnt & 1 \) ? iHalfSize : 0 ],)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 680.31 163.56 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 672.751 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(             iHalfSize, &n \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 670.92 67.68 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 663.361 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  iBufCnt++;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 661.53 62.04 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 653.971 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  return n;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 652.14 5.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 644.581 Tm
+0 Tr
+0 g
+(})Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 633.36 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 625.801 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 623.97 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 616.411 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* dsp_WriteBuffer : Save next block of recording                     */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 614.58 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 607.021 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**------------------------------------------------------------------**/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 605.19 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 597.631 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Input  : iHandle   - File handle                                   */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 595.8 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 588.241 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*          lpBuffer  - Memory address                                */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 586.41 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 578.851 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*          iHalfSize - \(Size of memory\) / 2                          */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 577.02 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 569.461 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Output : Number of written characters                              */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 567.63 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 560.071 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**------------------------------------------------------------------**/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 558.24 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 550.681 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Note : This function automatically keeps track of whether the      */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 548.85 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 541.291 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*        first half or second half of the buffer needs to be saved.  */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 539.46 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 531.901 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 530.07 372.24 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 522.511 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(INT dsp_WriteBuffer\( INT iHandle, LPBYTE lpBuffer, INT iHalfSize \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 520.68 50.76 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 513.121 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+({ WORD n;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 511.29 124.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 503.731 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  _dos_write\( iHandle,)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 501.9 389.16 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 494.341 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(              \( LPVOID \)&lpBuffer[ \( iBufCnt & 1 \) ? iHalfSize : 0 ],)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 492.51 169.2 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 484.951 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(              iHalfSize, &n \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 483.12 67.68 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 475.561 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  iBufCnt++;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 473.73 62.04 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 466.171 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  return n;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 464.34 5.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 456.781 Tm
+0 Tr
+0 g
+(})Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 445.56 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 438.001 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 436.17 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 428.611 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* dsp_ClearBuffer : Clear buffer                                     */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 426.78 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 419.221 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**------------------------------------------------------------------**/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 417.39 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 409.831 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Input : lpBuffer - Address of buffer                               */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 408 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 400.441 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*         uMemSize - Size of buffer                                  */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 398.61 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 391.051 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**------------------------------------------------------------------**/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 389.22 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 381.661 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Note  : After the last block to be played has been loaded this     */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 379.83 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 372.271 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*         function is called to avoid an "Echo"                      */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 370.44 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 362.881 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 361.05 304.56 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 353.491 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(VOID dsp_ClearBuffer\( LPBYTE lpBuffer, WORD uMemSize \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 351.66 50.76 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 344.101 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+({ WORD i;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 342.27 293.28 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 334.711 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  for\( i = 0; i < uMemSize; i++ \) lpBuffer[ i ] = 0;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 332.88 5.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 325.321 Tm
+0 Tr
+0 g
+(})Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 314.1 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 306.541 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 304.71 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 297.151 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* dsp_DORecPlay : Harddisk-Recorder / Player                         */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 295.32 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 287.761 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**------------------------------------------------------------------**/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 285.93 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 278.371 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Input : iHandle  - File handle of file containing data to be       */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 276.54 552.72 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 268.981 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*                    played or file to receive data.                 */                          )Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 267.15 22.56 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 259.591 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    )Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 257.76 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 250.201 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*         iADC     - Record \(TRUE\) or Playback \(FALSE\)               */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 248.37 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 240.811 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*         iASource - Recording source \(CD, LINE, MIC\)                */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 238.98 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 231.421 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*                    -1: Use current mixer setting                   */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 229.59 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 222.031 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*         pDRP     - Header                                          */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 220.2 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 212.641 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*         iSecs    - Number of seconds to be recorded                */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 210.81 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 203.251 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*                    \(ignored during playback\)                       */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 201.42 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 193.861 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*         lpBuffer - DMA-capable memory                              */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 192.03 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 184.471 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*         uMemSize - Size of DMA memory                              */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 182.64 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 175.081 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 173.25 225.6 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 165.691 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(VOID dsp_DoRECPLAY\( INT         iHandle,)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 163.86 208.68 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 156.301 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                    INT         iADC,)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 154.47 225.6 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 146.911 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                    INT         iSource,)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 145.08 208.68 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 137.521 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                    PDSPRECPLAY pDRP,)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 135.69 214.32 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 128.131 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                    INT         iSecs,)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 126.3 231.24 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 118.741 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                    LPBYTE      lpBuffer,)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 116.91 236.88 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 109.351 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                    UINT        uMemSize \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 107.52 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 99.961 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+({ INT iEncore;                              /* En - core!, En - core! */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 98.13 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 90.571 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  BYTE DSP_cmd;                                   /* Executed command */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 88.74 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 81.181 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  LONG lSamples;                  /* Number of samples to record/play */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 69.96 327.12 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 62.401 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  pDRP->iStereo = pDRP->iStereo ? dsp_CanStereo\(\) : FALSE;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 60.57 327.12 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 53.011 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  pDRP->iBits = \( pDRP->iBits == 16 \) ? dsp_MaxBits\(\) : 8;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 51.18 332.76 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 43.621 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  dsp_AdjustFrq\( &pDRP->uFrequency, iADC, &pDRP->iStereo \);)Tj
+ET
+endstream
+endobj
+46 0 obj
+<<
+/ProcSet [/PDF /Text]
+/ColorSpace <</DefaultRGB 1 0 R>>
+/Font <<
+/F2 7 0 R
+>>
+>>
+endobj
+48 0 obj
+<<
+/Filter /LZWDecode
+/Width 77
+/Height 99
+/BitsPerComponent 8
+/ColorSpace [/Indexed /DeviceRGB 255 2 0 R]
+/Length 631
+>>
+stream
+Äö8$ÑBaP∏d.àDbQ84>)åFb—ò‰vêH`±πñ1$k´%R©LÆYï¿ÂíÈö≤S7é $”∏Ñ¢m-öCfsy≠i?ú¡ÂZE	KûDÁU§ßU¨5ÍıÙ∫ù2ÆIÎ68¨"É`†ŸÌâ˝∂ma±R≠ˆ™ıÆ◊M¨Œ´◊:|∆Å/òﬁ+{$Û	Öì^ØÙ€ˆèL§_±8ã%NÎî§¬oxÑ„1eœ’p˙Ã*Òë‘PÈyfOIQ≈Kk|SGØ∏»-˚ä÷jŸ∏_Ëúuõ;Æg-≤]ºf”cÊ«9XÏºr∑ã≈ÍÔö%œnÌvoΩâFªŸg¥ﬁ>¥ök2·Ò$hùª«µê˝7ê‹∑nÓÔ:¨√Æ¥±Î“œª∞3Ñß≠åª †8≠3∆®ÀRÚ˝¬0¬<Ω>Os$ˆ¬P¸4Ñ?≠ì∑ ¨Ã€Öß±ÚÁE»$´≠˚‘‹≥MDnã∑p≤4ÖªÍÑÇÒ=0§“£
+,>Æ§ æ3r˝7Œ”—;´¨u,H<b´$1T,Ω∏p‹Ä⁄BØ$|™?KÏ:¸ê•8–[t˘ÃÒ‰ﬁƒ3‹I<œR¸⁄à»R‹PãÀ2åú˝—1€8ò9n¸Ò	HØ◊ÕØ≈™µiƒØ%«Ûı”JÏ+R≈µm.ΩLlT8˝Bﬂ3”D6Ñ(ª5ƒ^òTe-BıR•cXÙ„@õÄ¯?“”%i◊“§õ+7îM∆Ñü]∆’Ç#L SEÕC÷vC˘Ã¥U&L/ÑΩT\WZKj◊+ï=W[–ƒ8Øπnï#tY7UÌÉ!î˜ÖNXdæÄÄ
+endstream
+endobj
+49 0 obj
+<<
+/Length 14378
+>>
+stream
+1 g
+1 792 621.69 -804.54 re
+F
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 746.04 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 738.481 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  dsp_InitIrqHandler\(\);             /* Install DSP interrupt function */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 727.26 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 719.701 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  dsp_InitBuffers\(\);          /* Initialize DMA double/Splitbuffering */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 717.87 225.6 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 710.311 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  dsp_ClearBuffer\( lpBuffer, uMemSize \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 708.48 11.28 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 700.921 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  )Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 699.09 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 691.531 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  if\( !iADC \)                                /* Playback: Fill buffer */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 689.7 16.92 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 682.141 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  {)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 680.31 394.8 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 672.751 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    lSamples = filelength\( iHandle \) - lseek\( iHandle, 0L, SEEK_SET \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 670.92 304.56 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 663.361 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    dsp_ReadBuffer\( iHandle, lpBuffer, uMemSize / 2 \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 661.53 304.56 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 653.971 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    dsp_ReadBuffer\( iHandle, lpBuffer, uMemSize / 2 \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 652.14 16.92 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 644.581 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  })Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 642.75 338.4 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 635.191 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  else lSamples = \( LONG \) pDRP->uFrequency * \( LONG \)iSecs;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 623.97 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 616.411 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  /*- DSP3xx ---------------------------------------------------------*/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 614.58 276.36 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 607.021 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  if\( DSPBASE.uDspVersion < DSP_4XX \)            )Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 605.19 16.92 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 597.631 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  {)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 595.8 372.24 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 588.241 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    if\( pDRP->iStereo \) mix3_PrepareForStereo\( iADC ? ADC : DAC \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 577.02 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 569.461 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    if\( iADC \)                                           /* Recording */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 567.63 28.2 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 560.071 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    {)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 558.24 304.56 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 550.681 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(      if\( iSource >= 0 \) mix3_SetADCSource\( iSource \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 548.85 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 541.291 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(      dsp_SetSpeaker\( OFF \);        /* When recording, always set DSP */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 539.46 310.2 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 531.901 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                                     /*  speaker off */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 530.07 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 522.511 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                                         /* Mono or Stereo recording? */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 520.68 236.88 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 513.121 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(      if\( DSPBASE.uDspVersion >= DSP_3XX \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 511.29 411.72 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 503.731 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(        dsp_Write\( pDRP->iStereo ? DSP3_STEREOADC : DSP3_MONOADC \);      )Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 501.9 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 494.341 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                           /* Use HI_SPEED DSP commands in stereo mode*/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 492.51 344.04 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 484.951 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                           /* or with high speed transfers */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 473.73 225.6 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 466.171 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(      DSP_cmd = \( BYTE \)DSP_8DMAAUTOADC;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 464.34 236.88 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 456.781 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(      if\( DSPBASE.uDspVersion >= DSP_201 \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 454.95 389.16 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 447.391 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(        if\( pDRP->iStereo || dsp_IsHIMONOADCFrq\( pDRP->uFrequency \) \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 445.56 276.36 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 438.001 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(           DSP_cmd = \( BYTE \)DSP2p_8DMAHIAUTOADC;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 436.17 28.2 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 428.611 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    })Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 426.78 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 419.221 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    else                                                  /* Playback */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 417.39 101.52 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 409.831 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    { /* DSP3XX */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 408 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 400.441 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(      dsp_Write\( DSP3_MONOADC \);           /* Record mode always MONO */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 389.22 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 381.661 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(      dsp_SetSpeaker\( ON \);                         /* DSP speaker on */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 379.83 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 372.271 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(      if\( pDRP->iStereo \)                          /* Stereo playback */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 370.44 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 362.881 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(      { char cBackUp; /* With stereo playback, first output  0x80 via */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 361.05 270.72 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 353.491 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                      /* DSP using DMA.       */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 351.66 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 344.101 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(             /* replace first byte of DMA capable memory through 0x80 */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 342.27 180.48 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 334.711 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(        cBackUp = lpBuffer[ 0 ];)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 332.88 157.92 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 325.321 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(        lpBuffer[ 0 ]= 0x80;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 323.49 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 315.931 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                          /* Program DMA channel for outputting a byte*/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 314.1 304.56 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 306.541 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(        dma_SetChannel\( DSPBASE.iDspDmaB, lpBuffer, 1,)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 304.71 282 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 297.151 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                        MODE_SINGLE | MODE_READ \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 285.93 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 278.371 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(        dsp_Write\( DSP_8DMADAC \);     /* ...and output a byte via DSP */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 276.54 129.72 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 268.981 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(        dsp_Write\( 0 \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 267.15 129.72 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 259.591 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(        dsp_Write\( 0 \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 257.76 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 250.201 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                                      /* Wait for end of DMA transfer */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 248.37 214.32 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 240.811 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(        dsp_WaitForNextIRQ\( NULL, 0 \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 238.98 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 231.421 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(        lpBuffer[ 0 ] = cBackUp;                /* Restore DMA buffer */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 229.59 214.32 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 222.031 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(        DSP_cmd = DSP2p_8DMAHIAUTODAC;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 220.2 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 212.641 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                                    /* Stereo playback always HiSpeed */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 210.81 39.48 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 203.251 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(      })Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 201.42 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 193.861 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(      else                                           /* Mono playback */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 192.03 39.48 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 184.471 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(      {)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 182.64 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 175.081 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(        DSP_cmd = \( BYTE \)DSP_8DMAAUTODAC;                 /* DSP_201 */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 173.25 293.28 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 165.691 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(        if\( dsp_IsHIMONODACFrq\( pDRP->uFrequency \) \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 163.86 287.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 156.301 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(             DSP_cmd = \( BYTE \)DSP2p_8DMAHIAUTODAC;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 154.47 39.48 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 146.911 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(      })Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 145.08 28.2 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 137.521 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    })Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 135.69 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 128.131 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                                       /* Program DMA for Record/Play */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 126.3 321.48 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 118.741 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    dma_SetChannel\( DSPBASE.iDspDmaB, lpBuffer, uMemSize,)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 116.91 208.68 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 109.351 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                    \( BYTE \) \( iADC ?)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 107.52 383.52 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 99.961 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                    \( BYTE \)\(MODE_SINGLE|MODE_AUTOINIT|MODE_WRITE\) :)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 98.13 394.8 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 90.571 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                    \( BYTE \)\(MODE_SINGLE|MODE_AUTOINIT|MODE_READ\) \) \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 79.35 203.04 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 71.791 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    dsp_SetFrq\( &pDRP->uFrequency \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 69.96 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 62.401 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                            /* Trigger an IRQ after each buffer half: */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 60.57 225.6 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 53.011 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    dsp_SetTransferSize\( uMemSize / 2 \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 51.18 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 43.621 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    dsp_Write\( DSP_cmd \);                        /* Send DSP command  */)Tj
+ET
+endstream
+endobj
+50 0 obj
+<<
+/ProcSet [/PDF /Text]
+/ColorSpace <</DefaultRGB 1 0 R>>
+/Font <<
+/F2 7 0 R
+>>
+>>
+endobj
+52 0 obj
+<<
+/Filter /LZWDecode
+/Width 77
+/Height 99
+/BitsPerComponent 8
+/ColorSpace [/Indexed /DeviceRGB 255 2 0 R]
+/Length 602
+>>
+stream
+Äö8$ÑBaP∏d.àDbQ84>)åFb—ò‰vêH`±πñ1$Å´$“∏d¢S*VLeì6º∫c7òLöÚ©§zm<ûOesh%Ö%óQh‘y&w7ß‘)ë™ùVkùRÍ—Jt¶w_úW‡Û®4 ≥^≠EÎ≤˙çä≥@¥¡g6åN◊b≠«-vKÃû±pæ⁄°ï	∆£p∫œovl.…R≠›Ò8¸*Åî¡V/àé.atßËm∏ˆg…‚Ø˙ú‰W[C¡ŸlÌû ´D⁄h≤Ù[≈œY ªÓa6}[É∞„/ñå›Í »nπ¥¨vCìÜâqÏµ,ncµrærÙëõ}≈Âl#
+Váÿ§G(ﬁnÀ≈>£‡4}ÿÓ„ﬁÓ∫´"Áπlk”/.˚^Ü¡P[*éß+{ÿ∏#ä—¥Œ„¯£ßÔCNˇΩ–∆π∫ãcxó¡k‡˛¡…¸Ê∏èõ†˜√0¨F⁄≈sÓæ©/§Zñ«Ò≥÷ˆ4—CEëÃ∂Gm|:œ«M¸ö</Õ&ª2±∑1$¥Å…ÌÏ@˘¬Íö%¬qÃØ2©êlæÇM”zÆ€6íí.›…+îÂOl ¨˙BSÃı¿+ÆÀŒÃÎü6OØı÷Œ3}#/©”EäJ’B/-=#—Î≥5"ŒTú¥…;u⁄Ü∫.ú‡ÀmM ÷q¸œ4√0‘#’ŒtïN’N4∏ÊFRΩÇ¯œµì,¢p˚◊3ÖNX’Àâ8rıw<v]a–Öõaæ™•^“îÂΩ8]hÖkY]≥Â„ﬁhEﬂ  
+endstream
+endobj
+53 0 obj
+<<
+/Length 14218
+>>
+stream
+1 g
+1 792 621.69 -804.54 re
+F
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 755.43 16.92 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 747.871 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  })Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 746.04 39.48 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 738.481 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  else )Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 736.65 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 729.091 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  /*- DSP 4.XX -------------------------------------------------------*/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 727.26 129.72 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 719.701 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  { BYTE dsp4_Mode = 0;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 717.87 124.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 710.311 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    INT  iDivisor = 2;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 708.48 78.96 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 700.921 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    if\( iADC \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 699.09 129.72 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 691.531 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(      switch\( iSource \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 689.7 39.48 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 682.141 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(      {)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 680.31 90.24 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 672.751 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(        case CD:)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 670.92 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 663.361 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(          mix4_SetADCSourceL\( CD_L, TRUE \);   /* With mono recordings */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 661.53 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 653.971 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(          mix4_SetADCSourceR\( CD_R, TRUE \);  /* only left ADC is used */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 652.14 78.96 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 644.581 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(        break;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 642.75 101.52 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 635.191 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(        case LINE:)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 633.36 253.8 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 625.801 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(          mix4_SetADCSourceL\( LINE_L, TRUE \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 623.97 253.8 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 616.411 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(          mix4_SetADCSourceR\( LINE_R, TRUE \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 614.58 78.96 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 607.021 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(        break;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 605.19 95.88 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 597.631 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(        case MIC:)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 595.8 236.88 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 588.241 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(          mix4_SetADCSourceL\( MIC, TRUE \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 586.41 236.88 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 578.851 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(          mix4_SetADCSourceR\( MIC, TRUE \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 577.02 78.96 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 569.461 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(        break;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 567.63 39.48 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 560.071 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(      })Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 558.24 282 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 550.681 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    if\( !iADC \) mix4_SetVolume\( VOICE, 255, 255 \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 548.85 310.2 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 541.291 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    else if\( !pDRP->iStereo \) mix4_PrepareForMonoADC\(\);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 539.46 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 531.901 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                              /* Program DMA channel for 8 or 16 bits */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 530.07 451.2 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 522.511 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    dma_SetChannel\( \( pDRP->iBits == 16 \) ? DSPBASE.iDspDmaW : DSPBASE.iDspDmaB,)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 520.68 219.96 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 513.121 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                    lpBuffer, uMemSize,)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 511.29 203.04 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 503.731 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                    \( BYTE \)\( iADC ?)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 501.9 372.24 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 494.341 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                    \( MODE_SINGLE | MODE_AUTOINIT | MODE_WRITE \) :)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 492.51 383.52 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 484.951 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                    \( MODE_SINGLE | MODE_AUTOINIT | MODE_READ \) \) \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 483.12 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 475.561 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                                        /* Set input/output frequency */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 473.73 265.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 466.171 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    if\( iADC \) dsp4_ADCFrq\( pDRP->uFrequency \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 464.34 265.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 456.781 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    else       dsp4_DACFrq\( pDRP->uFrequency \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 445.56 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 438.001 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                         /* Record/Playback specified by command byte */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 436.17 293.28 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 428.611 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    DSP_cmd  = \( iADC \) ? DSP4_CMDADC : DSP4_CMDDAC;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 426.78 265.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 419.221 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    DSP_cmd |= DSP4_CMDAUTOINIT | DSP4_CMDFIFO;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 417.39 377.88 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 409.831 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    DSP_cmd |= \( pDRP->iBits == 16\) ? DSP4_CMD16DMA : DSP4_CMD8DMA;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 398.61 389.16 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 391.051 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    dsp4_Mode  = \( pDRP->iStereo \) ? DSP4_MODESTEREO : DSP4_MODEMONO;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 389.22 186.12 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 381.661 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    dsp4_Mode |= DSP4_MODESIGNED;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 370.44 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 362.881 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                     /* Send command, mode and transfer length to DSP */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 361.05 141 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 353.491 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    dsp_Write\( DSP_cmd \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 351.66 152.28 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 344.101 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    dsp_Write\( dsp4_Mode \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 342.27 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 334.711 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                                     /* Half buffer in WORDS or BYTES */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 332.88 236.88 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 325.321 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    if\( pDRP->iBits == 16 \) iDivisor *= 2;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 323.49 310.2 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 315.931 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    dsp_Write\( LOBYTE\( \( uMemSize / iDivisor \) - 1 \) \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 314.1 310.2 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 306.541 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    dsp_Write\( HIBYTE\( \( uMemSize / iDivisor \) - 1 \) \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 304.71 16.92 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 297.151 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  })Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 285.93 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 278.371 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  dsp_InitWaitForIRQ\(\);                    /* Initialize wait for IRQ */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 276.54 22.56 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 268.981 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  do)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 267.15 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 259.591 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  {                                              /* Wait for next IRQ */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 257.76 355.32 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 250.201 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    if\( dsp_WaitForNextIRQ\( NULL, 0 \) \) printf\("Data lost!\\n"\);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 248.37 95.88 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 240.811 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    printf\("." \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 238.98 78.96 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 231.421 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    if\( iADC \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 229.59 28.2 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 222.031 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    {)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 220.2 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 212.641 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(      iEncore = FALSE;                            /* do not continue? */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 210.81 349.68 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 203.251 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(      if\( dsp_WriteBuffer\( iHandle, lpBuffer, uMemSize / 2 \) \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 201.42 146.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 193.861 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(        if\( lSamples > 0 \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 192.03 50.76 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 184.471 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(        {)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 182.64 141 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 175.081 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(          iEncore = TRUE;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 173.25 197.4 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 165.691 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(          lSamples -= uMemSize / 2;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 163.86 50.76 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 156.301 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(        })Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 154.47 28.2 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 146.911 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    })Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 145.08 389.16 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 137.521 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    else iEncore = dsp_ReadBuffer\( iHandle, lpBuffer, uMemSize / 2 \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 135.69 118.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 128.131 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  } while\( iEncore \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 126.3 225.6 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 118.741 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  dsp_ClearBuffer\( lpBuffer, uMemSize \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 107.52 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 99.961 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(               /* HIspeed commands can only be interrupted by a reset */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 98.13 242.52 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 90.571 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  if\( \( DSP_cmd == DSP2p_8DMAHIAUTODAC \) ||)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 88.74 236.88 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 81.181 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(      \( DSP_cmd == DSP2p_8DMAHIAUTOADC \) \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 79.35 16.92 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 71.791 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  {)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 69.96 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 62.401 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    dsp_RestoreIrqHandler\(\);               /* install old IRQ handler */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 60.57 90.24 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 53.011 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    dsp_Reset\(\);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 51.18 16.92 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 43.621 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  })Tj
+ET
+endstream
+endobj
+54 0 obj
+<<
+/ProcSet [/PDF /Text]
+/ColorSpace <</DefaultRGB 1 0 R>>
+/Font <<
+/F2 7 0 R
+>>
+>>
+endobj
+56 0 obj
+<<
+/Filter /LZWDecode
+/Width 77
+/Height 99
+/BitsPerComponent 8
+/ColorSpace [/Indexed /DeviceRGB 255 2 0 R]
+/Length 406
+>>
+stream
+Äö8$ÑBaP∏d.àDbQ84>)åFb—ò‰vêH`±∂∫≤K"îD§íôdFW'Ç+&RYîŒa4öŒ&≤i§ˆS/ÅŒËS©¥∂1@£Rb¥ôÂ*H†…¶u*mUßR·:î‚O9ÜU'ì∫Ùz_`¨À,Û•F´9°⁄kPzùZ·:∞’†∑YÆ±rêT0¸Àe≤Lm’Àæ*oÅÖ–¨W,*Ååƒ—bôäçö]ØÿÎŸ™ΩÍÌÑ ”∞˙òÌûÔ`∂∆tó¯æª%Dâ⁄-∏ùn≤ï´ﬂQÔ{HıäÌc‚E#{…E√ëhﬁﬁ¯7ﬁú∑Å’ïv5Æßsªﬁœx<>(Á_…ÛyÓ~ÆW≥ÖÓˆ¸"~üá”›ˆˆ~=_Ø?Û»ˇ<P¡;–#π;PC±:∞cß80É}	5ê£S2∞√0p„0œìÁ;1"!-1B≥5Q4O!±c!ëíì(—√≠#Ò‚üGÚ-Rá#=rDàÌ…ºñîIÈ¢Ô…≤õ!&†r≤<ÄÄ
+endstream
+endobj
+57 0 obj
+<<
+/Length 4473
+>>
+stream
+1 g
+1 792 621.69 -804.54 re
+F
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 755.43 33.84 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 747.871 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  else)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 746.04 16.92 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 738.481 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  {)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 736.65 366.6 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 729.091 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    if\( \( !pDRP->iStereo \) && \( DSPBASE.uDspVersion>= DSP_4XX \) \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 727.26 180.48 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 719.701 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(       mix4_PrepareForMonoADC\(\);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 708.48 248.16 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 700.921 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    if\( \( DSP_cmd & 0xF0 \) == DSP4_CMD8DMA \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 699.09 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 691.531 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(      dsp_Write\( DSP4_EXIT8DMA \);          /* End after current block */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 689.7 45.12 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 682.141 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    else)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 680.31 253.8 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 672.751 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    if\( \( DSP_cmd & 0xF0 \) == DSP4_CMD16DMA \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 670.92 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 663.361 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(      dsp_Write\( DSP4_EXIT16DMA \);         /* End after current block */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 661.53 45.12 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 653.971 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    else)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 652.14 28.2 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 644.581 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    {)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 642.75 383.52 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 635.191 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(      if\( \( pDRP->iStereo \)  && \( DSPBASE.uDspVersion <= DSP_3XX \) \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 633.36 186.12 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 625.801 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(        mix3_RestoreFromStereo\(\);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 623.97 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 616.411 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(      dsp_SetSpeaker\( OFF \);                       /* DSP speaker off */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 614.58 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 607.021 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(      dsp_Write\( DSP2p_EXITAUTOINIT \);     /* End after current block */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 605.19 28.2 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 597.631 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    })Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 595.8 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 588.241 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    dsp_WaitForNextIRQ\( NULL, 0 \);                    /* Wait for end */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 586.41 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 578.851 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    dsp_RestoreIrqHandler\(\);               /* install old IRQ handler */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 577.02 90.24 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 569.461 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  }             )Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 567.63 5.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 560.071 Tm
+0 Tr
+0 g
+(})Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 558.24 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 550.681 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#endif                                     /* #ifndef DSP_VERSIONONLY */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 548.85 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 541.291 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#endif                                         /* #define __DSPUTIL_C */)Tj
+ET
+endstream
+endobj
+58 0 obj
+<<
+/ProcSet [/PDF /Text]
+/ColorSpace <</DefaultRGB 1 0 R>>
+/Font <<
+/F2 7 0 R
+>>
+>>
+endobj
+7 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F2
+/Encoding 60 0 R
+/BaseFont /Courier
+>>
+endobj
+60 0 obj
+<<
+/Type /Encoding
+/Differences [
+ 0/grave/acute/circumflex/tilde/macron/breve/dotaccent/dieresis
+/ring/cedilla/hungarumlaut/ogonek/caron/dotlessi/bullet/bullet
+/bullet/bullet/bullet/bullet/bullet/bullet/bullet/bullet
+/bullet/bullet/bullet/bullet/bullet/bullet/bullet/bullet
+ 39/quotesingle 96/grave 127/bullet/bullet/bullet/quotesinglbase/florin/quotedblbase
+/ellipsis/dagger/daggerdbl/circumflex/perthousand/Scaron/guilsinglleft/OE
+/bullet/bullet/bullet/bullet/quoteleft/quoteright/quotedblleft/quotedblright
+/bullet/endash/emdash/tilde/trademark/scaron/guilsinglright/oe
+/bullet/bullet/Ydieresis/space 164/currency 166/brokenbar 168/dieresis/copyright
+/ordfeminine 172/logicalnot/hyphen/registered/macron/degree/plusminus/twosuperior
+/threesuperior/acute/mu 183/periodcentered/cedilla/onesuperior/ordmasculine 188/onequarter
+/onehalf/threequarters 192/Agrave/Aacute/Acircumflex/Atilde/Adieresis/Aring
+/AE/Ccedilla/Egrave/Eacute/Ecircumflex/Edieresis/Igrave/Iacute
+/Icircumflex/Idieresis/Eth/Ntilde/Ograve/Oacute/Ocircumflex/Otilde
+/Odieresis/multiply/Oslash/Ugrave/Uacute/Ucircumflex/Udieresis/Yacute
+/Thorn/germandbls/agrave/aacute/acircumflex/atilde/adieresis/aring
+/ae/ccedilla/egrave/eacute/ecircumflex/edieresis/igrave/iacute
+/icircumflex/idieresis/eth/ntilde/ograve/oacute/ocircumflex/otilde
+/odieresis/divide/oslash/ugrave/uacute/ucircumflex/udieresis/yacute
+/thorn/ydieresis
+]
+>>
+endobj
+3 0 obj
+<<
+/Type /Page
+/Parent 8 0 R
+/Resources 6 0 R
+/Contents 5 0 R
+/Thumb 4 0 R
+>>
+endobj
+9 0 obj
+<<
+/Type /Page
+/Parent 8 0 R
+/Resources 12 0 R
+/Contents 11 0 R
+/Thumb 10 0 R
+>>
+endobj
+13 0 obj
+<<
+/Type /Page
+/Parent 8 0 R
+/Resources 16 0 R
+/Contents 15 0 R
+/Thumb 14 0 R
+>>
+endobj
+17 0 obj
+<<
+/Type /Page
+/Parent 8 0 R
+/Resources 20 0 R
+/Contents 19 0 R
+/Thumb 18 0 R
+>>
+endobj
+21 0 obj
+<<
+/Type /Page
+/Parent 8 0 R
+/Resources 24 0 R
+/Contents 23 0 R
+/Thumb 22 0 R
+>>
+endobj
+25 0 obj
+<<
+/Type /Page
+/Parent 8 0 R
+/Resources 28 0 R
+/Contents 27 0 R
+/Thumb 26 0 R
+>>
+endobj
+29 0 obj
+<<
+/Type /Page
+/Parent 34 0 R
+/Resources 32 0 R
+/Contents 31 0 R
+/Thumb 30 0 R
+>>
+endobj
+35 0 obj
+<<
+/Type /Page
+/Parent 34 0 R
+/Resources 38 0 R
+/Contents 37 0 R
+/Thumb 36 0 R
+>>
+endobj
+39 0 obj
+<<
+/Type /Page
+/Parent 34 0 R
+/Resources 42 0 R
+/Contents 41 0 R
+/Thumb 40 0 R
+>>
+endobj
+43 0 obj
+<<
+/Type /Page
+/Parent 34 0 R
+/Resources 46 0 R
+/Contents 45 0 R
+/Thumb 44 0 R
+>>
+endobj
+47 0 obj
+<<
+/Type /Page
+/Parent 34 0 R
+/Resources 50 0 R
+/Contents 49 0 R
+/Thumb 48 0 R
+>>
+endobj
+51 0 obj
+<<
+/Type /Page
+/Parent 34 0 R
+/Resources 54 0 R
+/Contents 53 0 R
+/Thumb 52 0 R
+>>
+endobj
+55 0 obj
+<<
+/Type /Page
+/Parent 59 0 R
+/Resources 58 0 R
+/Contents 57 0 R
+/Thumb 56 0 R
+>>
+endobj
+8 0 obj
+<<
+/Type /Pages
+/Kids [3 0 R 9 0 R 13 0 R 17 0 R 21 0 R 25 0 R ]
+/Count 6
+/Parent 33 0 R
+>>
+endobj
+34 0 obj
+<<
+/Type /Pages
+/Kids [29 0 R 35 0 R 39 0 R 43 0 R 47 0 R 51 0 R ]
+/Count 6
+/Parent 33 0 R
+>>
+endobj
+59 0 obj
+<<
+/Type /Pages
+/Kids [55 0 R ]
+/Count 1
+/Parent 33 0 R
+>>
+endobj
+33 0 obj
+<<
+/Type /Pages
+/Kids [8 0 R 34 0 R 59 0 R ]
+/Count 13
+/MediaBox [0 0 612 792 ]
+>>
+endobj
+61 0 obj
+<<
+/Type /Catalog
+/Pages 33 0 R
+>>
+endobj
+62 0 obj
+<<
+/CreationDate (D:19960306161441)
+/Producer (Acrobat Distiller 2.0 for Windows)
+>>
+endobj
+xref
+0 63
+0000000000 65535 f
+0000000017 00000 n
+0000000182 00000 n
+0000194392 00000 n
+0000000736 00000 n
+0000001481 00000 n
+0000015397 00000 n
+0000192854 00000 n
+0000195772 00000 n
+0000194494 00000 n
+0000015505 00000 n
+0000016305 00000 n
+0000031558 00000 n
+0000194599 00000 n
+0000031667 00000 n
+0000032461 00000 n
+0000047814 00000 n
+0000194705 00000 n
+0000047923 00000 n
+0000048642 00000 n
+0000062648 00000 n
+0000194811 00000 n
+0000062757 00000 n
+0000063545 00000 n
+0000078142 00000 n
+0000194917 00000 n
+0000078251 00000 n
+0000079051 00000 n
+0000093968 00000 n
+0000195023 00000 n
+0000094077 00000 n
+0000094897 00000 n
+0000109095 00000 n
+0000196088 00000 n
+0000195887 00000 n
+0000195130 00000 n
+0000109204 00000 n
+0000110005 00000 n
+0000124802 00000 n
+0000195237 00000 n
+0000124911 00000 n
+0000125711 00000 n
+0000140626 00000 n
+0000195344 00000 n
+0000140735 00000 n
+0000141553 00000 n
+0000157030 00000 n
+0000195451 00000 n
+0000157139 00000 n
+0000157937 00000 n
+0000172375 00000 n
+0000195558 00000 n
+0000172484 00000 n
+0000173253 00000 n
+0000187531 00000 n
+0000195665 00000 n
+0000187640 00000 n
+0000188213 00000 n
+0000192745 00000 n
+0000196005 00000 n
+0000192958 00000 n
+0000196195 00000 n
+0000196252 00000 n
+trailer
+<<
+/Size 63
+/Root 61 0 R
+/Info 62 0 R
+/ID [<583582662e4e72ee0967f918012611b6><583582662e4e72ee0967f918012611b6>]
+>>
+startxref
+196359
+%%EOF
+61 0 obj
+<< 
+/Type /Catalog 
+/Pages 33 0 R 
+/Outlines 63 0 R 
+/OpenAction [ 3 0 R /FitBH -32768 ] 
+>> 
+endobj
+62 0 obj
+<< 
+/CreationDate (D:19960306161441)
+/Producer (Acrobat Distiller 2.0 for Windows)
+/ModDate (D:19960308150944)
+>> 
+endobj
+63 0 obj
+<< 
+/Count 0 
+/Type /Outlines 
+>> 
+endobj
+xref
+0 1 
+0000000000 65535 f
+61 3 
+0000197788 00000 n
+0000197906 00000 n
+0000198044 00000 n
+trailer
+<<
+/Size 64
+/Info 62 0 R 
+/Root 61 0 R 
+/Prev 196359 
+/ID[<583582662e4e72ee0967f918012611b6><03c98e470c467f40fac40fecb92fe512>]
+>>
+startxref
+198101
+%%EOF

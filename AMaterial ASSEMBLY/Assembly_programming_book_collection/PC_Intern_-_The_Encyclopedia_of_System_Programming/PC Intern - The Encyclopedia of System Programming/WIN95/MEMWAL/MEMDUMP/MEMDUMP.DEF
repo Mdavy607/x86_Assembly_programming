@@ -1,0 +1,4 @@
+LIBRARY "MEMDUMP.DLL"
+EXPORTS
+  MemDump
+  uAdd

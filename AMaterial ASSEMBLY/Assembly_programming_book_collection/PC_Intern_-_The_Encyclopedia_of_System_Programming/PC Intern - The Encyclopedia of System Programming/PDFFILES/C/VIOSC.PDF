@@ -1,0 +1,1404 @@
+%PDF-1.1
+%‚„œ”
+1 0 obj
+[/CalRGB
+<<
+/WhitePoint [0.9505 1 1.089]
+/Gamma [1.8 1.8 1.8]
+/Matrix [0.4497 0.2446 0.02518 0.3163 0.672 0.1412 0.1845 0.08334 0.9227]
+>>
+]
+endobj
+2 0 obj
+<<
+/Filter [/ASCII85Decode /LZWDecode ]
+/Length 459
+>>
+stream
+J,g]g+e/h_!_gCtO=0f)$P%cIi8Zdfc5&3j_8$7g.@L`YKUJNGBP\poR=_;Dl'P(T
+(7Boo^^S:71(MN]ZQX/+Cbu.lK"p74pe1T%s.DY%&\1TdJhr54.M9au6>79n6`Q:4
+PbLSZTLEE(8E@'*1mg_*eTnN*;*'V3+gm-EEetX%;Bo$ur2ss*N`.-!.kG_q6GDD'
+dKoL!8Ka#EV,@V!\j8ZFbp6EE<9cn=N6j<M8Q?[#7"dq'1>0nf;(&;QU6bUD')c@\
+9-d\DA=cZ0Q>gIM$$;cd2O@&a;X,Nn_a<?V-PVE%?Sf]idH6WRZqHGq]Zm<uCi"]?
+Stg(<gV-H9NB<SA\T=sN)Il%(BDIak7/H&mV!kmDUo4X;8;]V>P(]I1aRc(K1^ue>
+gF/(+GaKo$qneLWDrQ#;5\S(\$q'LM9bYJX9N;hHO_e;>`Y"/'J:I~>
+endstream
+endobj
+4 0 obj
+<<
+/Filter /LZWDecode
+/Width 77
+/Height 99
+/BitsPerComponent 8
+/ColorSpace [/Indexed /DeviceRGB 255 2 0 R]
+/Length 548
+>>
+stream
+Äö8$ÑBaP∏d.àDbQ84>)åFb—ò‰vêH`±πñ1$é´$—©\∂)(Å´&P©î÷g7õµÊ≥©¥Ú}òI•RËMâGÇQ©zÓ6ïOiq¯EBs®T‚4ŸƒŒY≠CiV5£1≤Gls´Mig∂WÓ3∂ìú–È◊k5÷{ªQp4À|˚É™Unàù*˝Øaax˚U„)åk⁄ÚuΩÛ%äŒg'ï€ÖJE$“€/W>ØSÆ÷\Úπã.”k4ßÌ°≠‘B7=ù◊Ø\,Ì∑yΩÜj.ö>F'õ,åÒqé3eÈt9˝´Fè€ÅÒ¸[ñ∆’ÓÍµ≥éøs7„ª≈˚=8¶Gü‚¯x2¯7L¸øˆ∆°éìÊ„@hì~—1i+BÂ≠ √Å≤–Éf∫80£¢·§Zø*Ø*Ê´¬0√VÏ:ÕR∞ˆ¢ÙTêÆ≠lE∞—:@ÆΩN¸[´jz≥AÌ¥¯EÀCÌ%∞Ù8¢Aâ\—(QTè,öED%øËã´=ë+º–∏(ú' £a#B±ã'GçÙ‚±NnL`“K3Ç‰ÿMqî•6OÒ|≈:†Ú«C<C∑E>ÔÎâJ–˚ÌG«1H≥ŒƒÚ¢Qâ˚iN”E4›S±cR∑µEIGIj¥}2“©¸t˛I€O+≈u2ëUW5<Ô.C5;B!UÂ?bKVC…e »
+endstream
+endobj
+5 0 obj
+<<
+/Length 13437
+>>
+stream
+1 g
+1 792 621.69 -804.54 re
+F
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 755.43 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 747.871 Tm
+0 Tr
+0 g
+0.001 Tc
+(/*********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 746.04 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 738.481 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*                               V I O S C                           */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 736.65 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 729.091 Tm
+0 Tr
+0 g
+0.001 Tc
+(/*-------------------------------------------------------------------*/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 727.26 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 719.701 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*    Task           : Determines the type of video card and monitor */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 717.87 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 710.311 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*                     installed in the system.                      */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 708.48 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 700.921 Tm
+0 Tr
+0 g
+0.001 Tc
+(/*-------------------------------------------------------------------*/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 699.09 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 691.531 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*    Author         : Michael Tischer                               */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 689.7 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 682.141 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*    Developed on   : 10/02/88                                      */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 680.31 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 672.751 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*    Last update    : 02/18/92                                      */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 670.92 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 663.361 Tm
+0 Tr
+0 g
+0.001 Tc
+(/*-------------------------------------------------------------------*/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 661.53 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 653.971 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*    \(MICROSOFT C\)                                                  */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 652.14 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 644.581 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*    Compilation    : CL /AS /c VIOSC.C                             */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 642.75 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 635.191 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*                     LINK VIOSC VIOSCA;                            */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 633.36 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 625.801 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*    Call           : VIOSC                                         */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 623.97 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 616.411 Tm
+0 Tr
+0 g
+0.001 Tc
+(/*-------------------------------------------------------------------*/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 614.58 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 607.021 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*    \(BORLAND TURBO C\)                                              */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 605.19 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 597.631 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*    Compilation    : Create project file made of the following:    */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 595.8 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 588.241 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*                     VIOSC                                         */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 586.41 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 578.851 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*                     VIOSCA.ASM                                    */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 577.02 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 569.461 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*    Info           : Some cards may return errors or "unknown"     */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 567.63 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 560.071 Tm
+0 Tr
+0 g
+0.001 Tc
+(/*********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 548.85 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 541.291 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*== Declarations of external functions =============================*/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 530.07 214.32 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 522.511 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(extern void get_vios\( struct vios * \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 511.29 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 503.731 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*== Type defs ======================================================*/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 492.51 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 484.951 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(typedef unsigned char BYTE;                         /* Create a byte */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 473.73 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 466.171 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*== Structures =====================================================*/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 454.95 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 447.391 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(struct vios {            /* Describe video card and attached monitor */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 445.56 135.36 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 438.001 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(             BYTE vcard,)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 436.17 146.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 428.611 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                  monitor;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 426.78 78.96 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 419.221 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(            };)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 408 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 400.441 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*== Constants ======================================================*/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 389.22 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 381.661 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*-- Constants for the video card -----------------------------------*/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 370.44 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 362.881 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#define NO_VIOS    0                                /* No video card */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 361.05 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 353.491 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#define VGA        1                                     /* VGA card */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 351.66 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 344.101 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#define EGA        2                                     /* EGA card */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 342.27 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 334.711 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#define MDA        3                   /* Monochrome Display Adapter */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 332.88 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 325.321 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#define HGC        4                       /* Hercules Graphics Card */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 323.49 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 315.931 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#define CGA        5                       /* Color Graphics Adapter */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 304.71 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 297.151 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*-- Constants for monitor type -------------------------------------*/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 285.93 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 278.371 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#define NO_MON     0                                   /* No monitor */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 276.54 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 268.981 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#define MONO       1                           /* Monochrome monitor */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 267.15 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 259.591 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#define COLOR      2                                /* Color monitor */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 257.76 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 250.201 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#define EGA_HIRES  3                   /* High-res/multisync monitor */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 248.37 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 240.811 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#define ANLG_MONO  4                    /* Analog monochrome monitor */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 238.98 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 231.421 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#define ANLG_COLOR 5                         /* Analog color monitor */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 220.2 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 212.641 Tm
+0 Tr
+0 g
+0.001 Tc
+(/*********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 210.81 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 203.251 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/**                           MAIN PROGRAM                          **/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 201.42 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 193.861 Tm
+0 Tr
+0 g
+0.001 Tc
+(/*********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 182.64 62.04 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 175.081 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(void main\(\))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 163.86 5.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 156.301 Tm
+0 Tr
+0 g
+({)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 154.47 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 146.911 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+( static char *vcnames[] = {        /* Pointer to the video card name */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 145.08 186.12 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 137.521 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                           "VGA",)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 135.69 186.12 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 128.131 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                           "EGA",)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 126.3 186.12 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 118.741 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                           "MDA",)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 116.91 186.12 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 109.351 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                           "HGC",)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 107.52 180.48 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 99.961 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                           "CGA")Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 98.13 157.92 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 90.571 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                          };)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 79.35 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 71.791 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+( static char *monnames[] = {   /* Pointer to the monitor type's name */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 69.96 276.36 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 62.401 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                            "monochrome monitor",)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 60.57 248.16 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 53.011 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                            "color monitor",)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 51.18 321.48 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 43.621 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                            "high-res/multisync monitor",)Tj
+ET
+endstream
+endobj
+6 0 obj
+<<
+/ProcSet [/PDF /Text]
+/ColorSpace <</DefaultRGB 1 0 R>>
+/Font <<
+/F2 7 0 R
+>>
+>>
+endobj
+10 0 obj
+<<
+/Filter /LZWDecode
+/Width 77
+/Height 99
+/BitsPerComponent 8
+/ColorSpace [/Indexed /DeviceRGB 255 2 0 R]
+/Length 361
+>>
+stream
+Äö8$ÑBaP∏d.àDbQ84>)åFb—ò‰vêH`±∏‚±X◊ì…•Rô\ä$åJ•â4“S.èŒ'QyÑÓ}
+ûœ‰zäÉ?§A(ÙöDíãCö«eu¨∂=Nö@Íµ©µvYUñ‘gıä‹ ≥SÆW®¥».m,ÇÕÍŒõµ‘+V∏$ ·\º»hıª¥J˘lkÃ.µ˚ùû”ÑƒboÎZﬂ_æ›%÷Ïéo;àŒg‰wI•çj.˙©ˆüY◊k‚;î7iµúÓ0[™6Ûwæ´8<(Êﬂâm„Íy3Œ_3õ∞ÁÙ:;>üS´∂Îˆ;;û‹#ç«ÔÒ<</ÀæÛÔ=;Ø^„€µ˜Ïæ:ˇû≥Î™˚Í?:_ﬁã˙œøÏÏ»¿m∫†@È|ÔAh<
+∂AÍd"§¬m\•BÈ3Clî;
+¨pÏ=ƒlEßqBu'c=ƒÒåaƒëî6ÄÄ
+endstream
+endobj
+11 0 obj
+<<
+/Length 2725
+>>
+stream
+1 g
+1 792 621.69 -804.54 re
+F
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 755.43 315.84 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 747.871 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                            "analog monochrome monitor",)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 746.04 282 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 738.481 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                            "analog color monitor")Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 736.65 163.56 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 729.091 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                           };)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 717.87 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 710.311 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+( struct vios vsys[2];                         /* Vector for GET_VIOS */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 699.09 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 691.531 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+( get_vios\( vsys \);                         /* Determine video system */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 689.7 321.48 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 682.141 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+( printf\("\\nVIOSC \(c\) 1988, 1992 by Michael Tischer\\n\\n"\);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 680.31 270.72 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 672.751 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+( printf\("Primary video system:   %s card/ %s\\n",)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 670.92 360.96 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 663.361 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(         vcnames[vsys[0].vcard-1], monnames[vsys[0].monitor-1]\);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 661.53 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 653.971 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+( if \( vsys[1].vcard != NO_VIOS \) /* Is there secondary video system? */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 652.14 282 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 644.581 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(   printf\("Secondary video system: %s card/ %s\\n",)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 642.75 372.24 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 635.191 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(           vcnames[vsys[1].vcard-1], monnames[vsys[1].monitor-1]\);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 633.36 5.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 625.801 Tm
+0 Tr
+0 g
+(})Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 623.97 5.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 616.411 Tm
+0 Tr
+0 g
+(\032)Tj
+ET
+endstream
+endobj
+12 0 obj
+<<
+/ProcSet [/PDF /Text]
+/ColorSpace <</DefaultRGB 1 0 R>>
+/Font <<
+/F2 7 0 R
+>>
+>>
+endobj
+7 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F2
+/Encoding 13 0 R
+/BaseFont /Courier
+>>
+endobj
+13 0 obj
+<<
+/Type /Encoding
+/Differences [
+ 0/grave/acute/circumflex/tilde/macron/breve/dotaccent/dieresis
+/ring/cedilla/hungarumlaut/ogonek/caron/dotlessi/bullet/bullet
+/bullet/bullet/bullet/bullet/bullet/bullet/bullet/bullet
+/bullet/bullet/bullet/bullet/bullet/bullet/bullet/bullet
+ 39/quotesingle 96/grave 127/bullet/bullet/bullet/quotesinglbase/florin/quotedblbase
+/ellipsis/dagger/daggerdbl/circumflex/perthousand/Scaron/guilsinglleft/OE
+/bullet/bullet/bullet/bullet/quoteleft/quoteright/quotedblleft/quotedblright
+/bullet/endash/emdash/tilde/trademark/scaron/guilsinglright/oe
+/bullet/bullet/Ydieresis/space 164/currency 166/brokenbar 168/dieresis/copyright
+/ordfeminine 172/logicalnot/hyphen/registered/macron/degree/plusminus/twosuperior
+/threesuperior/acute/mu 183/periodcentered/cedilla/onesuperior/ordmasculine 188/onequarter
+/onehalf/threequarters 192/Agrave/Aacute/Acircumflex/Atilde/Adieresis/Aring
+/AE/Ccedilla/Egrave/Eacute/Ecircumflex/Edieresis/Igrave/Iacute
+/Icircumflex/Idieresis/Eth/Ntilde/Ograve/Oacute/Ocircumflex/Otilde
+/Odieresis/multiply/Oslash/Ugrave/Uacute/Ucircumflex/Udieresis/Yacute
+/Thorn/germandbls/agrave/aacute/acircumflex/atilde/adieresis/aring
+/ae/ccedilla/egrave/eacute/ecircumflex/edieresis/igrave/iacute
+/icircumflex/idieresis/eth/ntilde/ograve/oacute/ocircumflex/otilde
+/odieresis/divide/oslash/ugrave/uacute/ucircumflex/udieresis/yacute
+/thorn/ydieresis
+]
+>>
+endobj
+3 0 obj
+<<
+/Type /Page
+/Parent 8 0 R
+/Resources 6 0 R
+/Contents 5 0 R
+/Thumb 4 0 R
+>>
+endobj
+9 0 obj
+<<
+/Type /Page
+/Parent 8 0 R
+/Resources 12 0 R
+/Contents 11 0 R
+/Thumb 10 0 R
+>>
+endobj
+8 0 obj
+<<
+/Type /Pages
+/Kids [3 0 R 9 0 R ]
+/Count 2
+/MediaBox [0 0 612 792 ]
+>>
+endobj
+14 0 obj
+<<
+/Type /Catalog
+/Pages 8 0 R
+>>
+endobj
+15 0 obj
+<<
+/CreationDate (D:19960308145853)
+/Producer (Acrobat Distiller 2.0 for Windows)
+>>
+endobj
+xref
+0 16
+0000000000 65535 f
+0000000017 00000 n
+0000000182 00000 n
+0000020013 00000 n
+0000000736 00000 n
+0000001450 00000 n
+0000014946 00000 n
+0000018475 00000 n
+0000020220 00000 n
+0000020115 00000 n
+0000015054 00000 n
+0000015582 00000 n
+0000018366 00000 n
+0000018579 00000 n
+0000020317 00000 n
+0000020373 00000 n
+trailer
+<<
+/Size 16
+/Root 14 0 R
+/Info 15 0 R
+/ID [<52e266d32bf7235fda85dfcc10842d71><52e266d32bf7235fda85dfcc10842d71>]
+>>
+startxref
+20480
+%%EOF
+14 0 obj
+<< 
+/Type /Catalog 
+/Pages 8 0 R 
+/Outlines 16 0 R 
+/OpenAction [ 3 0 R /FitBH -32768 ] 
+>> 
+endobj
+15 0 obj
+<< 
+/CreationDate (D:19960308145853)
+/Producer (Acrobat Distiller 2.0 for Windows)
+/ModDate (D:19960325142922)
+>> 
+endobj
+16 0 obj
+<< 
+/Count 0 
+/Type /Outlines 
+>> 
+endobj
+xref
+0 1 
+0000000000 65535 f
+14 3 
+0000020968 00000 n
+0000021085 00000 n
+0000021223 00000 n
+trailer
+<<
+/Size 17
+/Info 15 0 R 
+/Root 14 0 R 
+/Prev 20480 
+/ID[<52e266d32bf7235fda85dfcc10842d71><50583fb649b8b502f7e82e603d3e03d6>]
+>>
+startxref
+21280
+%%EOF

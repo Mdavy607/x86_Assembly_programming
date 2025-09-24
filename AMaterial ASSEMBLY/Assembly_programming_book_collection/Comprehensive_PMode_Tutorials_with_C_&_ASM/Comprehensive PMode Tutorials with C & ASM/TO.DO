@@ -1,0 +1,5 @@
+- RS232 mice support
+- VGA gfx using Tauron's package (GUI???)
+- VESA (init/close in V86)
+- SB support
+- disk I/O (FDD/DMA, HDD/CHS/LBA, FAT12/16/32?, CD???)

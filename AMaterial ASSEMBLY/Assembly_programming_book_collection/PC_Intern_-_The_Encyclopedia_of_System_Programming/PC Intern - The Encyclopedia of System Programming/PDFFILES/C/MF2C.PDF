@@ -1,0 +1,2559 @@
+%PDF-1.1
+%‚„œ”
+1 0 obj
+[/CalRGB
+<<
+/WhitePoint [0.9505 1 1.089]
+/Gamma [1.8 1.8 1.8]
+/Matrix [0.4497 0.2446 0.02518 0.3163 0.672 0.1412 0.1845 0.08334 0.9227]
+>>
+]
+endobj
+2 0 obj
+<<
+/Filter [/ASCII85Decode /LZWDecode ]
+/Length 459
+>>
+stream
+J,g]g+e/h_!_gCtO=0f)$P%cIi8Zdfc5&3j_8$7g.@L`YKUJNGBP\poR=_;Dl'P(T
+(7Boo^^S:71(MN]ZQX/+Cbu.lK"p74pe1T%s.DY%&\1TdJhr54.M9au6>79n6`Q:4
+PbLSZTLEE(8E@'*1mg_*eTnN*;*'V3+gm-EEetX%;Bo$ur2ss*N`.-!.kG_q6GDD'
+dKoL!8Ka#EV,@V!\j8ZFbp6EE<9cn=N6j<M8Q?[#7"dq'1>0nf;(&;QU6bUD')c@\
+9-d\DA=cZ0Q>gIM$$;cd2O@&a;X,Nn_a<?V-PVE%?Sf]idH6WRZqHGq]Zm<uCi"]?
+Stg(<gV-H9NB<SA\T=sN)Il%(BDIak7/H&mV!kmDUo4X;8;]V>P(]I1aRc(K1^ue>
+gF/(+GaKo$qneLWDrQ#;5\S(\$q'LM9bYJX9N;hHO_e;>`Y"/'J:I~>
+endstream
+endobj
+4 0 obj
+<<
+/Filter /LZWDecode
+/Width 77
+/Height 99
+/BitsPerComponent 8
+/ColorSpace [/Indexed /DeviceRGB 255 2 0 R]
+/Length 532
+>>
+stream
+Äö8$ÑBaP∏d.àDbQ84>)åFb—ò‰vêH`±πñ1$è+íhºíW,òG·©|Œi7k †s©‰Ís7ö«•”$"QE§A(ÛòdÆi†“h–©Ì:•BÑ”Á
+uFØ	°ÀÍ÷*e2≠f≤ŸÏsª-bøW•¡Î÷¯ù∆È%ª]‰1∫¨˛œz∫◊/”˚n%y√G(v…Â≥ƒcÂπ)d∫µÉüO£ô´ûN	@øOpyHÆíÒ±h4–ÃéØ!ŒÎ¥π˚%˛;Ã„£∑ Ì£o8≠f§›î+¿ﬁ–67Æ'ßü›S˘–~oNG÷ìˆ3◊.ïr´À∑“˚∫é˝o‚·m<j?”Ñµ⁄6∏œÆ!’Ì~;›Î|’øN≤PÔ∞ä¢∂–<´#ÜÌ"ê
+≤…=∞Rã	7i≥˝B0ªÛ0∞ƒ8‡¿à£ï;0cDÒCÔEjÀ:‡ø¨K–πºp]=-3¯∆æoìÈæ-≥5Ú"d‘'mÃ7#8Œ„˚ªÃÀê–…KtòÁ§O≤ë…[»Ë√“t;/0R4∏öÀL|∏®L2¸?éÑÂ"ÏÈÆSº≤˙Arº±?:ÔT“ŸAŒr√œí|µQsK@P2å–ÈFKS¶0ÖJGí•ìB4ú¬E; Q¥cÁ ‘ÇÊ”Ód∫¯ET+ã[Pïu#]Wuz’† 
+endstream
+endobj
+5 0 obj
+<<
+/Length 17549
+>>
+stream
+1 g
+1 792 621.69 -804.54 re
+F
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 755.43 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 747.871 Tm
+0 Tr
+0 g
+0.001 Tc
+(/*********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 746.04 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 738.481 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*                                M F 2 C                            */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 736.65 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 729.091 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**-----------------------------------------------------------------**/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 727.26 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 719.701 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*    Task:          : Demonstrates key read from MF-II keyboards.   */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 717.87 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 710.311 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**-----------------------------------------------------------------**/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 708.48 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 700.921 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*    Author         : Michael Tischer                               */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 699.09 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 691.531 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*    Developed on   : 01/01/92                                      */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 689.7 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 682.141 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*    Last update    : 04/07/95                                      */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 680.31 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 672.751 Tm
+0 Tr
+0 g
+0.001 Tc
+(/*********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 670.92 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 663.361 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                                                                       )Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 661.53 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 653.971 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*== Add include files ==============================================*/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 652.14 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 644.581 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                                                                       )Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 642.75 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 635.191 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#include <stdio.h>                                                     )Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 633.36 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 625.801 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#include <dos.h>                                                       )Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 623.97 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 616.411 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                                                                       )Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 614.58 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 607.021 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*== Type definitions ===============================================*/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 605.19 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 597.631 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                                                                       )Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 595.8 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 588.241 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(typedef unsigned char BYTE;                         /* Create a byte */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 586.41 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 578.851 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(typedef unsigned int WORD;                                             )Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 577.02 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 569.461 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                                                                       )Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 567.63 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 560.071 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*== Constants ======================================================*/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 558.24 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 550.681 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                                                                       )Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 548.85 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 541.291 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#define TRUE  \( 0 == 0 \)                   /* Constants make reading */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 539.46 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 531.901 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#define FALSE \( 0 == 1 \)                   /* program code easier    */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 530.07 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 522.511 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                                                                       )Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 520.68 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 513.121 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*== Screen routines \(Microsoft C\) ==================================*/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 511.29 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 503.731 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                                                                       )Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 501.9 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 494.341 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#ifndef __TURBOC__                                   /* Microsoft C? */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 492.51 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 484.951 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                                                                       )Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 483.12 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 475.561 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  /*******************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 473.73 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 466.171 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  /* Gotoxy       : Places cursor.                                   */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 464.34 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 456.781 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  /* Input        : Cursor coordinates                               */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 454.95 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 447.391 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  /* Output       : None                                             */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 445.56 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 438.001 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  /*******************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 436.17 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 428.611 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                                                                       )Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 426.78 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 419.221 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  void gotoxy\( int x, int y \)                                          )Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 417.39 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 409.831 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  {                                                                    )Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 408 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 400.441 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(   union REGS regs;         /* Register variables for interrupt call */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 398.61 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 391.051 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                                                                       )Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 389.22 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 381.661 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(   regs.h.ah = 0x02;           /* Function number for interrupt call */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 379.83 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 372.271 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(   regs.h.bh = 0;                                           /* Color */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 370.44 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 362.881 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(   regs.h.dh = y - 1;                                                  )Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 361.05 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 353.491 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(   regs.h.dl = x - 1;                                                  )Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 351.66 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 344.101 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(   int86\( 0x10, &regs, &regs \);                    /* Interrupt call */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 342.27 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 334.711 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  }                                                                    )Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 332.88 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 325.321 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                                                                       )Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 323.49 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 315.931 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  /*******************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 314.1 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 306.541 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  /* clrscr       : Clears the screen.                               */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 304.71 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 297.151 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  /* Input        : None                                             */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 295.32 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 287.761 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  /* Output       : None                                             */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 285.93 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 278.371 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  /*******************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 276.54 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 268.981 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                                                                       )Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 267.15 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 259.591 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  void clrscr\( void \)                                                  )Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 257.76 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 250.201 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  {                                                                    )Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 248.37 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 240.811 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(   union REGS regs;         /* Register variables for interrupt call */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 238.98 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 231.421 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                                                                       )Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 229.59 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 222.031 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(   regs.h.ah = 0x07;           /* Function number for interrupt call */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 220.2 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 212.641 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(   regs.h.al = 0x00;                                                   )Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 210.81 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 203.251 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(   regs.h.ch = 0;                                                      )Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 201.42 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 193.861 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(   regs.h.cl = 0;                                                      )Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 192.03 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 184.471 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(   regs.h.dh = 24;                                                     )Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 182.64 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 175.081 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(   regs.h.dl = 79;                                                     )Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 173.25 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 165.691 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(   int86\( 0x10, &regs, &regs \);                    /* Interrupt call */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 163.86 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 156.301 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(   gotoxy\( 1, 1 \);                                     /* Set cursor */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 154.47 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 146.911 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  }                                                                    )Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 145.08 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 137.521 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                                                                       )Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 135.69 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 128.131 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#endif                                                                 )Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 126.3 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 118.741 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                                                                       )Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 116.91 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 109.351 Tm
+0 Tr
+0 g
+0.001 Tc
+(/*********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 107.52 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 99.961 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* HexByte : Changes a byte into a two-digit hex string.             */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 98.13 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 90.571 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Input   : BVAL = Byte to be converted                             */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 88.74 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 81.181 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Output  : Two-digit hex string                                    */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 79.35 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 71.791 Tm
+0 Tr
+0 g
+0.001 Tc
+(/*********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 69.96 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 62.401 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                                                                       )Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 60.57 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 53.011 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(char *HexByte\( BYTE bval \)                                             )Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 51.18 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 43.621 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+({                                                                      )Tj
+ET
+endstream
+endobj
+6 0 obj
+<<
+/ProcSet [/PDF /Text]
+/ColorSpace <</DefaultRGB 1 0 R>>
+/Font <<
+/F2 7 0 R
+>>
+>>
+endobj
+10 0 obj
+<<
+/Filter /LZWDecode
+/Width 77
+/Height 99
+/BitsPerComponent 8
+/ColorSpace [/Indexed /DeviceRGB 255 2 0 R]
+/Length 563
+>>
+stream
+Äö8$ÑBaP∏d.àDbQ84>)åFb—ò‰vêH`±∂∫±YìI§∞âLñU'ëE‰íŸt∫i(ò»§ìô‰Fg/ÇJe≥yÑBÖ'õ«fr∏,™EåT#ì˙îˆ≠•Ã)5yåÓπ_ÇW¨˙Ã‚ëf¥V•v´e2œ ù–&”[T¢áAºSlÙÍT6˜[¥X·V,ZΩ|π·jrÃE_è∫R)‘|ïV5∑ﬁ9´]ª=ô¶G∞ò©Œk§∏j,=V¶õk¢ÂØYç◊AÆ÷·≥yµ≤ès°ﬂÎ[˝”áv·Ï∑5ç§*°oñk·=Ô.{¨ÎF;ò•ñÛÅâÛı¸®ù∆ÖA«r7π\ßK§‡;ê}77ùÛ¨›˝û⁄ﬂ»â;oö}'K”ˆı@è§‹-.:π6˙Úˇ¿p[´23†Ÿ2≠;&È∏êª6Ù90≤®…3©œ±pƒ3&N2”¥¨g∏±Ñb®√të«ÓÏ6±Ñ} öÍZq$HºòÊIËkÛ(¨.4J¯3Lõ(¡IQd#»3æø:L˚˛Ù∫Ëã Á≈mÉ‹˝$.ƒV«E˚’ àb‚¬®êdÛOËJƒ¢>HÏHpCc6π0§
+∆KKîÏ‡ØîuÔºÚ[’F¡$"ºPLt
+1GO2‹∆‘çÎN»ÀSå∞öNÒuQ#>”¸K>%nåÆ≥MM@Xrmã*ÿˆEì$ŸrÖó_«∂môf⁄5•j¡h
+endstream
+endobj
+11 0 obj
+<<
+/Length 16158
+>>
+stream
+1 g
+1 792 621.69 -804.54 re
+F
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 755.43 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 747.871 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+( char HexDigits[16] = "0123456789ABCDEF";                              )Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 746.04 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 738.481 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+( static char dummy[3] = "00";                                          )Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 736.65 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 729.091 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                                                                       )Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 727.26 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 719.701 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+( dummy[0] = HexDigits[ bval >> 4 ];                /* Convert both   */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 717.87 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 710.311 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+( dummy[1] = HexDigits[ bval & 0x0F ];              /* nibbles to hex */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 708.48 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 700.921 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+( return dummy;                                                         )Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 699.09 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 691.531 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(}                                                                      )Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 689.7 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 682.141 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                                                                       )Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 680.31 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 672.751 Tm
+0 Tr
+0 g
+0.001 Tc
+(/*********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 670.92 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 663.361 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* TestMF: Tests whether the extended BIOS functions for reading the */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 661.53 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 653.971 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*         MF-II keyboard are available.                             */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 652.14 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 644.581 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Input   : None                                                    */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 642.75 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 635.191 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Output  : TRUE if the functions are available, otherwise FALSE    */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 633.36 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 625.801 Tm
+0 Tr
+0 g
+0.001 Tc
+(/*********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 623.97 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 616.411 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                                                                       )Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 614.58 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 607.021 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(int TestMF\( void \)                                                     )Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 605.19 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 597.631 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+({                                                                      )Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 595.8 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 588.241 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+( union REGS regs;           /* Register variables for interrupt call */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 586.41 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 578.851 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                                                                       )Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 577.02 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 569.461 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+( regs.x.ax = 0x1200; /* Extended status function for MF-II keyboards */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 567.63 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 560.071 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+( int86\( 0x16, &regs, &regs \);                                          )Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 558.24 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 550.681 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+( return \( regs.x.ax != 0x1200 \);      /* AX=0x1200 : Function absent */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 548.85 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 541.291 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(}                                                                      )Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 539.46 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 531.901 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                                                                       )Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 530.07 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 522.511 Tm
+0 Tr
+0 g
+0.001 Tc
+(/*********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 520.68 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 513.121 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* GetMFKey : Reads a key using extended keyboard function 10H.      */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 511.29 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 503.731 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Input   : None                                                    */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 501.9 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 494.341 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Output  : The returned keycode                                    */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 492.51 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 484.951 Tm
+0 Tr
+0 g
+0.001 Tc
+(/*********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 483.12 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 475.561 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                                                                       )Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 473.73 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 466.171 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(WORD GetMFKey\( void \)                                                  )Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 464.34 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 456.781 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+({                                                                      )Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 454.95 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 447.391 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+( union REGS regs;           /* Register variables for interrupt call */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 445.56 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 438.001 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                                                                       )Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 436.17 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 428.611 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+( regs.h.ah = 0x10;     /* Extended read function for MF-II keyboards */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 426.78 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 419.221 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+( int86\( 0x16, &regs, &regs \);                                          )Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 417.39 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 409.831 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+( return regs.x.ax;                                 /* Return keycode */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 408 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 400.441 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(}                                                                      )Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 398.61 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 391.051 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                                                                       )Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 389.22 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 381.661 Tm
+0 Tr
+0 g
+0.001 Tc
+(/*********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 379.83 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 372.271 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*                     M A I N   P R O G R A M                       */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 370.44 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 362.881 Tm
+0 Tr
+0 g
+0.001 Tc
+(/*********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 361.05 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 353.491 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                                                                       )Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 351.66 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 344.101 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(void main\( void \)                                                      )Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 342.27 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 334.711 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+({                                                                      )Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 332.88 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 325.321 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+( WORD pdkey;                                                           )Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 323.49 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 315.931 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                                                                       )Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 314.1 56.4 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 306.541 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+( clrscr\(\);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 304.71 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 297.151 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+( printf\( "MF2C  -  \(c\) 1992 by Michael Tischer\\n\\n" \);                 )Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 295.32 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 287.761 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+( if \( TestMF\(\) \)                                                       )Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 285.93 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 278.371 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  {                                                                    )Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 276.54 360.96 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 268.981 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(   printf\( "BIOS functions implemented for MF-II keyboards.\\n\\n")Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 267.15 394.8 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 259.591 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(           "Press any key or combination to display key codes.\\n\\n"   )Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 257.76 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 250.201 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(           "Press <Esc> to end the program.\\n\\n" \);                    )Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 248.37 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 240.811 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(                                                                       )Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 238.98 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 231.421 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(   do                                                  /* Input loop */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 229.59 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 222.031 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    {                                                                  )Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 220.2 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 212.641 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(     pdkey = GetMFKey\(\);                                  /* Get key */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 210.81 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 203.251 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(     printf\( "Scan : %s ", HexByte\(\(BYTE\) \(pdkey >> 8\)\) \);             )Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 201.42 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 193.861 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(     printf\( "ASCII: %s", HexByte\(\(BYTE\) \(pdkey & 255\)\) \);             )Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 192.03 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 184.471 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(     if \( \(\(pdkey & 255\) == 0xe0\) && \(\(pdkey & 65280 \) != 0 \) \)        )Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 182.64 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 175.081 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(      printf\( " <---- MF-II key" \);                                    )Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 173.25 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 165.691 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(     printf\( "\\n" \);                                                   )Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 163.86 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 156.301 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    }                                                                  )Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 154.47 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 146.911 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(   while \( pdkey != 0x011b \);     /* Repeat until user presses <ESC> */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 145.08 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 137.521 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(   printf\( "\\n\\n" \);                                                   )Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 135.69 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 128.131 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  }                                                                    )Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 126.3 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 118.741 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+( else                                                                  )Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 116.91 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 109.351 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  printf\( "No BIOS extensions available for MF-II keyboards!"\);        )Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 107.52 400.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 99.961 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(}                                                                      )Tj
+ET
+endstream
+endobj
+12 0 obj
+<<
+/ProcSet [/PDF /Text]
+/ColorSpace <</DefaultRGB 1 0 R>>
+/Font <<
+/F2 7 0 R
+>>
+>>
+endobj
+7 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F2
+/Encoding 13 0 R
+/BaseFont /Courier
+>>
+endobj
+13 0 obj
+<<
+/Type /Encoding
+/Differences [
+ 0/grave/acute/circumflex/tilde/macron/breve/dotaccent/dieresis
+/ring/cedilla/hungarumlaut/ogonek/caron/dotlessi/bullet/bullet
+/bullet/bullet/bullet/bullet/bullet/bullet/bullet/bullet
+/bullet/bullet/bullet/bullet/bullet/bullet/bullet/bullet
+ 39/quotesingle 96/grave 127/bullet/bullet/bullet/quotesinglbase/florin/quotedblbase
+/ellipsis/dagger/daggerdbl/circumflex/perthousand/Scaron/guilsinglleft/OE
+/bullet/bullet/bullet/bullet/quoteleft/quoteright/quotedblleft/quotedblright
+/bullet/endash/emdash/tilde/trademark/scaron/guilsinglright/oe
+/bullet/bullet/Ydieresis/space 164/currency 166/brokenbar 168/dieresis/copyright
+/ordfeminine 172/logicalnot/hyphen/registered/macron/degree/plusminus/twosuperior
+/threesuperior/acute/mu 183/periodcentered/cedilla/onesuperior/ordmasculine 188/onequarter
+/onehalf/threequarters 192/Agrave/Aacute/Acircumflex/Atilde/Adieresis/Aring
+/AE/Ccedilla/Egrave/Eacute/Ecircumflex/Edieresis/Igrave/Iacute
+/Icircumflex/Idieresis/Eth/Ntilde/Ograve/Oacute/Ocircumflex/Otilde
+/Odieresis/multiply/Oslash/Ugrave/Uacute/Ucircumflex/Udieresis/Yacute
+/Thorn/germandbls/agrave/aacute/acircumflex/atilde/adieresis/aring
+/ae/ccedilla/egrave/eacute/ecircumflex/edieresis/igrave/iacute
+/icircumflex/idieresis/eth/ntilde/ograve/oacute/ocircumflex/otilde
+/odieresis/divide/oslash/ugrave/uacute/ucircumflex/udieresis/yacute
+/thorn/ydieresis
+]
+>>
+endobj
+3 0 obj
+<<
+/Type /Page
+/Parent 8 0 R
+/Resources 6 0 R
+/Contents 5 0 R
+/Thumb 4 0 R
+>>
+endobj
+9 0 obj
+<<
+/Type /Page
+/Parent 8 0 R
+/Resources 12 0 R
+/Contents 11 0 R
+/Thumb 10 0 R
+>>
+endobj
+8 0 obj
+<<
+/Type /Pages
+/Kids [3 0 R 9 0 R ]
+/Count 2
+/MediaBox [0 0 612 792 ]
+>>
+endobj
+14 0 obj
+<<
+/Type /Catalog
+/Pages 8 0 R
+>>
+endobj
+15 0 obj
+<<
+/CreationDate (D:19960308145332)
+/Producer (Acrobat Distiller 2.0 for Windows)
+>>
+endobj
+xref
+0 16
+0000000000 65535 f
+0000000017 00000 n
+0000000182 00000 n
+0000037745 00000 n
+0000000736 00000 n
+0000001434 00000 n
+0000019042 00000 n
+0000036207 00000 n
+0000037952 00000 n
+0000037847 00000 n
+0000019150 00000 n
+0000019880 00000 n
+0000036098 00000 n
+0000036311 00000 n
+0000038049 00000 n
+0000038105 00000 n
+trailer
+<<
+/Size 16
+/Root 14 0 R
+/Info 15 0 R
+/ID [<f0a874324ac4130f232074ae9e337e5b><f0a874324ac4130f232074ae9e337e5b>]
+>>
+startxref
+38212
+%%EOF
+14 0 obj
+<< 
+/Type /Catalog 
+/Pages 8 0 R 
+/Outlines 16 0 R 
+/OpenAction [ 3 0 R /FitBH -32768 ] 
+>> 
+endobj
+15 0 obj
+<< 
+/CreationDate (D:19960308145332)
+/Producer (Acrobat Distiller 2.0 for Windows)
+/ModDate (D:19960308154536)
+>> 
+endobj
+16 0 obj
+<< 
+/Count 0 
+/Type /Outlines 
+>> 
+endobj
+xref
+0 1 
+0000000000 65535 f
+14 3 
+0000038700 00000 n
+0000038817 00000 n
+0000038955 00000 n
+trailer
+<<
+/Size 17
+/Info 15 0 R 
+/Root 14 0 R 
+/Prev 38212 
+/ID[<f0a874324ac4130f232074ae9e337e5b><b0df0a153d417c51cc5e20a60bf1de46>]
+>>
+startxref
+39012
+%%EOF

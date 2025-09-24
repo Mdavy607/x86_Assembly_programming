@@ -1,0 +1,8 @@
+LIBRARY     MULTIPLE.DLL
+DESCRIPTION 'MultiCurves in MultiThreads (c)1995 MITI & BHJ'
+EXPORTS     
+   CreateWindowThread 
+   CloseWindowThread  
+
+
+

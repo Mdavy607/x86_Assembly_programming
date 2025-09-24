@@ -1,0 +1,17 @@
+Form=MemWal.FRM
+Module=Modul1; MemWal.BAS
+Module=Module2; toolhe1.bas
+Module=Module3; Toolhe2.BAS
+ProjWinSize=131,254,313,135
+ProjWinShow=2
+IconForm="Form1"
+Name="Project1"
+HelpContextID="0"
+StartMode=0
+VersionCompatible32="0"
+MajorVer=1
+MinorVer=0
+RevisionVer=0
+AutoIncrementVer=0
+ServerSupportFiles=0
+VersionCompanyName="abacus"

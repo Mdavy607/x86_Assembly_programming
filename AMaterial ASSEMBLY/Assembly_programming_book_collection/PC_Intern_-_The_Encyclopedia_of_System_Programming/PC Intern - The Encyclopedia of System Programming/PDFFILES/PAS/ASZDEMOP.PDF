@@ -1,0 +1,733 @@
+%PDF-1.1
+%âãÏÓ
+1 0 obj
+[/CalRGB
+<<
+/WhitePoint [0.9505 1 1.089]
+/Gamma [1.8 1.8 1.8]
+/Matrix [0.4497 0.2446 0.02518 0.3163 0.672 0.1412 0.1845 0.08334 0.9227]
+>>
+]
+endobj
+2 0 obj
+<<
+/Filter [/ASCII85Decode /LZWDecode ]
+/Length 459
+>>
+stream
+J,g]g+e/h_!_gCtO=0f)$P%cIi8Zdfc5&3j_8$7g.@L`YKUJNGBP\poR=_;Dl'P(T
+(7Boo^^S:71(MN]ZQX/+Cbu.lK"p74pe1T%s.DY%&\1TdJhr54.M9au6>79n6`Q:4
+PbLSZTLEE(8E@'*1mg_*eTnN*;*'V3+gm-EEetX%;Bo$ur2ss*N`.-!.kG_q6GDD'
+dKoL!8Ka#EV,@V!\j8ZFbp6EE<9cn=N6j<M8Q?[#7"dq'1>0nf;(&;QU6bUD')c@\
+9-d\DA=cZ0Q>gIM$$;cd2O@&a;X,Nn_a<?V-PVE%?Sf]idH6WRZqHGq]Zm<uCi"]?
+Stg(<gV-H9NB<SA\T=sN)Il%(BDIak7/H&mV!kmDUo4X;8;]V>P(]I1aRc(K1^ue>
+gF/(+GaKo$qneLWDrQ#;5\S(\$q'LM9bYJX9N;hHO_e;>`Y"/'J:I~>
+endstream
+endobj
+4 0 obj
+<<
+/Filter /LZWDecode
+/Width 77
+/Height 99
+/BitsPerComponent 8
+/ColorSpace [/Indexed /DeviceRGB 255 2 0 R]
+/Length 364
+>>
+stream
+€5Õ°($kÂaPxd"
+ˆDbQ8£]ŒFcQ¸äN/HdQXüM'Ia*Ùd.[—Ë“d²(Ê§¹äêy?“ U”:%GŒÏ©ºM¯F§Ñ ôÊ=*¬¨Õ)•jÕv-^°DhTëzKN›Mì³øıXµÛ*6KÂŸ¸Èb÷HUbİw¿^cvÚ&
+«ÀÆp¸hÄëjˆâñ’HÚ)–ÉÇ²7|ÌUpÌgd}Šõ|Ógµ7-\î¹­œì'ı”kiµÆî(;©ßyßoâ'‰Åãğ¹;ş^ó›ºçî:;^Ë«°ëë{:¾Ş§»¦ïè¼9ßgË“óã=8o^Ûy÷Ü~6¿—ëaûØ?6n.ÇúÁ¿ğ¤Àp$
+Ê@è£ö®ÁjÔªAêÜBlÔ*±BğÄ2…B*\:¤Cì<6ãDq$K¨CYÅIìJ¯Äñ|Z×FQ¬cÄb²
+endstream
+endobj
+5 0 obj
+<<
+/Length 6786
+>>
+stream
+1 g
+0 792 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 1.916 9.016 0 784.813 Tm
+0 Tr
+0 0 0.502 rg
+0 Tc
+({*********************************************************************})Tj
+ET
+1 g
+0 782.984 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 1.916 9.016 0 775.797 Tm
+0 0 0.502 rg
+0 Tw
+({*                       A S Z D E M O . P A S                       *})Tj
+ET
+1 g
+0 773.968 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 1.916 9.016 0 766.781 Tm
+0 0 0.502 rg
+({*-------------------------------------------------------------------*})Tj
+ET
+1 g
+0 764.952 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 1.916 9.016 0 757.765 Tm
+0 0 0.502 rg
+({*      Task:  Converts Pascal strings to ASCIIZ strings.            *})Tj
+ET
+1 g
+0 755.936 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 1.916 9.016 0 748.749 Tm
+0 0 0.502 rg
+({*********************************************************************})Tj
+ET
+1 g
+0 737.904 37.807 -8.123 re
+f
+BT
+/F4 1 Tf
+8.123 0 0 8.123 0 730.972 Tm
+0 g
+0.076 Tc
+(program)Tj
+ET
+1 g
+37.807 737.904 172.834 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 37.807 730.717 Tm
+0 g
+0 Tc
+( ASZDemo;                       )Tj
+ET
+1 g
+0 719.872 16.203 -8.123 re
+f
+BT
+/F4 1 Tf
+8.123 0 0 8.123 0 712.94 Tm
+0 g
+0.097 Tc
+(var)Tj
+ET
+1 g
+16.203 719.872 54.011 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 16.203 712.685 Tm
+0 g
+0 Tc
+( ASCIIZ : )Tj
+ET
+1 g
+70.214 719.872 32.406 -8.123 re
+f
+BT
+/F4 1 Tf
+8.123 0 0 8.123 70.214 712.94 Tm
+0 g
+0.078 Tc
+(string)Tj
+ET
+1 g
+102.62 719.872 5.401 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 102.62 712.685 Tm
+0 g
+([)Tj
+ET
+1 g
+108.021 719.872 16.203 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 108.021 712.685 Tm
+0 0 1 rg
+0 Tc
+(100)Tj
+ET
+1 g
+124.224 719.872 10.802 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 124.224 712.685 Tm
+0 g
+-0.001 Tc
+(];)Tj
+ET
+1 g
+0 710.857 113.422 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 703.669 Tm
+0 g
+0 Tc
+(         i : integer;)Tj
+ET
+1 g
+0 692.825 27.005 -8.123 re
+f
+BT
+/F4 1 Tf
+8.123 0 0 8.123 0 685.893 Tm
+0 g
+0.081 Tc
+(begin)Tj
+ET
+1 g
+0 683.809 43.208 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 676.621 Tm
+0 g
+0 Tc
+(  write\()Tj
+ET
+1 g
+43.208 683.809 48.61 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 43.208 676.621 Tm
+0 0 1 rg
+('String:')Tj
+ET
+1 g
+91.818 683.809 10.802 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 91.818 676.621 Tm
+0 g
+-0.001 Tc
+(\);)Tj
+ET
+1 g
+0 674.793 91.818 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 667.605 Tm
+0 g
+0 Tc
+(  readln\(ASCIIZ\);)Tj
+ET
+1 g
+0 665.777 135.027 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 658.589 Tm
+0 g
+(  ASCIIZ := ASCIIZ + chr\()Tj
+ET
+1 g
+135.027 665.777 5.401 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 135.027 658.589 Tm
+0 0 1 rg
+(0)Tj
+ET
+1 g
+140.428 665.777 10.802 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 140.428 658.589 Tm
+0 g
+-0.001 Tc
+(\);)Tj
+ET
+1 g
+0 656.761 10.802 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 649.574 Tm
+0 g
+0 Tc
+(  )Tj
+ET
+1 g
+10.802 656.761 16.203 -8.123 re
+f
+BT
+/F4 1 Tf
+8.123 0 0 8.123 10.802 649.829 Tm
+0 g
+0.097 Tc
+(for)Tj
+ET
+1 g
+27.005 656.761 32.406 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 27.005 649.574 Tm
+0 g
+0 Tc
+( i := )Tj
+ET
+1 g
+59.412 656.761 5.401 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 59.412 649.574 Tm
+0 0 1 rg
+(0)Tj
+ET
+1 g
+64.813 656.761 5.401 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 64.813 649.574 Tm
+0 g
+( )Tj
+ET
+1 g
+70.214 656.761 10.802 -8.123 re
+f
+BT
+/F4 1 Tf
+8.123 0 0 8.123 70.214 649.829 Tm
+0 g
+0.13 Tc
+(to)Tj
+ET
+1 g
+81.016 656.761 64.813 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 81.016 649.574 Tm
+0 g
+0 Tc
+( ord\(ASCIIZ[)Tj
+ET
+1 g
+145.829 656.761 5.401 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 145.829 649.574 Tm
+0 0 1 rg
+(0)Tj
+ET
+1 g
+151.23 656.761 16.203 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 151.23 649.574 Tm
+0 g
+(]\) )Tj
+ET
+1 g
+167.433 656.761 10.802 -8.123 re
+f
+BT
+/F4 1 Tf
+8.123 0 0 8.123 167.433 649.829 Tm
+0 g
+0.13 Tc
+(do)Tj
+ET
+1 g
+0 647.745 21.604 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 640.558 Tm
+0 g
+0 Tc
+(    )Tj
+ET
+1 g
+21.604 647.745 27.005 -8.123 re
+f
+BT
+/F4 1 Tf
+8.123 0 0 8.123 21.604 640.813 Tm
+0 g
+0.081 Tc
+(begin)Tj
+ET
+1 g
+0 638.729 75.615 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 631.542 Tm
+0 g
+0 Tc
+(      write\(i:)Tj
+ET
+1 g
+75.615 638.729 5.401 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 75.615 631.542 Tm
+0 0 1 rg
+(2)Tj
+ET
+1 g
+81.016 638.729 10.802 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 81.016 631.542 Tm
+0 g
+-0.001 Tc
+(, )Tj
+ET
+1 g
+91.818 638.729 27.005 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 91.818 631.542 Tm
+0 0 1 rg
+0 Tc
+('   ')Tj
+ET
+1 g
+118.823 638.729 91.818 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 118.823 631.542 Tm
+0 g
+(, ord\(ASCIIZ[i]\):)Tj
+ET
+1 g
+210.641 638.729 5.401 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 210.641 631.542 Tm
+0 0 1 rg
+(3)Tj
+ET
+1 g
+216.043 638.729 10.802 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 216.043 631.542 Tm
+0 g
+-0.001 Tc
+(\);)Tj
+ET
+1 g
+0 629.713 32.406 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 622.526 Tm
+0 g
+0 Tc
+(      )Tj
+ET
+1 g
+32.406 629.713 10.802 -8.123 re
+f
+BT
+/F4 1 Tf
+8.123 0 0 8.123 32.406 622.781 Tm
+0 g
+0.13 Tc
+(if)Tj
+ET
+1 g
+43.208 629.713 75.615 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 43.208 622.526 Tm
+0 g
+0 Tc
+( \(ASCIIZ[i] > )Tj
+ET
+1 g
+118.823 629.713 16.203 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 118.823 622.526 Tm
+0 0 1 rg
+(' ')Tj
+ET
+1 g
+135.027 629.713 10.802 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 135.027 622.526 Tm
+0 g
+-0.001 Tc
+(\) )Tj
+ET
+1 g
+145.829 629.713 21.604 -8.123 re
+f
+BT
+/F4 1 Tf
+8.123 0 0 8.123 145.829 622.781 Tm
+0 g
+0.087 Tc
+(then)Tj
+ET
+1 g
+0 620.697 75.615 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 613.51 Tm
+0 g
+0 Tc
+(        write\()Tj
+ET
+1 g
+75.615 620.697 21.604 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 75.615 613.51 Tm
+0 0 1 rg
+('  ')Tj
+ET
+1 g
+97.219 620.697 70.214 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 97.219 613.51 Tm
+0 g
+(, ASCIIZ[i]\);)Tj
+ET
+1 g
+0 611.681 75.615 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 604.494 Tm
+0 g
+(      writeln;)Tj
+ET
+1 g
+0 602.665 21.604 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 595.478 Tm
+0 g
+(    )Tj
+ET
+1 g
+21.604 602.665 16.203 -8.123 re
+f
+BT
+/F4 1 Tf
+8.123 0 0 8.123 21.604 595.733 Tm
+0 g
+0.097 Tc
+(end)Tj
+ET
+1 g
+37.807 602.665 5.401 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 37.807 595.478 Tm
+0 g
+(;)Tj
+ET
+1 g
+0 593.649 16.203 -8.123 re
+f
+BT
+/F4 1 Tf
+8.123 0 0 8.123 0 586.717 Tm
+0 g
+(end)Tj
+ET
+1 g
+16.203 593.649 5.401 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 16.203 586.462 Tm
+0 g
+(.)Tj
+ET
+endstream
+endobj
+6 0 obj
+<<
+/ProcSet [/PDF /Text]
+/ColorSpace <</DefaultRGB 1 0 R>>
+/Font <<
+/F2 7 0 R
+/F4 8 0 R
+>>
+>>
+endobj
+7 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F2
+/Encoding 10 0 R
+/BaseFont /Courier
+>>
+endobj
+8 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F4
+/Encoding 10 0 R
+/BaseFont /Courier-Bold
+>>
+endobj
+10 0 obj
+<<
+/Type /Encoding
+/Differences [
+ 0/grave/acute/circumflex/tilde/macron/breve/dotaccent/dieresis
+/ring/cedilla/hungarumlaut/ogonek/caron/dotlessi 39/quotesingle 96/grave
+ 127/bullet/bullet/bullet/quotesinglbase/florin/quotedblbase/ellipsis/dagger
+/daggerdbl/circumflex/perthousand/Scaron/guilsinglleft/OE/bullet/bullet
+/bullet/bullet/quoteleft/quoteright/quotedblleft/quotedblright/bullet/endash
+/emdash/tilde/trademark/scaron/guilsinglright/oe/bullet/bullet
+/Ydieresis/space 164/currency 166/brokenbar 168/dieresis/copyright/ordfeminine 172/logicalnot
+/hyphen/registered/macron/degree/plusminus/twosuperior/threesuperior/acute
+/mu 183/periodcentered/cedilla/onesuperior/ordmasculine 188/onequarter/onehalf/threequarters
+ 192/Agrave/Aacute/Acircumflex/Atilde/Adieresis/Aring/AE/Ccedilla
+/Egrave/Eacute/Ecircumflex/Edieresis/Igrave/Iacute/Icircumflex/Idieresis
+/Eth/Ntilde/Ograve/Oacute/Ocircumflex/Otilde/Odieresis/multiply
+/Oslash/Ugrave/Uacute/Ucircumflex/Udieresis/Yacute/Thorn/germandbls
+/agrave/aacute/acircumflex/atilde/adieresis/aring/ae/ccedilla
+/egrave/eacute/ecircumflex/edieresis/igrave/iacute/icircumflex/idieresis
+/eth/ntilde/ograve/oacute/ocircumflex/otilde/odieresis/divide
+/oslash/ugrave/uacute/ucircumflex/udieresis/yacute/thorn/ydieresis
+]
+>>
+endobj
+3 0 obj
+<<
+/Type /Page
+/Parent 9 0 R
+/Resources 6 0 R
+/Contents 5 0 R
+/Thumb 4 0 R
+>>
+endobj
+9 0 obj
+<<
+/Type /Pages
+/Kids [3 0 R ]
+/Count 1
+/MediaBox [0 0 612 792 ]
+>>
+endobj
+11 0 obj
+<<
+/Type /Catalog
+/Pages 9 0 R
+>>
+endobj
+12 0 obj
+<<
+/CreationDate (D:19960118112336)
+/Producer (Acrobat Distiller 2.0 for Windows)
+>>
+endobj
+xref
+0 13
+0000000000 65535 f
+0000000017 00000 n
+0000000182 00000 n
+0000009744 00000 n
+0000000736 00000 n
+0000001266 00000 n
+0000008110 00000 n
+0000008229 00000 n
+0000008333 00000 n
+0000009846 00000 n
+0000008442 00000 n
+0000009937 00000 n
+0000009993 00000 n
+trailer
+<<
+/Size 13
+/Root 11 0 R
+/Info 12 0 R
+/ID [<13cf6e3eb571e2a99a4e4e5247eb38f9><13cf6e3eb571e2a99a4e4e5247eb38f9>]
+>>
+startxref
+10100
+%%EOF
+11 0 obj
+<< 
+/Type /Catalog 
+/Pages 9 0 R 
+/Outlines 13 0 R 
+/OpenAction [ 3 0 R /FitBH -32768 ] 
+>> 
+endobj
+12 0 obj
+<< 
+/CreationDate (D:19960118112336)
+/Producer (Acrobat Distiller 2.0 for Windows)
+/ModDate (D:19960118120452)
+>> 
+endobj
+13 0 obj
+<< 
+/Count 0 
+/Type /Outlines 
+>> 
+endobj
+xref
+0 1 
+0000000000 65535 f
+11 3 
+0000010528 00000 n
+0000010645 00000 n
+0000010783 00000 n
+trailer
+<<
+/Size 14
+/Info 12 0 R 
+/Root 11 0 R 
+/Prev 10100 
+/ID[<13cf6e3eb571e2a99a4e4e5247eb38f9><b7abf97c5ce2dc89d60b409ea08b5b4f>]
+>>
+startxref
+10840
+%%EOF

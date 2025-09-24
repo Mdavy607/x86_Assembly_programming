@@ -1,0 +1,3460 @@
+%PDF-1.1
+%‚„œ”
+1 0 obj
+[/CalRGB
+<<
+/WhitePoint [0.9505 1 1.089]
+/Gamma [1.8 1.8 1.8]
+/Matrix [0.4497 0.2446 0.02518 0.3163 0.672 0.1412 0.1845 0.08334 0.9227]
+>>
+]
+endobj
+2 0 obj
+<<
+/Filter [/ASCII85Decode /LZWDecode ]
+/Length 459
+>>
+stream
+J,g]g+e/h_!_gCtO=0f)$P%cIi8Zdfc5&3j_8$7g.@L`YKUJNGBP\poR=_;Dl'P(T
+(7Boo^^S:71(MN]ZQX/+Cbu.lK"p74pe1T%s.DY%&\1TdJhr54.M9au6>79n6`Q:4
+PbLSZTLEE(8E@'*1mg_*eTnN*;*'V3+gm-EEetX%;Bo$ur2ss*N`.-!.kG_q6GDD'
+dKoL!8Ka#EV,@V!\j8ZFbp6EE<9cn=N6j<M8Q?[#7"dq'1>0nf;(&;QU6bUD')c@\
+9-d\DA=cZ0Q>gIM$$;cd2O@&a;X,Nn_a<?V-PVE%?Sf]idH6WRZqHGq]Zm<uCi"]?
+Stg(<gV-H9NB<SA\T=sN)Il%(BDIak7/H&mV!kmDUo4X;8;]V>P(]I1aRc(K1^ue>
+gF/(+GaKo$qneLWDrQ#;5\S(\$q'LM9bYJX9N;hHO_e;>`Y"/'J:I~>
+endstream
+endobj
+4 0 obj
+<<
+/Filter /LZWDecode
+/Width 77
+/Height 99
+/BitsPerComponent 8
+/ColorSpace [/Indexed /DeviceRGB 255 2 0 R]
+/Length 608
+>>
+stream
+Ä5‡P%c^ÉBa8d2ÖBa±8§VÅãFcQ∏‰v)èHdR8¥ÇI'îGd–H ≤]ñD –yt∆Sï«¶≥îÓ	öÕ‰≤(|¬i/ôÕ©4(¸ÜwH£SÍS dVsU¨HÂr˙§πGÆ÷kPÍ¸Vb°Nj6ãd6Øm∏[®ë+åû∑\äPiwYæ7>ôÿ06m˙[P§ﬁ,∏´e™#≥≈≤˚•W|∆◊Øs˚§ OÑîÂÛ-é±•é`2ö4™ÁâõQ•ôùvü¶´^§uÆ≥uDØÿ87]nˆˇä‰o∏—©Ê#]q‘n&˝î£©í†Dw]¸ÎaàûÙ;≥Æ>˘‹îo<yéÂ#ÅÉ¡Õ>6èoØ±ãırÌ>›õ§Î∫´¬≥I˚ı®pCË˜9í&‰Ø‹®/¥&é@∫pá@»lß4ê”O2À4+≤PÏ%-12¢©√ÌdX˝¨Î,få√1∫ì+≠™¬–9ØÉÈ:“"Ì6r2≠%@Qs‰?	Ù•£Ãªxƒ…ÓKˇ&$K|µ&-º√=Ã‰<Õ6Lã†ˇG≠˙÷¢≈p{»  ë*nΩL≤‹5F…Ï‡Û3+Àu<∞2ƒ!:Ø¥Á:≤Ù˘06c∏J–Ù†ŒAÕì+Àí≠;*ƒÚM>ã‘p√ôH∞ÊˆT®›B™S4EW ÙîY»’ƒà≠’®úy3–∂ﬂN4$˝QPvM_ a
+“TDõŸRUu=≥4-⁄ˆÂâ^¢Ù’DøÃ0≥DJvìß>ΩÍ<∆·”l;ÖwÕ≠µ∑e‹MÚâä»
+endstream
+endobj
+5 0 obj
+<<
+/Length 13416
+>>
+stream
+1 g
+0 792 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 784.813 Tm
+0 Tr
+0 g
+0 Tc
+(;*********************************************************************;)Tj
+ET
+1 g
+0 782.984 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 775.797 Tm
+0 g
+0 Tw
+(;*                            V I O S P A                            *;)Tj
+ET
+1 g
+0 773.968 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 766.781 Tm
+0 g
+(;*-------------------------------------------------------------------*;)Tj
+ET
+1 g
+0 764.952 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 757.765 Tm
+0 g
+(;*    Task           : Creates a function for determining the type   *;)Tj
+ET
+1 g
+0 755.936 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 748.749 Tm
+0 g
+(;*                     of video card installed on a system. This     *;)Tj
+ET
+1 g
+0 746.92 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 739.733 Tm
+0 g
+(;*                     routine must be assembled into an OBJ file,   *;)Tj
+ET
+1 g
+0 737.904 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 730.717 Tm
+0 g
+(;*                     then linked to a Turbo Pascal program.        *;)Tj
+ET
+1 g
+0 728.888 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 721.701 Tm
+0 g
+(;*-------------------------------------------------------------------*;)Tj
+ET
+1 g
+0 719.872 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 712.685 Tm
+0 g
+(;*    Author         : Michael Tischer                               *;)Tj
+ET
+1 g
+0 710.857 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 703.669 Tm
+0 g
+(;*    Developed on   : 10/02/88                                      *;)Tj
+ET
+1 g
+0 701.841 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 694.653 Tm
+0 g
+(;*    Last update    : 02/18/92                                      *;)Tj
+ET
+1 g
+0 692.825 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 685.637 Tm
+0 g
+(;*-------------------------------------------------------------------*;)Tj
+ET
+1 g
+0 683.809 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 676.621 Tm
+0 g
+(;*    Assembly       : MASM VIOSPA;                                  *;)Tj
+ET
+1 g
+0 674.793 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 667.605 Tm
+0 g
+(;*                     ... Link to a Turbo Pascal program            *;)Tj
+ET
+1 g
+0 665.777 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 658.589 Tm
+0 g
+(;*                         using the {$L VIOSPA} compiler directive  *;)Tj
+ET
+1 g
+0 656.761 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 649.574 Tm
+0 g
+(;*********************************************************************;)Tj
+ET
+1 g
+0 647.745 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 640.558 Tm
+0 g
+(                                                                        )Tj
+ET
+1 g
+0 638.729 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 631.542 Tm
+0 g
+(;== Constants for the VIOS structure ==================================)Tj
+ET
+1 g
+0 629.713 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 622.526 Tm
+0 g
+(                                                                        )Tj
+ET
+1 g
+0 620.697 297.059 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 613.51 Tm
+0 g
+(                                  ;Video card constants)Tj
+ET
+1 g
+0 611.681 356.47 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 604.494 Tm
+0 g
+(NO_VIOS    = 0                    ;No video card/unrecognized card)Tj
+ET
+1 g
+0 602.665 232.246 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 595.478 Tm
+0 g
+(VGA        = 1                    ;VGA card)Tj
+ET
+1 g
+0 593.649 232.246 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 586.462 Tm
+0 g
+(EGA        = 2                    ;EGA card)Tj
+ET
+1 g
+0 584.633 329.465 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 577.446 Tm
+0 g
+(MDA        = 3                    ;Monochrome Display Adapter)Tj
+ET
+1 g
+0 575.617 307.861 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 568.43 Tm
+0 g
+(HGC        = 4                    ;Hercules Graphics Card)Tj
+ET
+1 g
+0 566.601 307.861 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 559.414 Tm
+0 g
+(CGA        = 5                    ;Color Graphics Adapter)Tj
+ET
+1 g
+0 557.585 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 550.398 Tm
+0 g
+(                                                                        )Tj
+ET
+1 g
+0 548.569 280.855 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 541.382 Tm
+0 g
+(                                  ;Monitor constants)Tj
+ET
+1 g
+0 539.553 340.267 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 532.366 Tm
+0 g
+(NO_MON     = 0                    ;No monitor/unrecognized code)Tj
+ET
+1 g
+0 530.538 286.256 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 523.35 Tm
+0 g
+(MONO       = 1                    ;Monochrome monitor)Tj
+ET
+1 g
+0 521.522 259.251 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 514.334 Tm
+0 g
+(COLOR      = 2                    ;Color Monitor)Tj
+ET
+1 g
+0 512.506 367.272 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 505.318 Tm
+0 g
+(EGA_HIRES  = 3                    ;High-resolution/multisync monitor)Tj
+ET
+1 g
+0 503.49 324.064 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 496.302 Tm
+0 g
+(ANLG_MONO  = 4                    ;Monochrome analog monitor)Tj
+ET
+1 g
+0 494.474 297.059 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 487.286 Tm
+0 g
+(ANLG_COLOR = 5                    ;Analog color monitor)Tj
+ET
+1 g
+0 485.458 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 478.271 Tm
+0 g
+(                                                                        )Tj
+ET
+1 g
+0 476.442 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 469.255 Tm
+0 g
+(;== Data segment ======================================================)Tj
+ET
+1 g
+0 467.426 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 460.239 Tm
+0 g
+(                                                                        )Tj
+ET
+1 g
+0 458.41 286.256 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 451.223 Tm
+0 g
+(DATA   segment word public        ;Turbo data segment)Tj
+ET
+1 g
+0 449.394 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 442.207 Tm
+0 g
+(                                                                        )Tj
+ET
+1 g
+0 440.378 59.412 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 433.191 Tm
+0 g
+(DATA   ends)Tj
+ET
+1 g
+0 431.362 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 424.175 Tm
+0 g
+(                                                                        )Tj
+ET
+1 g
+0 422.346 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 415.159 Tm
+0 g
+(;== Code segment ======================================================)Tj
+ET
+1 g
+0 413.33 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 406.143 Tm
+0 g
+(                                                                        )Tj
+ET
+1 g
+0 404.314 286.256 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 397.127 Tm
+0 g
+(CODE       segment byte public    ;Turbo code segment)Tj
+ET
+1 g
+0 395.298 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 388.111 Tm
+0 g
+(                                                                        )Tj
+ET
+1 g
+0 386.282 183.636 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 379.095 Tm
+0 g
+(           assume cs:CODE, ds:DATA)Tj
+ET
+1 g
+0 377.266 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 370.079 Tm
+0 g
+(                                                                        )Tj
+ET
+1 g
+0 368.25 97.219 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 361.063 Tm
+0 g
+(public     getvios)Tj
+ET
+1 g
+0 359.234 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 352.047 Tm
+0 g
+(                                                                        )Tj
+ET
+1 g
+0 350.219 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 343.031 Tm
+0 g
+(;-- Initialized global variables must be placed in the code segment ---)Tj
+ET
+1 g
+0 341.203 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 334.015 Tm
+0 g
+(                                                                        )Tj
+ET
+1 g
+0 332.187 129.626 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 324.999 Tm
+0 g
+(vios_tab   equ this word)Tj
+ET
+1 g
+0 323.171 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 315.983 Tm
+0 g
+(                                                                        )Tj
+ET
+1 g
+0 314.155 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 306.967 Tm
+0 g
+(           ;-- Conversion table for supplying return values of VGA  ---)Tj
+ET
+1 g
+0 305.139 361.871 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 297.952 Tm
+0 g
+(           ;-- BIOS function 1AH, sub-function 00H              ---)Tj
+ET
+1 g
+0 296.123 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 288.936 Tm
+0 g
+(                                                                        )Tj
+ET
+1 g
+0 287.107 259.251 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 279.92 Tm
+0 g
+(           db NO_VIOS, NO_MON     ;No video card)Tj
+ET
+1 g
+0 278.091 334.866 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 270.904 Tm
+0 g
+(           db MDA    , MONO       ;MDA card/monochrome monitor)Tj
+ET
+1 g
+0 269.075 307.861 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 261.888 Tm
+0 g
+(           db CGA    , COLOR      ;CGA card/color monitor)Tj
+ET
+1 g
+0 260.059 259.251 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 252.872 Tm
+0 g
+(           db ?      , ?          ;Code 3 unused)Tj
+ET
+1 g
+0 251.043 313.262 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 243.856 Tm
+0 g
+(           db EGA    , EGA_HIRES  ;EGA card/hi-res monitor)Tj
+ET
+1 g
+0 242.027 334.866 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 234.84 Tm
+0 g
+(           db EGA    , MONO       ;EGA card/monochrome monitor)Tj
+ET
+1 g
+0 233.011 259.251 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 225.824 Tm
+0 g
+(           db ?      , ?          ;Code 6 unused)Tj
+ET
+1 g
+0 223.995 340.267 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 216.808 Tm
+0 g
+(           db VGA    , ANLG_MONO  ;VGA card/analog mono monitor)Tj
+ET
+1 g
+0 214.979 345.668 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 207.792 Tm
+0 g
+(           db VGA    , ANLG_COLOR ;VGA card/analog color monitor)Tj
+ET
+1 g
+0 205.963 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 198.776 Tm
+0 g
+(                                                                        )Tj
+ET
+1 g
+0 196.947 129.626 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 189.76 Tm
+0 g
+(ega_dips   equ this byte)Tj
+ET
+1 g
+0 187.931 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 180.744 Tm
+0 g
+(                                                                        )Tj
+ET
+1 g
+0 178.915 340.267 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 171.728 Tm
+0 g
+(           ;-- Conversion table for EGA card DIP switches -----)Tj
+ET
+1 g
+0 169.9 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 162.712 Tm
+0 g
+(                                                                        )Tj
+ET
+1 g
+0 160.884 194.438 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 153.696 Tm
+0 g
+(           db COLOR, EGA_HIRES, MONO)Tj
+ET
+1 g
+0 151.868 194.438 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 144.68 Tm
+0 g
+(           db COLOR, EGA_HIRES, MONO)Tj
+ET
+1 g
+0 142.852 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 135.664 Tm
+0 g
+(                                                                        )Tj
+ET
+1 g
+0 133.836 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 126.649 Tm
+0 g
+(;----------------------------------------------------------------------)Tj
+ET
+1 g
+0 124.82 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 117.633 Tm
+0 g
+(;-- GETVIOS: Determines type\(s\) of installed video card\(s\) ------------)Tj
+ET
+1 g
+0 115.804 286.256 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 108.617 Tm
+0 g
+(;-- Pascal call : GetVios \( vp : ViosPtr \); external;)Tj
+ET
+1 g
+0 106.788 313.262 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 99.601 Tm
+0 g
+(;-- Declaration : Type Vios = record VCard, Monitor: byte;)Tj
+ET
+1 g
+0 97.772 118.823 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 90.585 Tm
+0 g
+(;-- Return Value: None)Tj
+ET
+1 g
+0 88.756 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 81.569 Tm
+0 g
+(                                                                        )Tj
+ET
+1 g
+0 79.74 97.219 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 72.553 Tm
+0 g
+(getvios  proc near)Tj
+ET
+1 g
+0 70.724 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 63.537 Tm
+0 g
+(                                                                        )Tj
+ET
+1 g
+0 61.708 307.861 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 54.521 Tm
+0 g
+(sframe     struc                  ;Stack access structure)Tj
+ET
+1 g
+0 52.692 270.053 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 45.505 Tm
+0 g
+(cga_possi  db ?                   ;Local variables)Tj
+ET
+1 g
+0 43.676 270.053 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 36.489 Tm
+0 g
+(ega_possi  db ?                   ;Local variables)Tj
+ET
+1 g
+0 34.66 270.053 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 27.473 Tm
+0 g
+(mono_possi db ?                   ;Local variables)Tj
+ET
+1 g
+0 25.644 210.641 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 18.457 Tm
+0 g
+(bptr       dw ?                   ;BPTR)Tj
+ET
+endstream
+endobj
+6 0 obj
+<<
+/ProcSet [/PDF /Text]
+/ColorSpace <</DefaultRGB 1 0 R>>
+/Font <<
+/F2 7 0 R
+>>
+>>
+endobj
+10 0 obj
+<<
+/Filter /LZWDecode
+/Width 77
+/Height 99
+/BitsPerComponent 8
+/ColorSpace [/Indexed /DeviceRGB 255 2 0 R]
+/Length 651
+>>
+stream
+Ä+çx^	ÉBaPò6ÇDbÿÑ.-åBP0àÃv#ÜA°HÙñ3ëB¢≤Y\ä9&òIP3§÷môÕÁSπåÊ_#óC°ê8-
+U)ûN)4∫d*sáK‚’=õ0ß‘)ò§N©UâKiïö<Jπ≥UÊñKU∂±¢M*VÈ<bã^£EÓwHΩ≤ëQí^¨ V
+]U±HoxJv3}ªJk∞˘P¿’ÔŸj&v+ŒËn9õVnÔíäÁ≥˙L~o|◊VÊ8ΩnFÕ{†jµÒ≠∂^;£∏Ó⁄˚Æ⁄ß≤«q8T›6äÁóØr¯xõø:è¡ºp¥ÿ{<ÜÉ—‰Ùº;˘∂”««€Ò∏)G¢ÛãıÙ∏ûl≠≈√˚·9∫∫óC ˙9èÀ`ﬂ≤o˙ª ?PËÂ+éDÌ≥é4É>prÜÔ8+¸√<	÷™@Ï˙€7OCœ$êBoBk[z¡≥+Nº¡mÎhˇøé‘Z“«l‘^∏4+,u%êªπ!Ωœ29≈JLY¶P"∂Ï¿ÕºöùIÚÉ$µö˚3çbó
+∏≤˚ƒãC´--|≥-#|‡ãB±Cú¯Ωìöxçø±<É03CCì¡A ÚtÙùΩ≤\,≠;œÃIRDaPäú3E°sï8¸SÈ¨¯¡Ã;U ±LMQÍæ IÇMT≥j›OVR3Â‘3•{WÎ}Çì)ÌKø/¬ÎC|⁄ÿiî:Wı≈I”iSÏËßÙMÖ..M% Kø"A˝w5ƒ≥5ØsŸ≤›Mlª]Ωt¨p$®ˇ4K˝´;±ë⁄S÷H◊3t_√W›2Ã–ûo^m‹”ÑU÷|=›®ˆ-crÄ¨ÄÄ
+endstream
+endobj
+11 0 obj
+<<
+/Length 13525
+>>
+stream
+1 g
+0 792 367.272 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 784.813 Tm
+0 Tr
+0 g
+0 Tc
+0 Tw
+(ret_adr    dw ?                   ;Return address of calling program)Tj
+ET
+1 g
+0 782.984 356.47 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 775.797 Tm
+0 g
+(vp         dd ?                   ;Pointer to first VIOS structure)Tj
+ET
+1 g
+0 773.968 275.454 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 766.781 Tm
+0 g
+(sframe     ends                   ;End of structure)Tj
+ET
+1 g
+0 764.952 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 757.765 Tm
+0 g
+(                                                                        )Tj
+ET
+1 g
+0 755.936 345.668 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 748.749 Tm
+0 g
+(frame      equ [ bp - cga_possi ] ;Address elements of structure)Tj
+ET
+1 g
+0 746.92 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 739.733 Tm
+0 g
+(                                                                        )Tj
+ET
+1 g
+0 737.904 286.256 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 730.717 Tm
+0 g
+(           push bp                ;Push BP onto stack)Tj
+ET
+1 g
+0 728.888 378.074 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 721.701 Tm
+0 g
+(           sub  sp,3              ;Allocate memory for local variables)Tj
+ET
+1 g
+0 719.872 259.251 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 712.685 Tm
+0 g
+(           mov  bp,sp             ;Move SP to BP)Tj
+ET
+1 g
+0 710.857 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 703.669 Tm
+0 g
+(                                                                        )Tj
+ET
+1 g
+0 701.841 253.85 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 694.653 Tm
+0 g
+(           mov  frame.cga_possi,1 ;Is it a CGA?)Tj
+ET
+1 g
+0 692.825 259.251 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 685.637 Tm
+0 g
+(           mov  frame.ega_possi,1 ;Is it an EGA?)Tj
+ET
+1 g
+0 683.809 297.059 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 676.621 Tm
+0 g
+(           mov  frame.mono_possi,1;Is it an MDA or HGC?)Tj
+ET
+1 g
+0 674.793 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 667.605 Tm
+0 g
+(                                                                        )Tj
+ET
+1 g
+0 665.777 378.074 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 658.589 Tm
+0 g
+(           mov  di,word ptr frame.vp    ;Get offset addr. of structure)Tj
+ET
+1 g
+0 656.761 361.871 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 649.574 Tm
+0 g
+(           mov  word ptr [di],NO_VIOS   ;No video system or unknown)Tj
+ET
+1 g
+0 647.745 286.256 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 640.558 Tm
+0 g
+(           mov  word ptr [di+2],NO_VIOS ;system found)Tj
+ET
+1 g
+0 638.729 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 631.542 Tm
+0 g
+(                                                                        )Tj
+ET
+1 g
+0 629.713 280.855 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 622.526 Tm
+0 g
+(           call test_vga          ;Test for VGA card)Tj
+ET
+1 g
+0 620.697 302.46 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 613.51 Tm
+0 g
+(           cmp  frame.ega_possi,0 ;Or is it an EGA card?)Tj
+ET
+1 g
+0 611.681 302.46 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 604.494 Tm
+0 g
+(           je   gv1               ;No --> Go to CGA test)Tj
+ET
+1 g
+0 602.665 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 595.478 Tm
+0 g
+(                                                                        )Tj
+ET
+1 g
+0 593.649 280.855 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 586.462 Tm
+0 g
+(           call test_ega          ;Test for EGA card)Tj
+ET
+1 g
+0 584.633 297.059 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 577.446 Tm
+0 g
+(gv1:       cmp  frame.cga_possi,0 ;Or is it a CGA card?)Tj
+ET
+1 g
+0 575.617 324.064 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 568.43 Tm
+0 g
+(           je   gv2               ;No --> Go to MDA/HGC test)Tj
+ET
+1 g
+0 566.601 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 559.414 Tm
+0 g
+(                                                                        )Tj
+ET
+1 g
+0 557.585 280.855 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 550.398 Tm
+0 g
+(           call test_cga          ;Test for CGA card)Tj
+ET
+1 g
+0 548.569 340.267 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 541.382 Tm
+0 g
+(gv2:       cmp  frame.mono_possi,0;Or is it an MDA or HGC card?)Tj
+ET
+1 g
+0 539.553 275.454 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 532.366 Tm
+0 g
+(           je   gv3               ;No --> End tests)Tj
+ET
+1 g
+0 530.538 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 523.35 Tm
+0 g
+(                                                                        )Tj
+ET
+1 g
+0 521.522 302.46 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 514.334 Tm
+0 g
+(           call test_mono         ;Test for MDA/HGC card)Tj
+ET
+1 g
+0 512.506 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 505.318 Tm
+0 g
+(                                                                        )Tj
+ET
+1 g
+0 503.49 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 496.302 Tm
+0 g
+(           ;-- Determine video configuration --------------------------)Tj
+ET
+1 g
+0 494.474 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 487.286 Tm
+0 g
+(                                                                        )Tj
+ET
+1 g
+0 485.458 237.647 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 478.271 Tm
+0 g
+(gv3:       cmp  byte ptr [di],VGA ;VGA card?)Tj
+ET
+1 g
+0 476.442 345.668 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 469.255 Tm
+0 g
+(           je   gvi_end           ;Yes --> Active card indicated)Tj
+ET
+1 g
+0 467.426 378.074 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 460.239 Tm
+0 g
+(           cmp  byte ptr [di+2],VGA;VGA card part of secondary system?)Tj
+ET
+1 g
+0 458.41 345.668 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 451.223 Tm
+0 g
+(           je   gvi_end           ;Yes --> Active card indicated)Tj
+ET
+1 g
+0 449.394 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 442.207 Tm
+0 g
+(                                                                        )Tj
+ET
+1 g
+0 440.378 329.465 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 433.191 Tm
+0 g
+(           mov  ah,0Fh            ;Determine video mode using)Tj
+ET
+1 g
+0 431.362 297.059 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 424.175 Tm
+0 g
+(           int  10h               ;BIOS video interrupt)Tj
+ET
+1 g
+0 422.346 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 415.159 Tm
+0 g
+(                                                                        )Tj
+ET
+1 g
+0 413.33 351.069 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 406.143 Tm
+0 g
+(           and  al,7              ;Only modes 0-7 are of interest)Tj
+ET
+1 g
+0 404.314 280.855 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 397.127 Tm
+0 g
+(           cmp  al,7              ;Mono card active?)Tj
+ET
+1 g
+0 395.298 307.861 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 388.111 Tm
+0 g
+(           jne  gv4               ;No --> CGA or EGA mode)Tj
+ET
+1 g
+0 386.282 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 379.095 Tm
+0 g
+(                                                                        )Tj
+ET
+1 g
+0 377.266 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 370.079 Tm
+0 g
+(           ;-- MDA, HGC or EGA card \(mono\) currently active -----------)Tj
+ET
+1 g
+0 368.25 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 361.063 Tm
+0 g
+(                                                                        )Tj
+ET
+1 g
+0 359.234 378.074 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 352.047 Tm
+0 g
+(           cmp  byte ptr [di+1],MONO ;Mono monitor in first structure?)Tj
+ET
+1 g
+0 350.219 302.46 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 343.031 Tm
+0 g
+(           je   gvi_end           ;Yes --> Sequence O.K.)Tj
+ET
+1 g
+0 341.203 307.861 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 334.015 Tm
+0 g
+(           jmp  short switch      ;No --> Switch sequence)Tj
+ET
+1 g
+0 332.187 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 324.999 Tm
+0 g
+(                                                                        )Tj
+ET
+1 g
+0 323.171 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 315.983 Tm
+0 g
+(           ;-- CGA or EGA card currently active -----------------------)Tj
+ET
+1 g
+0 314.155 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 306.967 Tm
+0 g
+(                                                                        )Tj
+ET
+1 g
+0 305.139 378.074 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 297.952 Tm
+0 g
+(gv4:       cmp  byte ptr [di+1],MONO ;Mono monitor in first structure?)Tj
+ET
+1 g
+0 296.123 291.657 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 288.936 Tm
+0 g
+(           jne  gvi_end           ;No -->Sequence O.K.)Tj
+ET
+1 g
+0 287.107 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 279.92 Tm
+0 g
+(                                                                        )Tj
+ET
+1 g
+0 278.091 356.47 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 270.904 Tm
+0 g
+(switch:    mov  ax,[di]           ;Get contents of first structure)Tj
+ET
+1 g
+0 269.075 340.267 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 261.888 Tm
+0 g
+(           xchg ax,[di+2]         ;Switch with second structure)Tj
+ET
+1 g
+0 260.059 124.224 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 252.872 Tm
+0 g
+(           mov  [di],ax)Tj
+ET
+1 g
+0 251.043 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 243.856 Tm
+0 g
+(                                                                        )Tj
+ET
+1 g
+0 242.027 351.069 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 234.84 Tm
+0 g
+(gvi_end:   add  sp,3              ;Add local variables from stack)Tj
+ET
+1 g
+0 233.011 291.657 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 225.824 Tm
+0 g
+(           pop  bp                ;Pop BP off of stack)Tj
+ET
+1 g
+0 223.995 345.668 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 216.808 Tm
+0 g
+(           ret  4                 ;Clear variables off of stack;)Tj
+ET
+1 g
+0 214.979 270.053 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 207.792 Tm
+0 g
+(                                  ;Return to Turbo)Tj
+ET
+1 g
+0 205.963 81.016 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 198.776 Tm
+0 g
+(getvios    endp)Tj
+ET
+1 g
+0 196.947 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 189.76 Tm
+0 g
+(                                                                        )Tj
+ET
+1 g
+0 187.931 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 180.744 Tm
+0 g
+(;----------------------------------------------------------------------)Tj
+ET
+1 g
+0 178.915 302.46 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 171.728 Tm
+0 g
+(;-- TEST_VGA: Determines whether a VGA card is installed)Tj
+ET
+1 g
+0 169.9 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 162.712 Tm
+0 g
+(                                                                        )Tj
+ET
+1 g
+0 160.884 108.021 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 153.696 Tm
+0 g
+(test_vga   proc near)Tj
+ET
+1 g
+0 151.868 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 144.68 Tm
+0 g
+(                                                                        )Tj
+ET
+1 g
+0 142.852 351.069 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 135.664 Tm
+0 g
+(           mov  ax,1a00h          ;Function 1AH, sub-function 00H)Tj
+ET
+1 g
+0 133.836 259.251 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 126.649 Tm
+0 g
+(           int  10h               ;Call VGA-BIOS)Tj
+ET
+1 g
+0 124.82 291.657 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 117.633 Tm
+0 g
+(           cmp  al,1ah            ;Function supported?)Tj
+ET
+1 g
+0 115.804 286.256 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 108.617 Tm
+0 g
+(           jne  tvga_end          ;No --> End routine)Tj
+ET
+1 g
+0 106.788 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 99.601 Tm
+0 g
+(                                                                        )Tj
+ET
+1 g
+0 97.772 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 90.585 Tm
+0 g
+(           ;-- If function is supported, BL contains the code of the --)Tj
+ET
+1 g
+0 88.756 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 81.569 Tm
+0 g
+(           ;-- active video system, while BH contains the code of    --)Tj
+ET
+1 g
+0 79.74 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 72.553 Tm
+0 g
+(           ;-- the inactive video system                             --)Tj
+ET
+1 g
+0 70.724 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 63.537 Tm
+0 g
+(                                                                        )Tj
+ET
+1 g
+0 61.708 280.855 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 54.521 Tm
+0 g
+(           mov  cx,bx             ;Move result to CX)Tj
+ET
+1 g
+0 52.692 248.449 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 45.505 Tm
+0 g
+(           xor  bh,bh             ;Set BH to 0)Tj
+ET
+1 g
+0 43.676 307.861 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 36.489 Tm
+0 g
+(           or   ch,ch             ;Only one video system?)Tj
+ET
+1 g
+0 34.66 378.074 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 27.473 Tm
+0 g
+(           je   tvga_1            ;Yes --> Display first system's code)Tj
+ET
+1 g
+0 25.644 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 18.457 Tm
+0 g
+(                                                                        )Tj
+ET
+endstream
+endobj
+12 0 obj
+<<
+/ProcSet [/PDF /Text]
+/ColorSpace <</DefaultRGB 1 0 R>>
+/Font <<
+/F2 7 0 R
+>>
+>>
+endobj
+14 0 obj
+<<
+/Filter /LZWDecode
+/Width 77
+/Height 99
+/BitsPerComponent 8
+/ColorSpace [/Indexed /DeviceRGB 255 2 0 R]
+/Length 624
+>>
+stream
+Ä5‡P8"≤¨ÅAöà<2àDbQ8§IåFcQ∏„^/â¬ r(åíAè…a0∏¨*#ìI‰ÚòÑä-òAf3)DÜW
+ñI¶”i\≤çGûDÊêXM%áCi3*\é®K•∏u"ß™◊ÏU˚¬Å.ÆV®:•≤›d±Q'v¯ÕñÂ8ÆMnóYızw$¢^oqK¥ro7´ Øv\6¡}¨÷Ô6ãû:Ö¥⁄muö[	ê≠fi∏{^{¶‘@±òlÆ¶	ò“…rô<Ó∂Ÿ∞Œ”˚JÓ{WAÿ’ß5l;Æ€‰#›$øô∆–dÎºÀVìM∞ﬁÕp=∂/ë◊∏˜‚ºxŒ«É®ÚrÈû>s°·Ê∂ûèY‘¢˘jZ?ßÍ™,Ôã˛∂¿nÙ
+∫?–:6î∞à¸©kS¡K´‡ŒB®‘)≥ÔsÄêπÔc⁄≈;-ìÓ∞n<P¶¿Ì√‘‡EqKï≈ê&Â∏®”◊Cp‚,˝3.k$˝∆*õVÍ™.‰[,M√ZŒD*ÛÃGH‹%DíítÓH´túñ©“‘Fü@*ÃΩFÙK4CÒßH-“§ I/¥ò∏MLî∂˘3StºÂDJ{?OÛ∫ì–ÕS@®¬,Kˇ*@JƒDQ/ª¢ <ËÍ∑íÏ”í›<êRî3ÓøµåSøRŒıdòöL‘L;YTï¢f≥SSö∂–—î#ì[%≥•`2ˆ"8ﬂ«4íò¸‘v<hπ∫÷Z‘Ë/=M*ƒ◊(÷lõcSÛU/U:V‹ﬂq[≠{t∆SÃwQWì„}pCVUÈWG◊ƒ9}C0e(=ˆÙz/ò#«É"¢≤
+endstream
+endobj
+15 0 obj
+<<
+/Length 13402
+>>
+stream
+1 g
+0 792 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 784.813 Tm
+0 Tr
+0 g
+0 Tc
+0 Tw
+(           ;-- Convert code of second system --------------------------)Tj
+ET
+1 g
+0 782.984 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 775.797 Tm
+0 g
+(                                                                        )Tj
+ET
+1 g
+0 773.968 356.47 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 766.781 Tm
+0 g
+(           mov  bl,ch             ;Move second system's code to BL)Tj
+ET
+1 g
+0 764.952 291.657 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 757.765 Tm
+0 g
+(           add  bl,bl             ;Add offset to table)Tj
+ET
+1 g
+0 755.936 367.272 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 748.749 Tm
+0 g
+(           mov  ax,vios_tab[bx]   ;Get code from table and move into)Tj
+ET
+1 g
+0 746.92 286.256 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 739.733 Tm
+0 g
+(           mov  [di+2],ax         ;caller's structure)Tj
+ET
+1 g
+0 737.904 361.871 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 730.717 Tm
+0 g
+(           mov  bl,cl             ;Move first system's code into BL)Tj
+ET
+1 g
+0 728.888 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 721.701 Tm
+0 g
+(                                                                        )Tj
+ET
+1 g
+0 719.872 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 712.685 Tm
+0 g
+(           ;-- Convert code of second system --------------------------)Tj
+ET
+1 g
+0 710.857 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 703.669 Tm
+0 g
+(                                                                        )Tj
+ET
+1 g
+0 701.841 291.657 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 694.653 Tm
+0 g
+(tvga_1:    add  bl,bl             ;Add offset to table)Tj
+ET
+1 g
+0 692.825 291.657 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 685.637 Tm
+0 g
+(           mov  ax,vios_tab[bx]   ;Get code from table)Tj
+ET
+1 g
+0 683.809 361.871 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 676.621 Tm
+0 g
+(           mov  [di],ax           ;and move into caller's structure)Tj
+ET
+1 g
+0 674.793 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 667.605 Tm
+0 g
+(                                                                        )Tj
+ET
+1 g
+0 665.777 264.652 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 658.589 Tm
+0 g
+(           mov  frame.cga_possi,0 ;CGA test fail?)Tj
+ET
+1 g
+0 656.761 264.652 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 649.574 Tm
+0 g
+(           mov  frame.ega_possi,0 ;EGA test fail?)Tj
+ET
+1 g
+0 647.745 264.652 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 640.558 Tm
+0 g
+(           mov  frame.mono_possi,0 ;Test for mono)Tj
+ET
+1 g
+0 638.729 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 631.542 Tm
+0 g
+(                                                                        )Tj
+ET
+1 g
+0 629.713 334.866 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 622.526 Tm
+0 g
+(           mov  bx,di             ;Address of active structure)Tj
+ET
+1 g
+0 620.697 324.064 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 613.51 Tm
+0 g
+(           cmp  byte ptr [bx],MDA ;Monochrome system online?)Tj
+ET
+1 g
+0 611.681 340.267 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 604.494 Tm
+0 g
+(           je   do_tmono          ;Yes --> Execute MDA/HGC test)Tj
+ET
+1 g
+0 602.665 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 595.478 Tm
+0 g
+(                                                                        )Tj
+ET
+1 g
+0 593.649 345.668 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 586.462 Tm
+0 g
+(           add  bx,2              ;Address of inactive structure)Tj
+ET
+1 g
+0 584.633 324.064 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 577.446 Tm
+0 g
+(           cmp  byte ptr [bx],MDA ;Monochrome system online?)Tj
+ET
+1 g
+0 575.617 286.256 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 568.43 Tm
+0 g
+(           jne  tvga_end          ;No --> End routine)Tj
+ET
+1 g
+0 566.601 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 559.414 Tm
+0 g
+(                                                                        )Tj
+ET
+1 g
+0 557.585 307.861 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 550.398 Tm
+0 g
+(do_tmono:  mov  word ptr [bx],0   ;Emulate if this system)Tj
+ET
+1 g
+0 548.569 270.053 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 541.382 Tm
+0 g
+(                                  ;isn't available)Tj
+ET
+1 g
+0 539.553 313.262 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 532.366 Tm
+0 g
+(           mov  frame.mono_possi,1;Execute monochrome test)Tj
+ET
+1 g
+0 530.538 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 523.35 Tm
+0 g
+(                                                                        )Tj
+ET
+1 g
+0 521.522 275.454 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 514.334 Tm
+0 g
+(tvga_end:  ret                    ;Return to caller)Tj
+ET
+1 g
+0 512.506 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 505.318 Tm
+0 g
+(                                                                        )Tj
+ET
+1 g
+0 503.49 81.016 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 496.302 Tm
+0 g
+(test_vga   endp)Tj
+ET
+1 g
+0 494.474 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 487.286 Tm
+0 g
+(                                                                        )Tj
+ET
+1 g
+0 485.458 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 478.271 Tm
+0 g
+(;----------------------------------------------------------------------)Tj
+ET
+1 g
+0 476.442 302.46 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 469.255 Tm
+0 g
+(;-- TEST_EGA: Determine whether an EGA card is installed)Tj
+ET
+1 g
+0 467.426 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 460.239 Tm
+0 g
+(                                                                        )Tj
+ET
+1 g
+0 458.41 108.021 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 451.223 Tm
+0 g
+(test_ega   proc near)Tj
+ET
+1 g
+0 449.394 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 442.207 Tm
+0 g
+(                                                                        )Tj
+ET
+1 g
+0 440.378 253.85 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 433.191 Tm
+0 g
+(           mov  ah,12h            ;Function 12H)Tj
+ET
+1 g
+0 431.362 275.454 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 424.175 Tm
+0 g
+(           mov  bl,10h            ;Sub-function 10H)Tj
+ET
+1 g
+0 422.346 259.251 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 415.159 Tm
+0 g
+(           int  10h               ;Call EGA-BIOS)Tj
+ET
+1 g
+0 413.33 334.866 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 406.143 Tm
+0 g
+(           cmp  bl,10h            ;Is this function supported?)Tj
+ET
+1 g
+0 404.314 286.256 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 397.127 Tm
+0 g
+(           je   tega_end          ;No --> End routine)Tj
+ET
+1 g
+0 395.298 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 388.111 Tm
+0 g
+(                                                                        )Tj
+ET
+1 g
+0 386.282 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 379.095 Tm
+0 g
+(           ;-- If the function IS supported, CL contains the        ---)Tj
+ET
+1 g
+0 377.266 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 370.079 Tm
+0 g
+(           ;-- EGA card DIP switch settings                         ---)Tj
+ET
+1 g
+0 368.25 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 361.063 Tm
+0 g
+(                                                                        )Tj
+ET
+1 g
+0 359.234 313.262 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 352.047 Tm
+0 g
+(           mov  bl,cl             ;Move DIP switches to BL)Tj
+ET
+1 g
+0 350.219 356.47 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 343.031 Tm
+0 g
+(           shr  bl,1              ;Shift one position to the right)Tj
+ET
+1 g
+0 341.203 297.059 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 334.015 Tm
+0 g
+(           xor  bh,bh             ;Index high byte to 0)Tj
+ET
+1 g
+0 332.187 307.861 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 324.999 Tm
+0 g
+(           mov  ah,ega_dips[bx]   ;Get element from table)Tj
+ET
+1 g
+0 323.171 286.256 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 315.983 Tm
+0 g
+(           mov  al,EGA            ;Is it an EGA card?)Tj
+ET
+1 g
+0 314.155 334.866 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 306.967 Tm
+0 g
+(           call found_it          ;Transfer data to the vector)Tj
+ET
+1 g
+0 305.139 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 297.952 Tm
+0 g
+(                                                                        )Tj
+ET
+1 g
+0 296.123 313.262 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 288.936 Tm
+0 g
+(           cmp  ah,MONO           ;Mono monitor connected?)Tj
+ET
+1 g
+0 287.107 307.861 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 279.92 Tm
+0 g
+(           je   is_mono           ;Yes --> Not MDA or HGC)Tj
+ET
+1 g
+0 278.091 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 270.904 Tm
+0 g
+(                                                                        )Tj
+ET
+1 g
+0 269.075 297.059 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 261.888 Tm
+0 g
+(           mov  frame.cga_possi,0 ;No CGA card possible)Tj
+ET
+1 g
+0 260.059 248.449 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 252.872 Tm
+0 g
+(           jmp  short tega_end    ;End routine)Tj
+ET
+1 g
+0 251.043 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 243.856 Tm
+0 g
+(                                                                        )Tj
+ET
+1 g
+0 242.027 372.673 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 234.84 Tm
+0 g
+(is_mono:   mov  frame.mono_possi,0;EGA can either emulate MDA or HGC,)Tj
+ET
+1 g
+0 233.011 334.866 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 225.824 Tm
+0 g
+(                                  ;if mono monitor is attached)Tj
+ET
+1 g
+0 223.995 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 216.808 Tm
+0 g
+(                                                                        )Tj
+ET
+1 g
+0 214.979 264.652 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 207.792 Tm
+0 g
+(tega_end:  ret                    ;Back to caller)Tj
+ET
+1 g
+0 205.963 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 198.776 Tm
+0 g
+(                                                                        )Tj
+ET
+1 g
+0 196.947 81.016 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 189.76 Tm
+0 g
+(test_ega   endp)Tj
+ET
+1 g
+0 187.931 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 180.744 Tm
+0 g
+(                                                                        )Tj
+ET
+1 g
+0 178.915 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 171.728 Tm
+0 g
+(;----------------------------------------------------------------------)Tj
+ET
+1 g
+0 169.9 302.46 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 162.712 Tm
+0 g
+(;-- TEST_CGA: Determines whether a CGA card is installed)Tj
+ET
+1 g
+0 160.884 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 153.696 Tm
+0 g
+(                                                                        )Tj
+ET
+1 g
+0 151.868 108.021 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 144.68 Tm
+0 g
+(test_cga   proc near)Tj
+ET
+1 g
+0 142.852 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 135.664 Tm
+0 g
+(                                                                        )Tj
+ET
+1 g
+0 133.836 378.074 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 126.649 Tm
+0 g
+(           mov  dx,3D4h           ;Port addr. of CGA's CRTC addr. reg.)Tj
+ET
+1 g
+0 124.82 340.267 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 117.633 Tm
+0 g
+(           call test_6845         ;Test for installed 6845 CRTC)Tj
+ET
+1 g
+0 115.804 270.053 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 108.617 Tm
+0 g
+(           jc   tega_end          ;No --> End test)Tj
+ET
+1 g
+0 106.788 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 99.601 Tm
+0 g
+(                                                                        )Tj
+ET
+1 g
+0 97.772 302.46 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 90.585 Tm
+0 g
+(           mov  al,CGA            ;Yes --> CGA installed)Tj
+ET
+1 g
+0 88.756 307.861 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 81.569 Tm
+0 g
+(           mov  ah,COLOR          ;CGA uses color monitor)Tj
+ET
+1 g
+0 79.74 313.262 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 72.553 Tm
+0 g
+(           jmp  found_it          ;Transfer data to vector)Tj
+ET
+1 g
+0 70.724 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 63.537 Tm
+0 g
+(                                                                        )Tj
+ET
+1 g
+0 61.708 81.016 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 54.521 Tm
+0 g
+(test_cga   endp)Tj
+ET
+1 g
+0 52.692 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 45.505 Tm
+0 g
+(                                                                        )Tj
+ET
+1 g
+0 43.676 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 36.489 Tm
+0 g
+(;----------------------------------------------------------------------)Tj
+ET
+1 g
+0 34.66 221.444 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 27.473 Tm
+0 g
+(;-- TEST_MONO: Checks for MDA or HGC card)Tj
+ET
+1 g
+0 25.644 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 18.457 Tm
+0 g
+(                                                                        )Tj
+ET
+endstream
+endobj
+16 0 obj
+<<
+/ProcSet [/PDF /Text]
+/ColorSpace <</DefaultRGB 1 0 R>>
+/Font <<
+/F2 7 0 R
+>>
+>>
+endobj
+18 0 obj
+<<
+/Filter /LZWDecode
+/Width 77
+/Height 99
+/BitsPerComponent 8
+/ColorSpace [/Indexed /DeviceRGB 255 2 0 R]
+/Length 597
+>>
+stream
+Ä+çx	Å5·P∏d6àDbQN-åFbqXî"è¡·pò$é5éDcÚ4z+ÉÀ$Òπö0ÇÃÁPÈLB$áH`”)‹û{E§Rgëÿ,Êù¶“®¥zïVwTÖPÊ3y˝>K9´E&¥I"≥%∞∆+ât˙€6¥ƒ≠u´%fÕu∏√Ìt[≈Ê{ø`aX¥∆hØ‘+uŒ£]≈„Ï∂Eß}¡N∞ôõçŒœîóŸ§VÀæ	¢∑euY∆æüW/ƒÎÛôÍ˝2Iò”O≥˚j3YÉ›lx4≈ÜÁP†ht{˚◊3Y¥∑Úµ<ŒÜoü‰Û≥|ÍWoπHäË.ó['çΩõtaõ{gÆÔÊ£pi€™nÉ©ﬂ¡ kæè«É˙ø;œ˚‚≥µèÑï-Ì¸£™
+·/É,˝≤0í3 ¬»≥™Ï≤jÛÒ¡{ÿ˝´N2kΩÕT√*L1¢-r°@å;f˘6N√JÔ≈ÒÉöÎ∏N#ˇƒs˙πlÃ{B2.òI“R∆¶7q[ª&?“¬ØFnCﬁ— …CR‘HOõ|ÁÀí£ÏÓIr”[.<ä{5≥©!,≤$‹ÕOiú⁄ïOD˙ç?Sªã3LèΩ∂ÔÂÖœÚ≈#&RqÛN†91¥	A≠¨hëL*≠+P´=E‘qk=DÃ¨LIDŒªƒÆ+k¥KHc◊<¥âksGÃV4·¢…bdÒ÷uÖNÌçìU”§Î(∂÷å?e£oµì=’0Õª[ï√TÆïãÃÒΩ©∞÷›ql,WÇ +  
+endstream
+endobj
+19 0 obj
+<<
+/Length 13276
+>>
+stream
+1 g
+0 792 108.021 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 784.813 Tm
+0 Tr
+0 g
+0 Tc
+0 Tw
+(test_mono  proc near)Tj
+ET
+1 g
+0 782.984 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 775.797 Tm
+0 g
+(                                                                        )Tj
+ET
+1 g
+0 773.968 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 766.781 Tm
+0 g
+(           mov  dx,3B4h           ;Port addr. of MONO's CRTC addr. reg.)Tj
+ET
+1 g
+0 764.952 340.267 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 757.765 Tm
+0 g
+(           call test_6845         ;Test for installed 6845 CRTC)Tj
+ET
+1 g
+0 755.936 270.053 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 748.749 Tm
+0 g
+(           jc   tega_end          ;No --> End test)Tj
+ET
+1 g
+0 746.92 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 739.733 Tm
+0 g
+(                                                                        )Tj
+ET
+1 g
+0 737.904 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 730.717 Tm
+0 g
+(           ;-- Monochrome video card installed ------------------------)Tj
+ET
+1 g
+0 728.888 81.016 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 721.701 Tm
+0 g
+(           ;-- )Tj
+ET
+1 g
+0 719.872 318.663 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 712.685 Tm
+0 g
+(           mov  dl,0BAh           ;MONO status port at 3BAH)Tj
+ET
+1 g
+0 710.857 275.454 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 703.669 Tm
+0 g
+(           in   al,dx             ;Read status port)Tj
+ET
+1 g
+0 701.841 286.256 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 694.653 Tm
+0 g
+(           and  al,80h            ;Separate bit 7 and)Tj
+ET
+1 g
+0 692.825 243.048 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 685.637 Tm
+0 g
+(           mov  ah,al             ;move to AH)Tj
+ET
+1 g
+0 683.809 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 676.621 Tm
+0 g
+(                                                                        )Tj
+ET
+1 g
+0 674.793 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 667.605 Tm
+0 g
+(           ;-- If the contents of bit 7 in the status port change   ---)Tj
+ET
+1 g
+0 665.777 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 658.589 Tm
+0 g
+(           ;-- during the following readings, it is handled as an   ---)Tj
+ET
+1 g
+0 656.761 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 649.574 Tm
+0 g
+(           ;-- HGC                                                  ---)Tj
+ET
+1 g
+0 647.745 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 640.558 Tm
+0 g
+(                                                                        )Tj
+ET
+1 g
+0 638.729 345.668 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 631.542 Tm
+0 g
+(           mov  cx,8000h          ;Maximum 32768 loop executions)Tj
+ET
+1 g
+0 629.713 275.454 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 622.526 Tm
+0 g
+(test_hgc:  in   al,dx             ;Read status port)Tj
+ET
+1 g
+0 620.697 259.251 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 613.51 Tm
+0 g
+(           and  al,80h            ;Isolate bit 7)Tj
+ET
+1 g
+0 611.681 280.855 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 604.494 Tm
+0 g
+(           cmp  al,ah             ;Contents changed?)Tj
+ET
+1 g
+0 602.665 280.855 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 595.478 Tm
+0 g
+(           jne  is_hgc            ;Bit 7 = 1 --> HGC)Tj
+ET
+1 g
+0 593.649 232.246 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 586.462 Tm
+0 g
+(           loop test_hgc          ;Continue)Tj
+ET
+1 g
+0 584.633 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 577.446 Tm
+0 g
+(                                                                        )Tj
+ET
+1 g
+0 575.617 286.256 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 568.43 Tm
+0 g
+(           mov  al,MDA            ;Bit 7 <> 1 --> MDA)Tj
+ET
+1 g
+0 566.601 264.652 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 559.414 Tm
+0 g
+(           jmp  set_mono          ;Set parameters)Tj
+ET
+1 g
+0 557.585 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 550.398 Tm
+0 g
+(                                                                        )Tj
+ET
+1 g
+0 548.569 280.855 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 541.382 Tm
+0 g
+(is_hgc:    mov  al,HGC            ;Bit 7 = 1 --> HGC)Tj
+ET
+1 g
+0 539.553 351.069 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 532.366 Tm
+0 g
+(set_mono:  mov  ah,MONO           ;MDA and HGC set as mono screen)Tj
+ET
+1 g
+0 530.538 264.652 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 523.35 Tm
+0 g
+(           jmp  found_it          ;Set parameters)Tj
+ET
+1 g
+0 521.522 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 514.334 Tm
+0 g
+(                                                                        )Tj
+ET
+1 g
+0 512.506 81.016 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 505.318 Tm
+0 g
+(test_mono  endp)Tj
+ET
+1 g
+0 503.49 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 496.302 Tm
+0 g
+(                                                                        )Tj
+ET
+1 g
+0 494.474 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 487.286 Tm
+0 g
+(;----------------------------------------------------------------------)Tj
+ET
+1 g
+0 485.458 345.668 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 478.271 Tm
+0 g
+(;-- TEST_6845: Returns set carry flag if 6845 doesn't lie in the)Tj
+ET
+1 g
+0 476.442 178.235 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 469.255 Tm
+0 g
+(;--            port address in DX)Tj
+ET
+1 g
+0 467.426 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 460.239 Tm
+0 g
+(                                                                        )Tj
+ET
+1 g
+0 458.41 108.021 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 451.223 Tm
+0 g
+(test_6845  proc near)Tj
+ET
+1 g
+0 449.394 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 442.207 Tm
+0 g
+(                                                                        )Tj
+ET
+1 g
+0 440.378 253.85 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 433.191 Tm
+0 g
+(           mov  al,0Ah            ;Register 0AH)Tj
+ET
+1 g
+0 431.362 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 424.175 Tm
+0 g
+(           out  dx,al             ;Register number in CRTC address reg.)Tj
+ET
+1 g
+0 422.346 340.267 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 415.159 Tm
+0 g
+(           inc  dx                ;DX now in CRTC data register)Tj
+ET
+1 g
+0 413.33 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 406.143 Tm
+0 g
+(                                                                        )Tj
+ET
+1 g
+0 404.314 340.267 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 397.127 Tm
+0 g
+(           in   al,dx             ;Get contents of register 0AH)Tj
+ET
+1 g
+0 395.298 264.652 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 388.111 Tm
+0 g
+(           mov  ah,al             ;and move to AH)Tj
+ET
+1 g
+0 386.282 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 379.095 Tm
+0 g
+(                                                                        )Tj
+ET
+1 g
+0 377.266 237.647 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 370.079 Tm
+0 g
+(           mov  al,4Fh            ;Any value)Tj
+ET
+1 g
+0 368.25 302.46 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 361.063 Tm
+0 g
+(           out  dx,al             ;Write to register 0AH)Tj
+ET
+1 g
+0 359.234 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 352.047 Tm
+0 g
+(                                                                        )Tj
+ET
+1 g
+0 350.219 318.663 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 343.031 Tm
+0 g
+(           mov  cx,100            ;Short wait loop to which)Tj
+ET
+1 g
+0 341.203 264.652 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 334.015 Tm
+0 g
+(waitforit: loop waitforit         ;6845 can react)Tj
+ET
+1 g
+0 332.187 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 324.999 Tm
+0 g
+(                                                                        )Tj
+ET
+1 g
+0 323.171 345.668 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 315.983 Tm
+0 g
+(           in   al,dx             ;Read contents of register 0AH)Tj
+ET
+1 g
+0 314.155 286.256 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 306.967 Tm
+0 g
+(           xchg al,ah             ;Exchange Ah and AL)Tj
+ET
+1 g
+0 305.139 243.048 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 297.952 Tm
+0 g
+(           out  dx,al             ;Send value)Tj
+ET
+1 g
+0 296.123 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 288.936 Tm
+0 g
+(                                                                        )Tj
+ET
+1 g
+0 287.107 318.663 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 279.92 Tm
+0 g
+(           cmp  ah,4Fh            ;Written value been read?)Tj
+ET
+1 g
+0 278.091 275.454 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 270.904 Tm
+0 g
+(           je   t6845_end         ;Yes --> End test)Tj
+ET
+1 g
+0 269.075 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 261.888 Tm
+0 g
+(                                                                        )Tj
+ET
+1 g
+0 260.059 302.46 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 252.872 Tm
+0 g
+(           stc                    ;No --> Set carry flag)Tj
+ET
+1 g
+0 251.043 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 243.856 Tm
+0 g
+(                                                                        )Tj
+ET
+1 g
+0 242.027 264.652 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 234.84 Tm
+0 g
+(t6845_end: ret                    ;Back to caller)Tj
+ET
+1 g
+0 233.011 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 225.824 Tm
+0 g
+(                                                                        )Tj
+ET
+1 g
+0 223.995 81.016 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 216.808 Tm
+0 g
+(test_6845  endp)Tj
+ET
+1 g
+0 214.979 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 207.792 Tm
+0 g
+(                                                                        )Tj
+ET
+1 g
+0 205.963 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 198.776 Tm
+0 g
+(;----------------------------------------------------------------------)Tj
+ET
+1 g
+0 196.947 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 189.76 Tm
+0 g
+(;-- FOUND_IT: Transfers type of video card to AL and type of       ----)Tj
+ET
+1 g
+0 187.931 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 180.744 Tm
+0 g
+(;--           monitor in AH in the video vector                    ----)Tj
+ET
+1 g
+0 178.915 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 171.728 Tm
+0 g
+(                                                                        )Tj
+ET
+1 g
+0 169.9 108.021 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 162.712 Tm
+0 g
+(found_it   proc near)Tj
+ET
+1 g
+0 160.884 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 153.696 Tm
+0 g
+(                                                                        )Tj
+ET
+1 g
+0 151.868 334.866 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 144.68 Tm
+0 g
+(           mov bx,di              ;Address of active structure)Tj
+ET
+1 g
+0 142.852 351.069 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 135.664 Tm
+0 g
+(           cmp word ptr [bx],0    ;Video system already  onboard?)Tj
+ET
+1 g
+0 133.836 361.871 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 126.649 Tm
+0 g
+(           je  set_data           ;No --> Data in  active structure)Tj
+ET
+1 g
+0 124.82 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 117.633 Tm
+0 g
+(                                                                        )Tj
+ET
+1 g
+0 115.804 372.673 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 108.617 Tm
+0 g
+(           add bx,2               ;Yes --> Inactive structure address)Tj
+ET
+1 g
+0 106.788 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 99.601 Tm
+0 g
+(                                                                        )Tj
+ET
+1 g
+0 97.772 313.262 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 90.585 Tm
+0 g
+(set_data:  mov [bx],ax            ;Place data in structure)Tj
+ET
+1 g
+0 88.756 264.652 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 81.569 Tm
+0 g
+(           ret                    ;Back to caller)Tj
+ET
+1 g
+0 79.74 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 72.553 Tm
+0 g
+(                                                                        )Tj
+ET
+1 g
+0 70.724 81.016 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 63.537 Tm
+0 g
+(found_it   endp)Tj
+ET
+1 g
+0 61.708 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 54.521 Tm
+0 g
+(                                                                        )Tj
+ET
+1 g
+0 52.692 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 45.505 Tm
+0 g
+(;----------------------------------------------------------------------)Tj
+ET
+1 g
+0 43.676 388.877 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 36.489 Tm
+0 g
+(                                                                        )Tj
+ET
+1 g
+0 34.66 291.657 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 27.473 Tm
+0 g
+(code       ends                   ;End of code segment)Tj
+ET
+1 g
+0 25.644 264.652 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 18.457 Tm
+0 g
+(           end                    ;End of program)Tj
+ET
+endstream
+endobj
+20 0 obj
+<<
+/ProcSet [/PDF /Text]
+/ColorSpace <</DefaultRGB 1 0 R>>
+/Font <<
+/F2 7 0 R
+>>
+>>
+endobj
+22 0 obj
+<<
+/Filter /LZWDecode
+/Width 77
+/Height 99
+/BitsPerComponent 8
+/ColorSpace [/Indexed /DeviceRGB 255 2 0 R]
+/Length 265
+>>
+stream
+Ä5‡P8$ÑBaP∏RàDbPhtN-å5‚±ò‰vèHc“	ñ/$ìJbâT∂,óL`ì	î i5óMÁ©‘ÓM=üH®qC£Fiô=2cKßD™]RyVî‘Î⁄‹ñµ]É◊Ï[ée≥F≠1ÀEö€c∑ÿ.5€ùnÎXª’Ø5K›F˚Nø”04úD√–q3Ï\ÔGµ“≤1å|◊+6…”s1<Ω?7úœ‘¥1ÏÁGU”√4≤›]_S÷÷u˚ùsk€Ó71MﬁÛ{3ﬂ80-åˇáƒ„⁄∏¸Z˜'ôBÁty}.>C÷¢Ù˚]^ß±Ô€;ªˇKéVÄÄ
+endstream
+endobj
+23 0 obj
+<<
+/Length 0
+>>
+stream
+endstream
+endobj
+24 0 obj
+<<
+/ProcSet [/PDF]
+/ColorSpace <</DefaultRGB 1 0 R>>
+>>
+endobj
+7 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F2
+/Encoding 25 0 R
+/BaseFont /Courier
+>>
+endobj
+25 0 obj
+<<
+/Type /Encoding
+/Differences [
+ 0/grave/acute/circumflex/tilde/macron/breve/dotaccent/dieresis
+/ring/cedilla/hungarumlaut/ogonek/caron/dotlessi 39/quotesingle 96/grave
+ 127/bullet/bullet/bullet/quotesinglbase/florin/quotedblbase/ellipsis/dagger
+/daggerdbl/circumflex/perthousand/Scaron/guilsinglleft/OE/bullet/bullet
+/bullet/bullet/quoteleft/quoteright/quotedblleft/quotedblright/bullet/endash
+/emdash/tilde/trademark/scaron/guilsinglright/oe/bullet/bullet
+/Ydieresis/space 164/currency 166/brokenbar 168/dieresis/copyright/ordfeminine 172/logicalnot
+/hyphen/registered/macron/degree/plusminus/twosuperior/threesuperior/acute
+/mu 183/periodcentered/cedilla/onesuperior/ordmasculine 188/onequarter/onehalf/threequarters
+ 192/Agrave/Aacute/Acircumflex/Atilde/Adieresis/Aring/AE/Ccedilla
+/Egrave/Eacute/Ecircumflex/Edieresis/Igrave/Iacute/Icircumflex/Idieresis
+/Eth/Ntilde/Ograve/Oacute/Ocircumflex/Otilde/Odieresis/multiply
+/Oslash/Ugrave/Uacute/Ucircumflex/Udieresis/Yacute/Thorn/germandbls
+/agrave/aacute/acircumflex/atilde/adieresis/aring/ae/ccedilla
+/egrave/eacute/ecircumflex/edieresis/igrave/iacute/icircumflex/idieresis
+/eth/ntilde/ograve/oacute/ocircumflex/otilde/odieresis/divide
+/oslash/ugrave/uacute/ucircumflex/udieresis/yacute/thorn/ydieresis
+]
+>>
+endobj
+3 0 obj
+<<
+/Type /Page
+/Parent 8 0 R
+/Resources 6 0 R
+/Contents 5 0 R
+/Thumb 4 0 R
+>>
+endobj
+9 0 obj
+<<
+/Type /Page
+/Parent 8 0 R
+/Resources 12 0 R
+/Contents 11 0 R
+/Thumb 10 0 R
+>>
+endobj
+13 0 obj
+<<
+/Type /Page
+/Parent 8 0 R
+/Resources 16 0 R
+/Contents 15 0 R
+/Thumb 14 0 R
+>>
+endobj
+17 0 obj
+<<
+/Type /Page
+/Parent 8 0 R
+/Resources 20 0 R
+/Contents 19 0 R
+/Thumb 18 0 R
+>>
+endobj
+21 0 obj
+<<
+/Type /Page
+/Parent 8 0 R
+/Resources 24 0 R
+/Contents 23 0 R
+/Thumb 22 0 R
+>>
+endobj
+8 0 obj
+<<
+/Type /Pages
+/Kids [3 0 R 9 0 R 13 0 R 17 0 R 21 0 R ]
+/Count 5
+/MediaBox [0 0 612 792 ]
+>>
+endobj
+26 0 obj
+<<
+/Type /Catalog
+/Pages 8 0 R
+>>
+endobj
+27 0 obj
+<<
+/CreationDate (D:19960122135531)
+/Producer (Acrobat Distiller 2.0 for Windows)
+>>
+endobj
+xref
+0 28
+0000000000 65535 f
+0000000017 00000 n
+0000000182 00000 n
+0000060148 00000 n
+0000000736 00000 n
+0000001510 00000 n
+0000014985 00000 n
+0000058742 00000 n
+0000060673 00000 n
+0000060250 00000 n
+0000015093 00000 n
+0000015911 00000 n
+0000029496 00000 n
+0000060355 00000 n
+0000029605 00000 n
+0000030396 00000 n
+0000043858 00000 n
+0000060461 00000 n
+0000043967 00000 n
+0000044731 00000 n
+0000058067 00000 n
+0000060567 00000 n
+0000058176 00000 n
+0000058608 00000 n
+0000058664 00000 n
+0000058846 00000 n
+0000060791 00000 n
+0000060847 00000 n
+trailer
+<<
+/Size 28
+/Root 26 0 R
+/Info 27 0 R
+/ID [<8ddf12152fdc30d99a13603d2d4c093a><8ddf12152fdc30d99a13603d2d4c093a>]
+>>
+startxref
+60954
+%%EOF
+26 0 obj
+<< 
+/Type /Catalog 
+/Pages 8 0 R 
+/Outlines 28 0 R 
+/OpenAction [ 3 0 R /FitBH -32768 ] 
+>> 
+endobj
+27 0 obj
+<< 
+/CreationDate (D:19960122135531)
+/Producer (Acrobat Distiller 2.0 for Windows)
+/ModDate (D:19960122155520)
+>> 
+endobj
+28 0 obj
+<< 
+/Count 0 
+/Type /Outlines 
+>> 
+endobj
+xref
+0 1 
+0000000000 65535 f
+26 3 
+0000061682 00000 n
+0000061799 00000 n
+0000061937 00000 n
+trailer
+<<
+/Size 29
+/Info 27 0 R 
+/Root 26 0 R 
+/Prev 60954 
+/ID[<8ddf12152fdc30d99a13603d2d4c093a><fc594936c9185f648be04fe56ddd5a7f>]
+>>
+startxref
+61994
+%%EOF

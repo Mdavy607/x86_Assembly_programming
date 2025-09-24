@@ -1,0 +1,1451 @@
+
+
+<HTML>
+<HEAD>
+<META name=vsisbn content="155622429x">
+<META name=vstitle content="Developing Utilities in Assembly Language">
+<META name=vsauthor content="Deborah L. Cooper">
+<META name=vspublisher content="Wordware Publishing, Inc.">
+<META name=vspubdate content="06/01/94">
+<META name=vscategory content="Programming Languages: Assembler">
+
+
+
+
+
+<TITLE>Developing Utilities in Assembly Language:Appendix B IBM PC Character Set</TITLE>
+<!-- BEGIN HEADER -->
+<META NAME="ROBOTS" CONTENT="NOINDEX, NOFOLLOW">
+<SCRIPT>
+<!--
+function displayWindow(url, width, height) {
+        var Win = window.open(url,"displayWindow",'width=' + width +
+',height=' + height + ',resizable=1,scrollbars=yes');
+}
+//-->
+</SCRIPT>
+
+<!-- HEADER -->
+<STYLE type="text/css">
+<!--
+A:hover { color:red }
+-->
+</STYLE>
+
+<!-- HEADER -->
+<STYLE type="text/css"> 
+ <!--
+ A:hover  {
+ 	color : Red;
+ }
+ -->
+ </STYLE>
+
+<script language="JavaScript1.2">
+<!--
+function checkForQuery(fm) {
+  /* get the query value */
+  var i = escape(fm.query.value);
+  if (i == "") {
+      alert('Please enter a search word or phrase');
+      return false;
+  }                  /* query is blank, dont run the .jsp file */
+  else return true;  /* execute the .jsp file */
+}
+//-->
+</script>
+
+</HEAD>
+<body background="back.jpg" tppabs="http://corpitk.earthweb.com/images/back.jpg" bgcolor="#FFFFFF" link="#003399" alink="#FF0000" vlink="#003399" topmargin=0 leftmargin=0 marginheight=0 marginwidth=0>
+
+<table bgcolor="#003366" width="100%" border="0" cellpadding="0" cellspacing="0">
+	<tr>
+		<td height="95" bgcolor="#003366">&nbsp;&nbsp;&nbsp;<a href="javascript:if(confirm('http://www.earthweb.com/  \n\nThis file was not retrieved by Teleport Pro, because it is addressed on a domain or path outside the boundaries set for its Starting Address.  \n\nDo you want to open it from the server?'))window.location='http://www.earthweb.com/'" tppabs="http://www.earthweb.com/" target="resource window"><img src="ew_logo.jpg" tppabs="http://corpitk.earthweb.com/images/ew_logo.jpg" width="109" height="93" alt="EarthWeb" border="0"></a>&nbsp;&nbsp;&nbsp;</td>
+
+				<td height="95" bgcolor="#003366">
+				<table>
+				<tr valign="top">
+				<td nowrap>&nbsp;&nbsp;
+				<!--  Begin Ads area=itk.search aamsz=468x60 //-->
+<a href="javascript:if(confirm('http://www.datamation.com/  \n\nThis file was not retrieved by Teleport Pro, because it is addressed on a domain or path outside the boundaries set for its Starting Address.  \n\nDo you want to open it from the server?'))window.location='http://www.datamation.com/'" tppabs="http://www.datamation.com/" target="ad_win"><img src="datamation_house_altgif.gif" tppabs="http://corpitk.earthweb.com/images/ads/datamation_house_altgif.gif" width=468 height=60 border=0 alt="datamation.com"></a>
+<!-- area=itk.search aamsz=468x60 End Ads //-->
+				</td>
+				<td bgcolor="#003366">
+		<!--  Begin Ads area=itk.search aamsz=160x60 //-->
+<a href="javascript:if(confirm('http://www.earthweb.com/  \n\nThis file was not retrieved by Teleport Pro, because it is addressed on a domain or path outside the boundaries set for its Starting Address.  \n\nDo you want to open it from the server?'))window.location='http://www.earthweb.com/'" tppabs="http://www.earthweb.com/" target="ad_win"><img src="earthweb_sponsorship160x60.gif" tppabs="http://corpitk.earthweb.com/images/ads/earthweb_sponsorship160x60.gif" width=160 height=60 border=0 alt="Brought to you by EarthWeb"></a>
+<!-- area=itk.search aamsz=160x60 End Ads //-->
+			</td>
+		</tr>
+		</table>
+		<br>
+		</td>
+		</tr>
+</table>
+
+<!-- END HEADER -->
+
+<!-- BEGIN SUB HEADER -->
+
+	<table bgcolor="#003366" cellpadding="0" cellspacing="0" border="0" width="100%">
+
+<!-- ITK TOPNAV -->
+	
+	<tr>
+		<td align="left" valign="top" nowrap><a href="javascript:if(confirm('http://corpitk.earthweb.com/  \n\nThis file was not retrieved by Teleport Pro, because it is addressed on a domain or path outside the boundaries set for its Starting Address.  \n\nDo you want to open it from the server?'))window.location='http://corpitk.earthweb.com/'" tppabs="http://corpitk.earthweb.com/"><img src="home_off.gif" tppabs="http://corpitk.earthweb.com/images/top_tabs/home_off.gif" alt="Home" border="0"></a><a href="javascript:if(confirm('http://corpitk.earthweb.com/content/corp.html  \n\nThis file was not retrieved by Teleport Pro, because it is addressed on a domain or path outside the boundaries set for its Starting Address.  \n\nDo you want to open it from the server?'))window.location='http://corpitk.earthweb.com/content/corp.html'" tppabs="http://corpitk.earthweb.com/content/corp.html"><img src="subscribe.gif" tppabs="http://corpitk.earthweb.com/images/top_tabs/subscribe.gif" alt="Subscribe" border="0"></a><a href="javascript:if(confirm('http://corpitk.earthweb.com/search/  \n\nThis file was not retrieved by Teleport Pro, because it is addressed on a domain or path outside the boundaries set for its Starting Address.  \n\nDo you want to open it from the server?'))window.location='http://corpitk.earthweb.com/search/'" tppabs="http://corpitk.earthweb.com/search/"><img src="search.gif" tppabs="http://corpitk.earthweb.com/images/top_tabs/search.gif" alt="Search" border="0"></a><a href="javascript:if(confirm('http://corpitk.earthweb.com/faq/faq.html  \n\nThis file was not retrieved by Teleport Pro, because it is addressed on a domain or path outside the boundaries set for its Starting Address.  \n\nDo you want to open it from the server?'))window.location='http://corpitk.earthweb.com/faq/faq.html'" tppabs="http://corpitk.earthweb.com/faq/faq.html"><img src="faq.gif" tppabs="http://corpitk.earthweb.com/images/top_tabs/faq.gif" alt="FAQ" border="0"></a><a href="javascript:if(confirm('http://corpitk.earthweb.com/sitemap.html  \n\nThis file was not retrieved by Teleport Pro, because it is addressed on a domain or path outside the boundaries set for its Starting Address.  \n\nDo you want to open it from the server?'))window.location='http://corpitk.earthweb.com/sitemap.html'" tppabs="http://corpitk.earthweb.com/sitemap.html"><img src="sitemap.gif" tppabs="http://corpitk.earthweb.com/images/top_tabs/sitemap.gif" alt="Sitemap" border="0"></a><a href="javascript:if(confirm('http://corpitk.earthweb.com/contactus.html  \n\nThis file was not retrieved by Teleport Pro, because it is addressed on a domain or path outside the boundaries set for its Starting Address.  \n\nDo you want to open it from the server?'))window.location='http://corpitk.earthweb.com/contactus.html'" tppabs="http://corpitk.earthweb.com/contactus.html"><img src="contact_us.gif" tppabs="http://corpitk.earthweb.com/images/top_tabs/contact_us.gif" alt="Contact Us" border="0"></a></td> 
+	</tr>
+	
+	
+<!-- END of ITK TOPNAV -->
+
+<!-- ITK LOGO and newsletter sign up -->
+
+	</table>
+	
+	<table cellpadding="0" cellspacing="0" border="0" width="100%">
+
+	<tr>
+		<td align="left" valign="top" nowrap><img src="itk_logo_sm.jpg" tppabs="http://corpitk.earthweb.com/images/itk_logo_sm.jpg" alt="" border="0"></td>
+		<td align="right"><font face="verdana, sans-serif" size="1">
+<script language="JavaScript">
+<!-- 
+
+var days = new Array(8);
+days[1] = "Sunday";
+days[2] = "Monday";
+days[3] = "Tuesday";
+days[4] = "Wednesday";
+days[5] = "Thursday";
+days[6] = "Friday";
+days[7] = "Saturday";
+
+var months = new Array(13);
+months[1] = "January";
+months[2] = "February";
+months[3] = "March";
+months[4] = "April";
+months[5] = "May";
+months[6] = "June";
+months[7] = "July";
+months[8] = "August";
+months[9] = "September";
+months[10] = "October";
+months[11] = "November";
+months[12] = "December";
+
+var dateObj = new Date()
+var wday = days[dateObj.getDay() + 1]
+var lmonth = months[dateObj.getMonth() + 1]
+var date = dateObj.getDate()
+var fyear = dateObj.getYear()
+if (fyear <1000) fyear += 1900;
+document.write(wday + ", " + lmonth + " " + date + ", " + fyear)
+                
+//-->
+</script>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</font>
+<br><br>
+
+<!-- <img src="enterprise_logo.gif" tppabs="http://corpitk.earthweb.com/images/enterprise_logo.gif" width="254" height="51" border="0"> --></td>
+	</tr>
+	</table>
+	
+
+<!-- END ITK LOGO and newsletter sign up-->
+<!-- begin of ITK left NAV -->
+
+<!-- BEGIN LEFT NAVBAR -->
+
+	<table border="0" cellpadding="0" cellspacing="0">
+	
+	
+		<tr>
+		<td width="145" valign="top" align="left" rowspan=8>
+		
+	<!-- KEYWORD SEARCH -->	
+	
+<script language="JavaScript1.2">
+<!--
+function checkForQuery(fm) {
+  /* get the query value */
+  var i = escape(fm.query.value);
+  if (i == "") {
+      alert('Please enter a search word or phrase');
+      return false;
+  }                  /* query is blank, dont run the .jsp file */
+  else return true;  /* execute the .jsp file */
+}
+//-->
+</script>
+	
+	<form name="keyword" method="POST" action="http://ewsearch.earthweb.com/jsp/k2search/ewkwk2search.jsp">
+<img src="keyword_searcha.gif" tppabs="http://corpitk.earthweb.com/images/keyword_searcha.gif" vspace="5" width="145" alt="" border="0">
+<INPUT type="hidden" name="collection" value="corpitk">
+<INPUT type="hidden" name="altcoll" value="bookscorpitk">
+<INPUT type="hidden" name="hl" value="on">
+<INPUT name="sortspec" type=hidden value="score desc">
+<INPUT name=fields type=hidden value="vdkvgwkey score vstitle vsauthor vsisbn vspublisher vspubdate">		
+<INPUT name=imageprefix type=hidden value="http://corpitk.earthweb.com">
+<INPUT name=ssiFolder type=hidden value="corpitk">
+		
+		<table width="145" border="0" cellpadding="0" cellspacing="0">
+		<tr>
+		<td width="145">&nbsp;&nbsp;<input type="text" name="query" value="" size="11">&nbsp;<input type="image" width=28 height=23 border=0 value="Go" name="Go" src="go.gif" tppabs="http://corpitk.earthweb.com/images/go.gif" align=absmiddle><br>
+			<font face="arial, helvetica" size="2">
+			<img src="dotclear.gif" tppabs="http://corpitk.earthweb.com/images/dotclear.gif" width="1" height="5" alt="" border="0"><br>
+			
+			&nbsp;&nbsp;<a href="javascript:if(confirm('http://corpitk.earthweb.com/search/search-tips.html  \n\nThis file was not retrieved by Teleport Pro, because it is addressed on a domain or path outside the boundaries set for its Starting Address.  \n\nDo you want to open it from the server?'))window.location='http://corpitk.earthweb.com/search/search-tips.html'" tppabs="http://corpitk.earthweb.com/search/search-tips.html"><img src="arrows_blue.gif" tppabs="http://corpitk.earthweb.com/images/arrows_blue.gif" alt="" border="0"><font size="1" color="#ffffff">Search Tips</font></a><br>
+			&nbsp;&nbsp;<a href="javascript:if(confirm('http://corpitk.earthweb.com/search/  \n\nThis file was not retrieved by Teleport Pro, because it is addressed on a domain or path outside the boundaries set for its Starting Address.  \n\nDo you want to open it from the server?'))window.location='http://corpitk.earthweb.com/search/'" tppabs="http://corpitk.earthweb.com/search/"><img src="arrows_blue.gif" tppabs="http://corpitk.earthweb.com/images/arrows_blue.gif" alt="" border="0"><font size="1" color="#ffffff">Advanced Search</font></a><br>
+			
+			</font>
+			
+		</td>
+		<td width="5"><img src="dotclear.gif" tppabs="http://corpitk.earthweb.com/images/dotclear.gif" width=5 height=10 hspace="5" alt="" border="0"></td>
+		</tr>
+		</table>
+	</form>
+		
+		
+<!-- BROWSE BY TOPIC -->
+		
+
+<form name="meta" method="POST" action="http://ewsearch.earthweb.com/jsp/k2search/ewmetak2search.jsp">
+<img src="publication_searcha.gif" tppabs="http://corpitk.earthweb.com/images/publication_searcha.gif" width="145" alt="" border="0">
+<INPUT type="hidden" name="collection" value="bookscorpitk">
+<INPUT type="hidden" name="altcoll" value="corpitk">
+<INPUT type="hidden" name="hl" value="on">
+<INPUT name=sortspec type=hidden value="score desc">
+<INPUT name=fields type=hidden value="vdkvgwkey score vstitle vsauthor vspublisher vspubdate">
+<INPUT name=imageprefix type=hidden value="http://corpitk.earthweb.com">
+<INPUT name=ssiFolder type=hidden value="corpitk">
+		
+<table width="145" border="0" cellpadding="0" cellspacing="0">
+	
+			<tr>
+			<td valign="top">
+			&nbsp;&nbsp;<input type="text" name="query" value="" size="11">&nbsp;<input type="image" width=28 height=23 border=0 value="Go" name="Go" src="go.gif" tppabs="http://corpitk.earthweb.com/images/go.gif" align=absmiddle><br><font face="arial, helvetica" size="2">
+			&nbsp;&nbsp;<SELECT NAME="metatags" style="font-size: 12; font-family: sans-serif;" size="1">
+			<option value="vstitle" SELECTED>Title
+			<option value="vsauthor">Author
+			<option value="vspublisher">Publisher
+			<option value="vsisbn">ISBN			
+			</SELECT><br><br></font>
+			</td>
+			</tr>
+</table>
+</form>
+
+<form action="" name="catlist">	
+<table width="145" border="0" cellpadding="0" cellspacing="0">				
+			<tr>
+			<td valign="top">
+			<img src="jump_topica.gif" tppabs="http://corpitk.earthweb.com/images/jump_topica.gif" width="145" alt="" border="0">
+			</td>
+			</tr>
+			<tr>
+			<td width="145">
+				
+	        	<font face="Arial,helvetica" size="1">
+				&nbsp;&nbsp;<SELECT NAME="cat" onChange='top.location.href="javascript:if(confirm('http://corpitk.earthweb.com/reference/pro/155622429x/this.options[selectedIndex].value;\'  \n\nThis file was not retrieved by Teleport Pro, because the server reports that this file cannot be found.  \n\nDo you want to open it from the server?'))window.location='http://corpitk.earthweb.com/reference/pro/155622429x/this.options[selectedIndex].value;\''" tppabs="http://corpitk.earthweb.com/reference/pro/155622429x/this.options[selectedIndex].value;'" style="font-size: 10; font-family: sans-serif;">
+                        <option value="" selected>Please Select
+                        <option value="">-----------
+						<option value="/reference/dir.ai.html">Artificial Intel
+						<option value="/reference/dir.busman.html">Business &amp; Mgmt
+                        <option value="/reference/dir.components.html">Components
+                        <option value="/reference/dir.contentmanagement.html">Content Mgmt
+                        <option value="/reference/dir.certification1.html">Certification
+                        <option value="/reference/dir.databases.html">Databases
+                        <option value="/reference/dir.enterprisemanagement1.html">Enterprise Mgmt
+                        <option value="/reference/dir.funandgames1.html">Fun/Games
+                        <option value="/reference/dir.groupwareandcollaboration1.html">Groupware
+                        <option value="/reference/dir.hardware1.html">Hardware
+                        <option value="/reference/dir.ibmredbooks.html">IBM Redbooks
+                        <option value="/reference/dir.intranetandextranetdevelopment1.html">Intranet Dev
+                        <option value="/reference/dir.middleware.html">Middleware
+                        <option value="/reference/dir.multimediaandgraphicdesign1.html">Multimedia
+                        <option value="/reference/dir.networkservices1.html">Networks 
+                        <option value="/reference/dir.operatingsystems.html">OS
+                        <option value="/reference/dir.productivityapplications1.html">Productivity Apps
+                        <option value="/reference/dir.programminglanguages.html">Programming Langs
+                        <option value="/reference/dir.security1.html">Security  
+						<option value="/reference/dir.softwareengineering1.html">Soft Engineering
+                        <!-- <option value="/reference/dir.ewtraining1.html">Training Guides -->
+                        <option value="/reference/dir.userinterfaces.html">UI
+                        <option value="/reference/dir.webservices.html">Web Services
+                        <option value="/reference/dir.webmasterskills1.html">Webmaster
+                        <option value="/reference/dir.y2k1.html">Y2K
+                        <option value="">-----------
+                        <option value="/reference/whatsnew.html">New Arrivals
+                        </SELECT>
+						</font>
+			
+							</td>
+			</tr>
+			
+	</table>
+	</form>
+	
+<!-- LEFT NAV SEARCH END -->
+
+<a href="javascript:if(confirm('http://corpitk.earthweb.com/desktop/  \n\nThis file was not retrieved by Teleport Pro, because it is addressed on a domain or path outside the boundaries set for its Starting Address.  \n\nDo you want to open it from the server?'))window.location='http://corpitk.earthweb.com/desktop/'" tppabs="http://corpitk.earthweb.com/desktop/"><img src="desktop_icona.gif" tppabs="http://corpitk.earthweb.com/images/desktop_icona.gif" border=0 alt="Go to ITKnowledge Enterprise"></a><br><br>
+
+	</td>
+		
+
+<!-- END LEFT NAVBAR -->
+
+	
+<td width="15"><img src="clear_pixel.gif" tppabs="http://corpitk.earthweb.com/images/clear_pixel.gif" width="15" alt="" border="0"></td>
+
+<!-- end of ITK left NAV -->
+
+<!-- begin main content -->
+	
+	<td width="100%" valign="top" align="left">
+	
+<!-- END SUB HEADER -->
+<!-- Created by dB Page Builder.  http://www.pchelponline.com/bluestem -->
+
+<!--Begin Content Column -->
+
+<TABLE border=0 cellspacing=0 cellpadding=0>
+<tr>
+<td width=75 valign=top>
+<img src="155622429x.gif" tppabs="http://corpitk.earthweb.com/images/sm_covers/155622429x.gif" width=60 height=73 alt="Developing Utilities in Assembly Language" border="1">
+</td>
+<td align="left">
+    <font face="arial, helvetica" size="-1" color="#336633"><b>Developing Utilities in Assembly Language</b></font>
+    <br>
+    <font face="arial, helvetica" size="-1"><i>by Deborah L. Cooper</i>
+    <br>
+    Wordware Publishing, Inc.
+    <br>
+    <b>ISBN:</b>&nbsp;155622429x<b>&nbsp;&nbsp;&nbsp;Pub Date:</b>&nbsp;06/01/94</font>
+</td>
+</tr>
+</table>
+<P>
+<FORM name= "search2" method="POST" action="http://ewsearch.earthweb.com/jsp/k2search/ewintrak2search.jsp">
+<INPUT type="hidden" name="collection" value="corpitk">
+<INPUT type="hidden" name="altcoll" value="bookscorpitk">
+<INPUT type="hidden" name="hl" value="on">
+<INPUT name="sortspec" type=hidden value="score desc">
+<INPUT name="fields" type=hidden value="vdkvgwkey score vstitle vsisbn vsauthor vspublisher vspubdate">
+<INPUT name="imageprefix" type=hidden value="http://corpitk.earthweb.com">
+<INPUT name="ssiFolder" type=hidden value="corpitk">
+<INPUT type="hidden" name="bookid" value="corpitk.earthweb.comreferencepro155622429x">
+
+<font face="arial, helvetica" size=2><b>Search this book:</b></font><br>
+<INPUT NAME="query" size=25 VALUE="">&nbsp;<input type="image" width=28 height=23 border=0 value="Go" name="Go" src="go.gif" tppabs="http://corpitk.earthweb.com/images/go.gif" align=absmiddle>
+
+</form>
+
+
+<!-- Empty Reference Subhead-->
+
+<!--ISBN=155622429X//-->
+<!--TITLE=Developing Utilities in Assembly Language//-->
+<!--AUTHOR=Deborah L. Cooper//-->
+<!--PUBLISHER=Wordware Publishing, Inc.//-->
+<!--APPENDIX=B//-->
+<!--PAGES=163-165//-->
+<!--UNASSIGNED1//-->
+<!--UNASSIGNED2//-->
+
+<CENTER>
+<TABLE BORDER>
+<TR>
+<TD><A HREF="ewtoc.html" tppabs="http://corpitk.earthweb.com/reference/pro/155622429x/ewtoc.html">Table of Contents</A></TD>
+</TR>
+</TABLE>
+</CENTER>
+<P><BR></P>
+<H2><A NAME="Heading1"></A><FONT COLOR="#000077">Appendix B<BR>IBM PC Character Set
+</FONT></H2>
+<TABLE>
+<TR>
+<TH WIDTH="33%">Dec
+<TH WIDTH="33%">Hex
+<TH WIDTH="34%">Char
+<TR>
+<TD ALIGN="CENTER">0
+<TD ALIGN="CENTER">00
+<TD ALIGN="CENTER">
+<TR>
+<TD ALIGN="CENTER">1
+<TD ALIGN="CENTER">01
+<TD>
+<TR>
+<TD ALIGN="CENTER">2
+<TD ALIGN="CENTER">02
+<TD>
+<TR>
+<TD ALIGN="CENTER">3
+<TD ALIGN="CENTER">03
+<TD>
+<TR>
+<TD ALIGN="CENTER">4
+<TD ALIGN="CENTER">04
+<TD>
+<TR>
+<TD ALIGN="CENTER">5
+<TD ALIGN="CENTER">05
+<TD>
+<TR>
+<TD ALIGN="CENTER">6
+<TD ALIGN="CENTER">06
+<TD>
+<TR>
+<TD ALIGN="CENTER">7
+<TD ALIGN="CENTER">07
+<TD>
+<TR>
+<TD ALIGN="CENTER">8
+<TD ALIGN="CENTER">08
+<TD>
+<TR>
+<TD ALIGN="CENTER">9
+<TD ALIGN="CENTER">09
+<TD>
+<TR>
+<TD ALIGN="CENTER">10
+<TD ALIGN="CENTER">0A
+<TD>
+<TR>
+<TD ALIGN="CENTER">11
+<TD ALIGN="CENTER">0B
+<TD>
+<TR>
+<TD ALIGN="CENTER">12
+<TD ALIGN="CENTER">0C
+<TD>
+<TR>
+<TD ALIGN="CENTER">13
+<TD ALIGN="CENTER">0D
+<TD>
+<TR>
+<TD ALIGN="CENTER">14
+<TD ALIGN="CENTER">0E
+<TD>
+<TR>
+<TD ALIGN="CENTER">15
+<TD ALIGN="CENTER">0F
+<TD>
+<TR>
+<TD ALIGN="CENTER">16
+<TD ALIGN="CENTER">10
+<TD>
+<TR>
+<TD ALIGN="CENTER">17
+<TD ALIGN="CENTER">11
+<TD>
+<TR>
+<TD ALIGN="CENTER">18
+<TD ALIGN="CENTER">12
+<TD>
+<TR>
+<TD ALIGN="CENTER">19
+<TD ALIGN="CENTER">13
+<TD>
+<TR>
+<TD ALIGN="CENTER">20
+<TD ALIGN="CENTER">14
+<TD>
+<TR>
+<TD ALIGN="CENTER">21
+<TD ALIGN="CENTER">15
+<TD>
+<TR>
+<TD ALIGN="CENTER">22
+<TD ALIGN="CENTER">16
+<TD>
+<TR>
+<TD ALIGN="CENTER">23
+<TD ALIGN="CENTER">17
+<TD>
+<TR>
+<TD ALIGN="CENTER">24
+<TD ALIGN="CENTER">18
+<TD>
+<TR>
+<TD ALIGN="CENTER">25
+<TD ALIGN="CENTER">19
+<TD>
+<TR>
+<TD ALIGN="CENTER">26
+<TD ALIGN="CENTER">1A
+<TD>
+<TR>
+<TD ALIGN="CENTER">27
+<TD ALIGN="CENTER">1B
+<TD>
+<TR>
+<TD ALIGN="CENTER">28
+<TD ALIGN="CENTER">1C
+<TD>
+<TR>
+<TD ALIGN="CENTER">29
+<TD ALIGN="CENTER">1D
+<TD>
+<TR>
+<TD ALIGN="CENTER">30
+<TD ALIGN="CENTER">1E
+<TD>
+<TR>
+<TD ALIGN="CENTER">31
+<TD ALIGN="CENTER">1F
+<TD>
+<TR>
+<TD ALIGN="CENTER">32
+<TD ALIGN="CENTER">20
+<TD>
+<TR>
+<TD ALIGN="CENTER">33
+<TD ALIGN="CENTER">21
+<TD ALIGN="CENTER">!
+<TR>
+<TD ALIGN="CENTER">34
+<TD ALIGN="CENTER">22
+<TD ALIGN="CENTER">"
+<TR>
+<TD ALIGN="CENTER">35
+<TD ALIGN="CENTER">23
+<TD ALIGN="CENTER">#
+<TR>
+<TD ALIGN="CENTER">36
+<TD ALIGN="CENTER">24
+<TD ALIGN="CENTER">$
+<TR>
+<TD ALIGN="CENTER">37
+<TD ALIGN="CENTER">25
+<TD ALIGN="CENTER">%
+<TR>
+<TD ALIGN="CENTER">38
+<TD ALIGN="CENTER">26
+<TD ALIGN="CENTER">&amp;
+<TR>
+<TD ALIGN="CENTER">39
+<TD ALIGN="CENTER">27
+<TD ALIGN="CENTER">&#146;
+<TR>
+<TD ALIGN="CENTER">40
+<TD ALIGN="CENTER">28
+<TD ALIGN="CENTER">(
+<TR>
+<TD ALIGN="CENTER">41
+<TD ALIGN="CENTER">29
+<TD ALIGN="CENTER">)
+<TR>
+<TD ALIGN="CENTER">42
+<TD ALIGN="CENTER">2A
+<TD ALIGN="CENTER">*
+<TR>
+<TD ALIGN="CENTER">43
+<TD ALIGN="CENTER">2B
+<TD ALIGN="CENTER">++
+<TR>
+<TD ALIGN="CENTER">44
+<TD ALIGN="CENTER">2C
+<TD ALIGN="CENTER">,
+<TR>
+<TD ALIGN="CENTER">45
+<TD ALIGN="CENTER">2D
+<TD ALIGN="CENTER">-
+<TR>
+<TD ALIGN="CENTER">46
+<TD ALIGN="CENTER">2E
+<TD ALIGN="CENTER">.
+<TR>
+<TD ALIGN="CENTER">47
+<TD ALIGN="CENTER">2F
+<TD ALIGN="CENTER">/
+<TR>
+<TD ALIGN="CENTER">48
+<TD ALIGN="CENTER">30
+<TD ALIGN="CENTER">0
+<TR>
+<TD ALIGN="CENTER">49
+<TD ALIGN="CENTER">31
+<TD ALIGN="CENTER">1
+<TR>
+<TD ALIGN="CENTER">50
+<TD ALIGN="CENTER">32
+<TD ALIGN="CENTER">2
+<TR>
+<TD ALIGN="CENTER">51
+<TD ALIGN="CENTER">33
+<TD ALIGN="CENTER">3
+<TR>
+<TD ALIGN="CENTER">52
+<TD ALIGN="CENTER">34
+<TD ALIGN="CENTER">4
+<TR>
+<TD ALIGN="CENTER">53
+<TD ALIGN="CENTER">35
+<TD ALIGN="CENTER">5
+<TR>
+<TD ALIGN="CENTER">54
+<TD ALIGN="CENTER">36
+<TD ALIGN="CENTER">6
+<TR>
+<TD ALIGN="CENTER">55
+<TD ALIGN="CENTER">37
+<TD ALIGN="CENTER">7
+<TR>
+<TD ALIGN="CENTER">56
+<TD ALIGN="CENTER">38
+<TD ALIGN="CENTER">8
+<TR>
+<TD ALIGN="CENTER">57
+<TD ALIGN="CENTER">39
+<TD ALIGN="CENTER">9
+<TR>
+<TD ALIGN="CENTER">58
+<TD ALIGN="CENTER">3A
+<TD ALIGN="CENTER">:
+<TR>
+<TD ALIGN="CENTER">59
+<TD ALIGN="CENTER">3B
+<TD ALIGN="CENTER">;
+<TR>
+<TD ALIGN="CENTER">60
+<TD ALIGN="CENTER">3C
+<TD ALIGN="CENTER">&lt;
+<TR>
+<TD ALIGN="CENTER">61
+<TD ALIGN="CENTER">3D
+<TD ALIGN="CENTER">=
+<TR>
+<TD ALIGN="CENTER">62
+<TD ALIGN="CENTER">3E
+<TD ALIGN="CENTER">&gt;
+<TR>
+<TD ALIGN="CENTER">63
+<TD ALIGN="CENTER">3F
+<TD ALIGN="CENTER">?
+<TR>
+<TD ALIGN="CENTER">64
+<TD ALIGN="CENTER">40
+<TD ALIGN="CENTER">@
+<TR>
+<TD ALIGN="CENTER">65
+<TD ALIGN="CENTER">41
+<TD ALIGN="CENTER">A
+<TR>
+<TD ALIGN="CENTER">66
+<TD ALIGN="CENTER">42
+<TD ALIGN="CENTER">B
+<TR>
+<TD ALIGN="CENTER">67
+<TD ALIGN="CENTER">43
+<TD ALIGN="CENTER">C
+<TR>
+<TD ALIGN="CENTER">68
+<TD ALIGN="CENTER">44
+<TD ALIGN="CENTER">D
+<TR>
+<TD ALIGN="CENTER">69
+<TD ALIGN="CENTER">45
+<TD ALIGN="CENTER">E
+<TR>
+<TD ALIGN="CENTER">70
+<TD ALIGN="CENTER">46
+<TD ALIGN="CENTER">F
+<TR>
+<TD ALIGN="CENTER">71
+<TD ALIGN="CENTER">47
+<TD ALIGN="CENTER">G
+<TR>
+<TD ALIGN="CENTER">72
+<TD ALIGN="CENTER">48
+<TD ALIGN="CENTER">H
+<TR>
+<TD ALIGN="CENTER">73
+<TD ALIGN="CENTER">49
+<TD ALIGN="CENTER">I
+<TR>
+<TD ALIGN="CENTER">74
+<TD ALIGN="CENTER">4A
+<TD ALIGN="CENTER">J
+<TR>
+<TD ALIGN="CENTER">75
+<TD ALIGN="CENTER">4B
+<TD ALIGN="CENTER">K
+<TR>
+<TD ALIGN="CENTER">76
+<TD ALIGN="CENTER">4C
+<TD ALIGN="CENTER">L
+<TR>
+<TD ALIGN="CENTER">77
+<TD ALIGN="CENTER">4D
+<TD ALIGN="CENTER">M
+<TR>
+<TD ALIGN="CENTER">78
+<TD ALIGN="CENTER">4E
+<TD ALIGN="CENTER">N
+<TR>
+<TD ALIGN="CENTER">79
+<TD ALIGN="CENTER">4F
+<TD ALIGN="CENTER">O
+<TR>
+<TD ALIGN="CENTER">80
+<TD ALIGN="CENTER">50
+<TD ALIGN="CENTER">P
+<TR>
+<TD ALIGN="CENTER">81
+<TD ALIGN="CENTER">51
+<TD ALIGN="CENTER">Q
+<TR>
+<TD ALIGN="CENTER">82
+<TD ALIGN="CENTER">52
+<TD ALIGN="CENTER">R
+<TR>
+<TD ALIGN="CENTER">83
+<TD ALIGN="CENTER">53
+<TD ALIGN="CENTER">S
+<TR>
+<TD ALIGN="CENTER">84
+<TD ALIGN="CENTER">54
+<TD ALIGN="CENTER">T
+<TR>
+<TD ALIGN="CENTER">85
+<TD ALIGN="CENTER">55
+<TD ALIGN="CENTER">U
+<TR>
+<TD ALIGN="CENTER">86
+<TD ALIGN="CENTER">56
+<TD ALIGN="CENTER">V
+<TR>
+<TD ALIGN="CENTER">87
+<TD ALIGN="CENTER">57
+<TD ALIGN="CENTER">W
+<TR>
+<TD ALIGN="CENTER">88
+<TD ALIGN="CENTER">58
+<TD ALIGN="CENTER">X
+<TR>
+<TD ALIGN="CENTER">89
+<TD ALIGN="CENTER">59
+<TD ALIGN="CENTER">Y
+<TR>
+<TD ALIGN="CENTER">90
+<TD ALIGN="CENTER">5A
+<TD ALIGN="CENTER">Z
+<TR>
+<TD ALIGN="CENTER">91
+<TD ALIGN="CENTER">5B
+<TD ALIGN="CENTER">[
+<TR>
+<TD ALIGN="CENTER">92
+<TD ALIGN="CENTER">5C
+<TD ALIGN="CENTER">\
+<TR>
+<TD ALIGN="CENTER">93
+<TD ALIGN="CENTER">5D
+<TD ALIGN="CENTER">]
+<TR>
+<TD ALIGN="CENTER">94
+<TD ALIGN="CENTER">5E
+<TD ALIGN="CENTER">^^
+<TR>
+<TD ALIGN="CENTER">95
+<TD ALIGN="CENTER">5F
+<TD ALIGN="CENTER">_
+<TR>
+<TD ALIGN="CENTER">96
+<TD ALIGN="CENTER">60
+<TD ALIGN="CENTER">&#145;
+<TR>
+<TD ALIGN="CENTER">97
+<TD ALIGN="CENTER">61
+<TD ALIGN="CENTER">a
+<TR>
+<TD ALIGN="CENTER">98
+<TD ALIGN="CENTER">62
+<TD ALIGN="CENTER">b
+<TR>
+<TD ALIGN="CENTER">99
+<TD ALIGN="CENTER">63
+<TD ALIGN="CENTER">c
+<TR>
+<TD ALIGN="CENTER">100
+<TD ALIGN="CENTER">64
+<TD ALIGN="CENTER">d
+<TR>
+<TD ALIGN="CENTER">101
+<TD ALIGN="CENTER">65
+<TD ALIGN="CENTER">e
+<TR>
+<TD ALIGN="CENTER">102
+<TD ALIGN="CENTER">66
+<TD ALIGN="CENTER">f
+<TR>
+<TD ALIGN="CENTER">103
+<TD ALIGN="CENTER">67
+<TD ALIGN="CENTER">g
+<TR>
+<TD ALIGN="CENTER">104
+<TD ALIGN="CENTER">68
+<TD ALIGN="CENTER">h
+<TR>
+<TD ALIGN="CENTER">105
+<TD ALIGN="CENTER">69
+<TD ALIGN="CENTER">i
+<TR>
+<TD ALIGN="CENTER">106
+<TD ALIGN="CENTER">6A
+<TD ALIGN="CENTER">j
+<TR>
+<TD ALIGN="CENTER">107
+<TD ALIGN="CENTER">6B
+<TD ALIGN="CENTER">k
+<TR>
+<TD ALIGN="CENTER">108
+<TD ALIGN="CENTER">6C
+<TD ALIGN="CENTER">l
+<TR>
+<TD ALIGN="CENTER">109
+<TD ALIGN="CENTER">6D
+<TD ALIGN="CENTER">m
+<TR>
+<TD ALIGN="CENTER">110
+<TD ALIGN="CENTER">6E
+<TD ALIGN="CENTER">n
+<TR>
+<TD ALIGN="CENTER">111
+<TD ALIGN="CENTER">6F
+<TD ALIGN="CENTER">o
+<TR>
+<TD ALIGN="CENTER">112
+<TD ALIGN="CENTER">70
+<TD ALIGN="CENTER">p
+<TR>
+<TD ALIGN="CENTER">113
+<TD ALIGN="CENTER">71
+<TD ALIGN="CENTER">q
+<TR>
+<TD ALIGN="CENTER">114
+<TD ALIGN="CENTER">72
+<TD ALIGN="CENTER">r
+<TR>
+<TD ALIGN="CENTER">115
+<TD ALIGN="CENTER">73
+<TD ALIGN="CENTER">s
+<TR>
+<TD ALIGN="CENTER">116
+<TD ALIGN="CENTER">74
+<TD ALIGN="CENTER">t
+<TR>
+<TD ALIGN="CENTER">117
+<TD ALIGN="CENTER">75
+<TD ALIGN="CENTER">u
+<TR>
+<TD ALIGN="CENTER">118
+<TD ALIGN="CENTER">76
+<TD ALIGN="CENTER">v
+<TR>
+<TD ALIGN="CENTER">119
+<TD ALIGN="CENTER">77
+<TD ALIGN="CENTER">w
+<TR>
+<TD ALIGN="CENTER">120
+<TD ALIGN="CENTER">78
+<TD ALIGN="CENTER">x
+<TR>
+<TD ALIGN="CENTER">121
+<TD ALIGN="CENTER">79
+<TD ALIGN="CENTER">y
+<TR>
+<TD ALIGN="CENTER">122
+<TD ALIGN="CENTER">7A
+<TD ALIGN="CENTER">z
+<TR>
+<TD ALIGN="CENTER">123
+<TD ALIGN="CENTER">7B
+<TD ALIGN="CENTER">&#123;
+<TR>
+<TD ALIGN="CENTER">124
+<TD ALIGN="CENTER">7C
+<TD ALIGN="CENTER">|
+<TR>
+<TD ALIGN="CENTER">125
+<TD ALIGN="CENTER">7D
+<TD ALIGN="CENTER">&#125;
+<TR>
+<TD ALIGN="CENTER">126
+<TD ALIGN="CENTER">7E
+<TD ALIGN="CENTER">~
+<TR>
+<TD ALIGN="CENTER">127
+<TD ALIGN="CENTER">7F
+<TD>
+<TR>
+<TD ALIGN="CENTER">128
+<TD ALIGN="CENTER">80
+<TD>
+<TR>
+<TD ALIGN="CENTER">129
+<TD ALIGN="CENTER">81
+<TD>
+<TR>
+<TD ALIGN="CENTER">130
+<TD ALIGN="CENTER">82
+<TD>
+<TR>
+<TD ALIGN="CENTER">131
+<TD ALIGN="CENTER">83
+<TD>
+<TR>
+<TD ALIGN="CENTER">132
+<TD ALIGN="CENTER">84
+<TD>
+<TR>
+<TD ALIGN="CENTER">133
+<TD ALIGN="CENTER">85
+<TD>
+<TR>
+<TD ALIGN="CENTER">134
+<TD ALIGN="CENTER">86
+<TD>
+<TR>
+<TD ALIGN="CENTER">135
+<TD ALIGN="CENTER">87
+<TD>
+<TR>
+<TD ALIGN="CENTER">136
+<TD ALIGN="CENTER">88
+<TD>
+<TR>
+<TD ALIGN="CENTER">137
+<TD ALIGN="CENTER">89
+<TD>
+<TR>
+<TD ALIGN="CENTER">138
+<TD ALIGN="CENTER">8A
+<TD>
+<TR>
+<TD ALIGN="CENTER">139
+<TD ALIGN="CENTER">8B
+<TD>
+<TR>
+<TD ALIGN="CENTER">140
+<TD ALIGN="CENTER">8C
+<TD>
+<TR>
+<TD ALIGN="CENTER">141
+<TD ALIGN="CENTER">8D
+<TD>
+<TR>
+<TD ALIGN="CENTER">142
+<TD ALIGN="CENTER">8E
+<TD>
+<TR>
+<TD ALIGN="CENTER">143
+<TD ALIGN="CENTER">8F
+<TD>
+<TR>
+<TD ALIGN="CENTER">144
+<TD ALIGN="CENTER">90
+<TD>
+<TR>
+<TD ALIGN="CENTER">145
+<TD ALIGN="CENTER">91
+<TD>
+<TR>
+<TD ALIGN="CENTER">146
+<TD ALIGN="CENTER">92
+<TD>
+<TR>
+<TD ALIGN="CENTER">147
+<TD ALIGN="CENTER">93
+<TD>
+<TR>
+<TD ALIGN="CENTER">148
+<TD ALIGN="CENTER">94
+<TD>
+<TR>
+<TD ALIGN="CENTER">149
+<TD ALIGN="CENTER">95
+<TD>
+<TR>
+<TD ALIGN="CENTER">150
+<TD ALIGN="CENTER">96
+<TD>
+<TR>
+<TD ALIGN="CENTER">151
+<TD ALIGN="CENTER">97
+<TD>
+<TR>
+<TD ALIGN="CENTER">152
+<TD ALIGN="CENTER">98
+<TD>
+<TR>
+<TD ALIGN="CENTER">153
+<TD ALIGN="CENTER">99
+<TD>
+<TR>
+<TD ALIGN="CENTER">154
+<TD ALIGN="CENTER">9A
+<TD>
+<TR>
+<TD ALIGN="CENTER">155
+<TD ALIGN="CENTER">9B
+<TD>
+<TR>
+<TD ALIGN="CENTER">156
+<TD ALIGN="CENTER">9C
+<TD>
+<TR>
+<TD ALIGN="CENTER">157
+<TD ALIGN="CENTER">9D
+<TD>
+<TR>
+<TD ALIGN="CENTER">158
+<TD ALIGN="CENTER">9E
+<TD>
+<TR>
+<TD ALIGN="CENTER">159
+<TD ALIGN="CENTER">9F
+<TD>
+<TR>
+<TD ALIGN="CENTER">160
+<TD ALIGN="CENTER">A0
+<TD>
+<TR>
+<TD ALIGN="CENTER">161
+<TD ALIGN="CENTER">A1
+<TD>
+<TR>
+<TD ALIGN="CENTER">162
+<TD ALIGN="CENTER">A2
+<TD>
+<TR>
+<TD ALIGN="CENTER">163
+<TD ALIGN="CENTER">A3
+<TD>
+<TR>
+<TD ALIGN="CENTER">164
+<TD ALIGN="CENTER">A4
+<TD>
+<TR>
+<TD ALIGN="CENTER">165
+<TD ALIGN="CENTER">A5
+<TD>
+<TR>
+<TD ALIGN="CENTER">166
+<TD ALIGN="CENTER">A6
+<TD>
+<TR>
+<TD ALIGN="CENTER">167
+<TD ALIGN="CENTER">A7
+<TD>
+<TR>
+<TD ALIGN="CENTER">168
+<TD ALIGN="CENTER">A8
+<TD>
+<TR>
+<TD ALIGN="CENTER">169
+<TD ALIGN="CENTER">A9
+<TD>
+<TR>
+<TD ALIGN="CENTER">170
+<TD ALIGN="CENTER">AA
+<TD>
+<TR>
+<TD ALIGN="CENTER">171
+<TD ALIGN="CENTER">AB
+<TD>
+<TR>
+<TD ALIGN="CENTER">172
+<TD ALIGN="CENTER">AC
+<TD>
+<TR>
+<TD ALIGN="CENTER">173
+<TD ALIGN="CENTER">AD
+<TD>
+<TR>
+<TD ALIGN="CENTER">174
+<TD ALIGN="CENTER">AE
+<TD>
+<TR>
+<TD ALIGN="CENTER">175
+<TD ALIGN="CENTER">AF
+<TD>
+<TR>
+<TD ALIGN="CENTER">176
+<TD ALIGN="CENTER">B0
+<TD>
+<TR>
+<TD ALIGN="CENTER">177
+<TD ALIGN="CENTER">B1
+<TD>
+<TR>
+<TD ALIGN="CENTER">178
+<TD ALIGN="CENTER">B2
+<TD>
+<TR>
+<TD ALIGN="CENTER">179
+<TD ALIGN="CENTER">B3
+<TD>
+<TR>
+<TD ALIGN="CENTER">180
+<TD ALIGN="CENTER">B4
+<TD>
+<TR>
+<TD ALIGN="CENTER">181
+<TD ALIGN="CENTER">B5
+<TD>
+<TR>
+<TD ALIGN="CENTER">182
+<TD ALIGN="CENTER">B6
+<TD>
+<TR>
+<TD ALIGN="CENTER">183
+<TD ALIGN="CENTER">B7
+<TD>
+<TR>
+<TD ALIGN="CENTER">184
+<TD ALIGN="CENTER">B8
+<TD>
+<TR>
+<TD ALIGN="CENTER">185
+<TD ALIGN="CENTER">B9
+<TD>
+<TR>
+<TD ALIGN="CENTER">186
+<TD ALIGN="CENTER">BA
+<TD>
+<TR>
+<TD ALIGN="CENTER">187
+<TD ALIGN="CENTER">BB
+<TD>
+<TR>
+<TD ALIGN="CENTER">188
+<TD ALIGN="CENTER">BC
+<TD>
+<TR>
+<TD ALIGN="CENTER">189
+<TD ALIGN="CENTER">BD
+<TD>
+<TR>
+<TD ALIGN="CENTER">190
+<TD ALIGN="CENTER">BE
+<TD>
+<TR>
+<TD ALIGN="CENTER">191
+<TD ALIGN="CENTER">BF
+<TD>
+<TR>
+<TD ALIGN="CENTER">192
+<TD ALIGN="CENTER">C0
+<TD>
+<TR>
+<TD ALIGN="CENTER">193
+<TD ALIGN="CENTER">C1
+<TD>
+<TR>
+<TD ALIGN="CENTER">194
+<TD ALIGN="CENTER">C2
+<TD>
+<TR>
+<TD ALIGN="CENTER">195
+<TD ALIGN="CENTER">C3
+<TD>
+<TR>
+<TD ALIGN="CENTER">196
+<TD>C4
+<TD ALIGN="CENTER">
+<TR>
+<TD>197
+<TD ALIGN="CENTER">C5
+<TD ALIGN="CENTER">
+<TR>
+<TD>198
+<TD ALIGN="CENTER">C6
+<TD ALIGN="CENTER">
+<TR>
+<TD>199
+<TD ALIGN="CENTER">C7
+<TD ALIGN="CENTER">
+<TR>
+<TD>200
+<TD ALIGN="CENTER">C8
+<TD ALIGN="CENTER">
+<TR>
+<TD>201
+<TD ALIGN="CENTER">C9
+<TD>
+<TR>
+<TD ALIGN="CENTER">202
+<TD ALIGN="CENTER">CA
+<TD>
+<TR>
+<TD ALIGN="CENTER">203
+<TD ALIGN="CENTER">CB
+<TD>
+<TR>
+<TD ALIGN="CENTER">204
+<TD ALIGN="CENTER">CC
+<TD>
+<TR>
+<TD ALIGN="CENTER">205
+<TD ALIGN="CENTER">CD
+<TD>
+<TR>
+<TD ALIGN="CENTER">206
+<TD ALIGN="CENTER">CE
+<TD>
+<TR>
+<TD ALIGN="CENTER">207
+<TD ALIGN="CENTER">CF
+<TD>
+<TR>
+<TD ALIGN="CENTER">208
+<TD ALIGN="CENTER">D0
+<TD>
+<TR>
+<TD ALIGN="CENTER">209
+<TD ALIGN="CENTER">D1
+<TD>
+<TR>
+<TD ALIGN="CENTER">210
+<TD ALIGN="CENTER">D2
+<TD>
+<TR>
+<TD ALIGN="CENTER">211
+<TD ALIGN="CENTER">D3
+<TD>
+<TR>
+<TD ALIGN="CENTER">211
+<TD ALIGN="CENTER">D4
+<TD>
+<TR>
+<TD ALIGN="CENTER">213
+<TD ALIGN="CENTER">D5
+<TD>
+<TR>
+<TD ALIGN="CENTER">214
+<TD ALIGN="CENTER">D6
+<TD>
+<TR>
+<TD ALIGN="CENTER">215
+<TD ALIGN="CENTER">D7
+<TD>
+<TR>
+<TD ALIGN="CENTER">216
+<TD ALIGN="CENTER">D8
+<TD>
+<TR>
+<TD ALIGN="CENTER">217
+<TD ALIGN="CENTER">D9
+<TD>
+<TR>
+<TD ALIGN="CENTER">218
+<TD ALIGN="CENTER">DA
+<TD>
+<TR>
+<TD ALIGN="CENTER">219
+<TD ALIGN="CENTER">DB
+<TD>
+<TR>
+<TD ALIGN="CENTER">220
+<TD ALIGN="CENTER">DC
+<TD>
+<TR>
+<TD ALIGN="CENTER">221
+<TD ALIGN="CENTER">DD
+<TD>
+<TR>
+<TD ALIGN="CENTER">222
+<TD ALIGN="CENTER">DE
+<TD>
+<TR>
+<TD ALIGN="CENTER">223
+<TD ALIGN="CENTER">DF
+<TD>
+<TR>
+<TD ALIGN="CENTER">224
+<TD ALIGN="CENTER">E0
+<TD>
+<TR>
+<TD ALIGN="CENTER">225
+<TD ALIGN="CENTER">E1
+<TD>
+<TR>
+<TD ALIGN="CENTER">226
+<TD ALIGN="CENTER">E2
+<TD>
+<TR>
+<TD ALIGN="CENTER">227
+<TD ALIGN="CENTER">E3
+<TD>
+<TR>
+<TD ALIGN="CENTER">228
+<TD ALIGN="CENTER">E4
+<TD>
+<TR>
+<TD ALIGN="CENTER">229
+<TD ALIGN="CENTER">E5
+<TD>
+<TR>
+<TD ALIGN="CENTER">230
+<TD ALIGN="CENTER">E6
+<TD>
+<TR>
+<TD ALIGN="CENTER">231
+<TD ALIGN="CENTER">E7
+<TD>
+<TR>
+<TD ALIGN="CENTER">232
+<TD ALIGN="CENTER">E8
+<TD>
+<TR>
+<TD ALIGN="CENTER">233
+<TD ALIGN="CENTER">E9
+<TD>
+<TR>
+<TD ALIGN="CENTER">234
+<TD ALIGN="CENTER">EA
+<TD>
+<TR>
+<TD ALIGN="CENTER">235
+<TD ALIGN="CENTER">EB
+<TD>
+<TR>
+<TD ALIGN="CENTER">236
+<TD ALIGN="CENTER">EC
+<TD>
+<TR>
+<TD ALIGN="CENTER">237
+<TD ALIGN="CENTER">ED
+<TD>
+<TR>
+<TD ALIGN="CENTER">238
+<TD ALIGN="CENTER">EE
+<TD>
+<TR>
+<TD ALIGN="CENTER">239
+<TD ALIGN="CENTER">EF
+<TD>
+<TR>
+<TD ALIGN="CENTER">240
+<TD ALIGN="CENTER">F0
+<TD>
+<TR>
+<TD ALIGN="CENTER">241
+<TD ALIGN="CENTER">F1
+<TD>
+<TR>
+<TD ALIGN="CENTER">242
+<TD ALIGN="CENTER">F2
+<TD>
+<TR>
+<TD ALIGN="CENTER">243
+<TD ALIGN="CENTER">F3
+<TD>
+<TR>
+<TD ALIGN="CENTER">244
+<TD ALIGN="CENTER">F4
+<TD>
+<TR>
+<TD ALIGN="CENTER">245
+<TD ALIGN="CENTER">F5
+<TD>
+<TR>
+<TD ALIGN="CENTER">246
+<TD ALIGN="CENTER">F6
+<TD>
+<TR>
+<TD ALIGN="CENTER">247
+<TD ALIGN="CENTER">F7
+<TD>
+<TR>
+<TD ALIGN="CENTER">248
+<TD ALIGN="CENTER">F8
+<TD>
+<TR>
+<TD ALIGN="CENTER">249
+<TD ALIGN="CENTER">F9
+<TD>
+<TR>
+<TD ALIGN="CENTER">250
+<TD ALIGN="CENTER">FA
+<TD>
+<TR>
+<TD ALIGN="CENTER">251
+<TD ALIGN="CENTER">FB
+<TD>
+<TR>
+<TD ALIGN="CENTER">252
+<TD ALIGN="CENTER">FC
+<TD>
+<TR>
+<TD ALIGN="CENTER">253
+<TD ALIGN="CENTER">FD
+<TD>
+<TR>
+<TD ALIGN="CENTER">254
+<TD ALIGN="CENTER">FE
+<TD>
+<TR>
+<TD ALIGN="CENTER">255
+<TD ALIGN="CENTER">FF
+<TD>
+</TABLE>
+<P><BR></P>
+<CENTER>
+<TABLE BORDER>
+<TR>
+<TD><A HREF="ewtoc.html" tppabs="http://corpitk.earthweb.com/reference/pro/155622429x/ewtoc.html">Table of Contents</A></TD>
+</TR>
+</TABLE>
+</CENTER>
+
+<!-- all of the reference materials (books) have the footer and subfoot reveresed -->
+<!-- reference_subfoot = footer -->
+<!-- reference_footer = subfoot -->
+
+<!-- BEGIN SUB FOOTER -->
+	<br>
+	<img src="dotclear.gif" tppabs="http://corpitk.earthweb.com/images/dotclear.gif" width="5" height="7" border="0">
+	</TD>
+    </TR>
+	</TABLE>
+	
+	
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+	<tr>
+		<td align="left" width="160"><img src="bot_curve.jpg" tppabs="http://corpitk.earthweb.com/images/bot_curve.jpg" width="160" alt="" border="0"></td>
+		<td align="left" valign="top" nowrap><a href="javascript:if(confirm('http://corpitk.earthweb.com/  \n\nThis file was not retrieved by Teleport Pro, because it is addressed on a domain or path outside the boundaries set for its Starting Address.  \n\nDo you want to open it from the server?'))window.location='http://corpitk.earthweb.com/'" tppabs="http://corpitk.earthweb.com/"><img src="home_bot.gif" tppabs="http://corpitk.earthweb.com/images/top_tabs/home_bot.gif" alt="home" border="0"></a><a href="javascript:if(confirm('http://corpitk.earthweb.com/content/corp.html  \n\nThis file was not retrieved by Teleport Pro, because it is addressed on a domain or path outside the boundaries set for its Starting Address.  \n\nDo you want to open it from the server?'))window.location='http://corpitk.earthweb.com/content/corp.html'" tppabs="http://corpitk.earthweb.com/content/corp.html"><img src="subscribe_bot.gif" tppabs="http://corpitk.earthweb.com/images/top_tabs/subscribe_bot.gif" alt="subscribe" border="0"></a><a href="javascript:if(confirm('http://corpitk.earthweb.com/search/  \n\nThis file was not retrieved by Teleport Pro, because it is addressed on a domain or path outside the boundaries set for its Starting Address.  \n\nDo you want to open it from the server?'))window.location='http://corpitk.earthweb.com/search/'" tppabs="http://corpitk.earthweb.com/search/"><img src="search_bot.gif" tppabs="http://corpitk.earthweb.com/images/top_tabs/search_bot.gif" alt="search" border="0"></a><a href="javascript:if(confirm('http://corpitk.earthweb.com/faq/faq.html  \n\nThis file was not retrieved by Teleport Pro, because it is addressed on a domain or path outside the boundaries set for its Starting Address.  \n\nDo you want to open it from the server?'))window.location='http://corpitk.earthweb.com/faq/faq.html'" tppabs="http://corpitk.earthweb.com/faq/faq.html"><img src="faq_bot.gif" tppabs="http://corpitk.earthweb.com/images/top_tabs/faq_bot.gif" alt="faq" border="0"></a><a href="javascript:if(confirm('http://corpitk.earthweb.com/sitemap.html  \n\nThis file was not retrieved by Teleport Pro, because it is addressed on a domain or path outside the boundaries set for its Starting Address.  \n\nDo you want to open it from the server?'))window.location='http://corpitk.earthweb.com/sitemap.html'" tppabs="http://corpitk.earthweb.com/sitemap.html"><img src="sitemap_bot.gif" tppabs="http://corpitk.earthweb.com/images/top_tabs/sitemap_bot.gif" alt="sitemap" border="0"></a><a href="javascript:if(confirm('http://corpitk.earthweb.com/contactus.html  \n\nThis file was not retrieved by Teleport Pro, because it is addressed on a domain or path outside the boundaries set for its Starting Address.  \n\nDo you want to open it from the server?'))window.location='http://corpitk.earthweb.com/contactus.html'" tppabs="http://corpitk.earthweb.com/contactus.html"><img src="contact_us_bot.gif" tppabs="http://corpitk.earthweb.com/images/top_tabs/contact_us_bot.gif" alt="contactus" border="0"></a><img src="dotclear.gif" tppabs="http://corpitk.earthweb.com/images/dotclear.gif" width=260 height="1" alt="" border="0"></td> 
+	</tr>
+</table>
+
+	<table width="100%" bgcolor="#003366" border=0 cellpadding=0 cellspacing=0>
+		<tr>
+		<td align="left" width=145><img src="dotclear.gif" tppabs="http://corpitk.earthweb.com/images/dotclear.gif" width=145 height="1" alt="" border="0"></td>
+		
+		
+<!-- END SUB FOOTER -->
+
+<!-- all of the books have the footer and subfoot reveresed -->
+<!-- reference_subfoot = footer -->
+<!-- reference_footer = subfoot -->
+
+<!-- FOOTER -->
+			
+<td align="left" bgcolor="#003366">
+<table border="0" cellspacing="10" cellpadding="5">
+<tr>
+<td align="center">
+<font face="arial, helvetica" size="1" color="#cccccc"><b><a href="javascript:if(confirm('http://corpitk.earthweb.com/products.html  \n\nThis file was not retrieved by Teleport Pro, because it is addressed on a domain or path outside the boundaries set for its Starting Address.  \n\nDo you want to open it from the server?'))window.location='http://corpitk.earthweb.com/products.html'" tppabs="http://corpitk.earthweb.com/products.html"><font color="#0099CC">Products</font></a>&nbsp;|&nbsp; <a href="javascript:if(confirm('http://corpitk.earthweb.com/contactus.html  \n\nThis file was not retrieved by Teleport Pro, because it is addressed on a domain or path outside the boundaries set for its Starting Address.  \n\nDo you want to open it from the server?'))window.location='http://corpitk.earthweb.com/contactus.html'" tppabs="http://corpitk.earthweb.com/contactus.html"><font color="#0099CC">Contact Us</font></a>&nbsp;|&nbsp; <a href="javascript:if(confirm('http://corpitk.earthweb.com/aboutus.html  \n\nThis file was not retrieved by Teleport Pro, because it is addressed on a domain or path outside the boundaries set for its Starting Address.  \n\nDo you want to open it from the server?'))window.location='http://corpitk.earthweb.com/aboutus.html'" tppabs="http://corpitk.earthweb.com/aboutus.html"><font color="#0099CC">About Us</font></a>&nbsp;|&nbsp; <a href="javascript:if(confirm('http://www.earthweb.com/about_us/privacy.html  \n\nThis file was not retrieved by Teleport Pro, because it is addressed on a domain or path outside the boundaries set for its Starting Address.  \n\nDo you want to open it from the server?'))window.location='http://www.earthweb.com/about_us/privacy.html'" tppabs="http://www.earthweb.com/about_us/privacy.html" target="resource window"><font color="#0099CC">Privacy</font></a> &nbsp;|&nbsp; <a href="javascript:if(confirm('http://www.itmarketer.com/  \n\nThis file was not retrieved by Teleport Pro, because it is addressed on a domain or path outside the boundaries set for its Starting Address.  \n\nDo you want to open it from the server?'))window.location='http://www.itmarketer.com/'" tppabs="http://www.itmarketer.com/" target="resource window"><font color="#0099CC">Ad Info</font></a> &nbsp;|&nbsp; <a href="javascript:if(confirm('http://corpitk.earthweb.com/  \n\nThis file was not retrieved by Teleport Pro, because it is addressed on a domain or path outside the boundaries set for its Starting Address.  \n\nDo you want to open it from the server?'))window.location='http://corpitk.earthweb.com/'" tppabs="http://corpitk.earthweb.com/"><font color="#0099CC">Home</font></a></b>
+<br><br>Use of this site is subject to certain <a href="javascript:if(confirm('http://corpitk.earthweb.com/agreement.html  \n\nThis file was not retrieved by Teleport Pro, because it is addressed on a domain or path outside the boundaries set for its Starting Address.  \n\nDo you want to open it from the server?'))window.location='http://corpitk.earthweb.com/agreement.html'" tppabs="http://corpitk.earthweb.com/agreement.html"><font color="#0099CC">Terms &amp; Conditions</font></a>, <a href="javascript:if(confirm('http://corpitk.earthweb.com/copyright.html  \n\nThis file was not retrieved by Teleport Pro, because it is addressed on a domain or path outside the boundaries set for its Starting Address.  \n\nDo you want to open it from the server?'))window.location='http://corpitk.earthweb.com/copyright.html'" tppabs="http://corpitk.earthweb.com/copyright.html"><font color="#0099CC">Copyright &copy; 1996-2000 EarthWeb Inc.</font></a> All rights reserved.  Reproduction whole or in part in any form or medium without express written <a href="javascript:if(confirm('http://www.earthweb.com/about_us/perm.html  \n\nThis file was not retrieved by Teleport Pro, because it is addressed on a domain or path outside the boundaries set for its Starting Address.  \n\nDo you want to open it from the server?'))window.location='http://www.earthweb.com/about_us/perm.html'" tppabs="http://www.earthweb.com/about_us/perm.html" target="resource window"><font color="#0099CC">permission</font></a> of EarthWeb is prohibited. Read EarthWeb's <A HREF="javascript:if(confirm('http://www.earthweb.com/about_us/privacy.html  \n\nThis file was not retrieved by Teleport Pro, because it is addressed on a domain or path outside the boundaries set for its Starting Address.  \n\nDo you want to open it from the server?'))window.location='http://www.earthweb.com/about_us/privacy.html'" tppabs="http://www.earthweb.com/about_us/privacy.html" target="resource window"><font color="#0099CC">privacy</font></A> statement.</font><br><br>
+</td>
+</tr>
+</table>
+
+</td>
+		</tr>
+</table>
+</BODY>
+</HTML>
+
+<!-- END FOOTER -->
+

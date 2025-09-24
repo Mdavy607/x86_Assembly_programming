@@ -1,0 +1,83 @@
+<!doctype html public "-//w3c//dtd html 4.0 transitional//en">
+<html>
+<head>
+   <meta http-equiv="Content-Type" content="text/html; charset=iso-8859-1">
+   <meta name="Author" content="alexfru2">
+   <meta name="GENERATOR" content="Mozilla/4.72 [en] (Win95; I) [Netscape]">
+   <title>PMode Tutorials in C &amp; Asm</title>
+</head>
+<body text="#000000" bgcolor="#FFFFFF" link="#FF0000" vlink="#800080" alink="#0000FF" background="back.gif">
+
+<center><b><i><font color="#000000"><font size=+1>PMode tutorials
+in C &amp; Asm</font></font></i></b>
+<p><b><i><font color="#000000">Disclaimer</font></i></b></center>
+
+<p><font color="#000000">There is no any warranties and responsibility
+implied for this free software. The author can not be responsible for any
+kind of harm caused by this software. You use it at your own risk. You
+must either accept this agreement or don't use this package at all. You
+may redistribute this software package AS-IS freely. If you change it,
+you must point that out in the documentation as well. The author doesn't
+accept any flames for changes made by other persons.</font>
+<center>
+<p><b><i><font color="#000000">Introduction</font></i></b></center>
+
+<p><font color="#000000">I've started out this series of the PMode tutorials
+just for making PMode more clear and easier to learn. Complexity level
+of the tutorials increases from first tutes to last ones. It makes easier
+to get into PMode. A beginner is supposed to learn PMode step by step.</font>
+<center>
+<p><b><i><font color="#000000">Why C and Asm?</font></i></b></center>
+
+<p><font color="#000000">Since pure assembly implies a lot of source code,
+starting something completely new (PMode, for example) is very difficult
+with ASM. So I decided to make the tutorials in C with a little of ASM.
+Such tutorials are about 2 times shorter than tutorials made in pure ASM.
+I think it's very handy for a beginner. (s)he won't get lost in tons of
+the sources.</font>
+<center>
+<p><b><i><font color="#000000">Why Turbo C 2.01 and NASM 0.98?</font></i></b></center>
+
+<p><font color="#000000">Turbo C 2.01 and NASM 0.98 are available for free.
+Hence, anyone who wants to learn from my tutorials and make his/her own
+stuff using them, can have them absolutely for free.</font>
+<center>
+<p><b><i><font color="#000000">Turbo C 2.01 Limitations</font></i></b></center>
+
+<p><font color="#000000">Since Turbo C 2.01 is a pretty outdated completely
+16-bit compiler, you may notice some problems with 32-bit values... For
+example, when your program works in PMode, you're unable to use arithmetical
+shifts for 32-bit (long) integers. That's because these shifts are made
+as run-time C library subroutines and each such shift implies a far call
+to a subroutine. And such far calls are not allowed in protected mode because
+real mode segment values don't work in PMode. Be carful with 32-bit shifts,
+muls, divs. If you have Borland C/C++ 3.1, it's possible to avoid this
+problem because this compiler is capable to generate 32-bit instructions
+for 32-bit arithmetics.</font>
+<center>
+<p><b><i><font color="#000000">Where do I get Turbo C 2.01 and NASM 0.98
+from?</font></i></b></center>
+
+<p><font color="#000000">Turbo C 2.01 is available at Inprise web site:</font>
+<br><font color="#000000"><a href="http://community.borland.com/museum/">http://community.borland.com/museum/</a></font>
+<br><font color="#000000">You must register before the downloading.</font>
+<p><font color="#000000">NASM (Netwide Assembler) 0.98 is available from:</font>
+<br><font color="#000000"><a href="http://www.cryogen.com/nasm">http://www.cryogen.com/nasm</a></font>
+
+<center>
+<p><b><i><font color="#000000">Where do I get those Tutorials?</font></i></b></center>
+<p>
+<a href="pmtuts.txt">Read an on-line text doc on archive
+content</a><br>
+<a href="pmtuts.zip">Download now!</a><br>
+
+<center>
+<p><b><i><font color="#000000">Contact Information</font></i></b></center>
+<p><font color="#000000">Author name: Alexei A. Frounze</font>
+<br><font color="#000000">E-mail: <a href="mailto:alexfru@chat.ru">alexfru@chat.ru</a></font>
+<br><font color="#000000">Homepage: <a href="http://alexfru.chat.ru">http://alexfru.chat.ru</a></font>
+<br><font color="#000000">Mirror: <a href="http://members.xoom.com/alexfru">http://members.xoom.com/alexfru</a></font>
+<br>&nbsp;
+<br>&nbsp;
+</body>
+</html>

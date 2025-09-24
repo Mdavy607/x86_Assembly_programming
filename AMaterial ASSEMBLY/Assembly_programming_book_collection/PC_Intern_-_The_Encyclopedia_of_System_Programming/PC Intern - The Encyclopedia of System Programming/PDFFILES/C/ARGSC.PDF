@@ -1,0 +1,3685 @@
+%PDF-1.1
+%‚„œ”
+1 0 obj
+[/CalRGB
+<<
+/WhitePoint [0.9505 1 1.089]
+/Gamma [1.8 1.8 1.8]
+/Matrix [0.4497 0.2446 0.02518 0.3163 0.672 0.1412 0.1845 0.08334 0.9227]
+>>
+]
+endobj
+2 0 obj
+<<
+/Filter [/ASCII85Decode /LZWDecode ]
+/Length 459
+>>
+stream
+J,g]g+e/h_!_gCtO=0f)$P%cIi8Zdfc5&3j_8$7g.@L`YKUJNGBP\poR=_;Dl'P(T
+(7Boo^^S:71(MN]ZQX/+Cbu.lK"p74pe1T%s.DY%&\1TdJhr54.M9au6>79n6`Q:4
+PbLSZTLEE(8E@'*1mg_*eTnN*;*'V3+gm-EEetX%;Bo$ur2ss*N`.-!.kG_q6GDD'
+dKoL!8Ka#EV,@V!\j8ZFbp6EE<9cn=N6j<M8Q?[#7"dq'1>0nf;(&;QU6bUD')c@\
+9-d\DA=cZ0Q>gIM$$;cd2O@&a;X,Nn_a<?V-PVE%?Sf]idH6WRZqHGq]Zm<uCi"]?
+Stg(<gV-H9NB<SA\T=sN)Il%(BDIak7/H&mV!kmDUo4X;8;]V>P(]I1aRc(K1^ue>
+gF/(+GaKo$qneLWDrQ#;5\S(\$q'LM9bYJX9N;hHO_e;>`Y"/'J:I~>
+endstream
+endobj
+4 0 obj
+<<
+/Filter /LZWDecode
+/Width 77
+/Height 99
+/BitsPerComponent 8
+/ColorSpace [/Indexed /DeviceRGB 255 2 0 R]
+/Length 566
+>>
+stream
+Äö8$ÑBaP∏d.àDbQ84>)åFb—ò‰vêH`±πñ1$à´ê9\ö=$ñÀ¢s<"U4ÉMÊÌyTÚw>ûœÊMyDŒáòQÈQZ]6EùBesŸeRÅWúL™™úßQßD+uZµ¡aÜReµ€\ÚYn∂◊n˚ï÷ë^∑⁄%”
+µ
+ıØ[m◊˘~õ[Ø–l∏kN±l∆D„uI≈g#çÇb≥9xæNøôøg#˜å˚E¢È„ñ´¶ÌØ◊lvY¨ÊÖ\ƒÊ∑jU'UÄ¶÷wí
+Ñ.◊1 ÊÊîﬂ!?ÆknÕ5ÁwÜÙlÿÆFWs{îÂ9ù™Ø6Ø”ÁF/ΩŒ=Fœ%‘¡˚º˛œÇ/ÔÍ‹Ô_fﬁÃÿ≠„Ú1/˚‹‹∫å*D∂7n€Ø#Øc–ù∑§ éAÏdºß-#EºØìñ·©—ËªååLﬂ°¨Û˛Ì¨è<<È4A
+8t3≈â
+QG™{Â ≤HTw" q\êÉØèó!@mü&&“óºröô-H≤„QJOd¨√IR„X©LqS’!»Ò‰ç rT“ÀÃ≤”˘'Nœ™»¸4≠
+∏Sm/KÙ"ƒî∏œm•∆Û√“∫ÛkVŒsSÍ–¥4z√:Œ45O3‘ÛP4sDCNø≠5”ç≥?D>’"V Ôc(≥îlr€Cî≈+.ª4î>˙WŒÑëFÙ%i$Yr$˝LŸïíf»6•YiVv¬ÄÄ
+endstream
+endobj
+5 0 obj
+<<
+/Length 14362
+>>
+stream
+1 g
+1 792 621.69 -804.54 re
+F
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 755.43 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 747.871 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 746.04 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 738.481 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*                   A R G S . C                                      */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 736.65 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 729.091 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**------------------------------------------------------------------**/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 727.26 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 719.701 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*  Task           : Functions for editing command line               */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 717.87 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 710.311 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*                   parameters                                       */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 708.48 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 700.921 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**------------------------------------------------------------------**/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 699.09 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 691.531 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*  Author         : Michael Tischer / Bruno Jennrich                 */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 689.7 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 682.141 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*  Developed on   : 03/20/1994                                       */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 680.31 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 672.751 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*  Last update    : 04/14/1995                                       */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 670.92 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 663.361 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 661.53 90.24 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 653.971 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#ifndef __ARGS_C)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 652.14 90.24 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 644.581 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#define __ARGS_C)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 633.36 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 625.801 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*- Link Include Files -----------------------------------------------*/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 623.97 107.16 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 616.411 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#include <string.h>)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 614.58 107.16 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 607.021 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#include <stdlib.h>)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 605.19 101.52 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 597.631 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#include "types.h")Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 595.8 95.88 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 588.241 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(#include "args.h")Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 577.02 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 569.461 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 567.63 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 560.071 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* GetArg : Determine command line parameters                         */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 558.24 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 550.681 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**-------------------------------------------------------------------*/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 548.85 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 541.291 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Input   : argc - Argument Count \(s. main\(INT argc, CHAR *argv[]\)\)  */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 539.46 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 531.901 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*           argv - Argument Values \(s. main\(INT argc, CHAR *argv[]\)\) */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 530.07 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 522.511 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*           pPrefix - Parameter Prefix \(e.g: "-o" fOr Output\)        */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 520.68 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 513.121 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*           iType - Type of parameter  \(_char, _int, _long, _string, */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 511.29 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 503.731 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*                   _none = tests whether parameters exist\)          */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 501.9 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 494.341 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*           pVar - Address of variables which are to receive         */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 492.51 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 484.951 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*                   command line parameter value.                    */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 483.12 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 475.561 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*           iNumElements - In case several values are separated by   */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 473.73 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 466.171 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*                          ',' up to iNumElements parameters         */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 464.34 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 456.781 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*                          are stored in the array specified in      */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 454.95 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 447.391 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*                          pVar.                                     */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 445.56 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 438.001 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Output  : Number of determined values, or 0 if there is no         */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 436.17 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 428.611 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*           command parameter available.                             */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 426.78 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 419.221 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 417.39 344.04 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 409.831 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(INT GetArg\( INT argc, PCHAR argv[], PCHAR pPrefix, INT iType,)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 408 236.88 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 400.441 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(            PVOID pVar, INT iNumElements \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 398.61 5.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 391.051 Tm
+0 Tr
+0 g
+({)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 389.22 62.04 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 381.661 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  INT i, j;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 379.83 62.04 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 372.271 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  INT iLen;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 361.05 78.96 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 353.491 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  PCHAR  cPtr;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 351.66 78.96 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 344.101 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  PINT   iPtr;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 342.27 73.32 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 334.711 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  PLONG  Ptr;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 332.88 78.96 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 325.321 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  PCHAR *sPtr;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 314.1 163.56 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 306.541 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  iLen = _fstrlen\( pPrefix \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 295.32 163.56 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 287.761 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  for\( i = 1; i < argc; i++ \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 285.93 355.32 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 278.371 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    if\( _fstrnicmp\( pPrefix, \( LPCHAR \)argv[ i ], iLen \) == 0 \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 276.54 118.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 268.981 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(      switch\( iType \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 267.15 39.48 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 259.591 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(      {)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 257.76 101.52 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 250.201 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(        case _int:)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 248.37 157.92 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 240.811 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(          iPtr = \(PINT\)pVar;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 238.98 394.8 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 231.421 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(          for\( j = 0; \( j < iNumElements \) && argv[ i ][ iLen ]; j++ \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 229.59 62.04 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 222.031 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(          {)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 220.2 315.84 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 212.641 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(            *iPtr = atoi\( \( PCHAR \)&argv[ i ][ iLen ] \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 210.81 394.8 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 203.251 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(            while\( argv[ i ][ iLen ] && \( argv[ i ][ iLen ] != ',' \) \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 201.42 118.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 193.861 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(              iLen++;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 192.03 282 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 184.471 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(            if\( argv[ i ][ iLen ] == ',' \) iLen++;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 182.64 107.16 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 175.081 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(            iPtr++;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 173.25 62.04 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 165.691 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(          })Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 163.86 107.16 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 156.301 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(          return j;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 145.08 107.16 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 137.521 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(        case _char:)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 135.69 163.56 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 128.131 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(          cPtr = \(PCHAR\)pVar;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 126.3 394.8 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 118.741 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(          for\( j = 0; \( j < iNumElements \) && argv[ i ][ iLen ]; j++ \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 116.91 62.04 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 109.351 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(          {)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 107.52 214.32 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 99.961 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(            *cPtr = argv[ i ][ iLen ];)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 98.13 394.8 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 90.571 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(            while\( argv[ i ][ iLen ] && \( argv[ i ][ iLen ] != ',' \) \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 88.74 118.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 81.181 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(              iLen++;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 79.35 282 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 71.791 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(            if\( argv[ i ][ iLen ] == ',' \) iLen++;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 69.96 107.16 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 62.401 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(            cPtr++;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 60.57 62.04 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 53.011 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(          })Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 51.18 107.16 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 43.621 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(          return j;)Tj
+ET
+endstream
+endobj
+6 0 obj
+<<
+/ProcSet [/PDF /Text]
+/ColorSpace <</DefaultRGB 1 0 R>>
+/Font <<
+/F2 7 0 R
+>>
+>>
+endobj
+10 0 obj
+<<
+/Filter /LZWDecode
+/Width 77
+/Height 99
+/BitsPerComponent 8
+/ColorSpace [/Indexed /DeviceRGB 255 2 0 R]
+/Length 604
+>>
+stream
+Äö8$ÑBaP∏d.àDbQ84>)åFb—ò‰vêH`±πñ1$É+ê9TÆM/k %2Êº∂m0èL†≤®d⁄o5ïœ&pI§vu8§Ei4∏USóKaZM:âB°NÍ5x=f_V´’)íxÖΩ@±W,p;ÆKm∑HnÃF”tà‹Ô™ÖF•{âU´”˚˛ï©YÍ÷'ç«^n’™ûFce¨X´‚·ÖÀSl∂âùﬂA,ÕH-∑}!≠—l.S›>À∂£_uÕÜäŸk˜>Ê{≈ÑπÆ,íÉ,öÙz5æO•’Áı:…DˇQ““Woˆkˆ2üD‰l}1Iïü3Ö≠–>UôÁggÒ·0[7£‰ë5o“n¯*è„2/àÀ›¡o$‡,êS¨÷πO´¸«1Ø+Ëù≤Æ⁄M
+≠Ï0ª'…£…ƒ-˚I1È˙ü?Ô‰S E—+Ê›∫Ò+xà=ØO+ë‹YøC˛ﬁ≥Éº–πé73o|ÅHk|ì>1“Ò&∑Î÷ÜK“˚‘ÒLMº Üª±4_%…<xêæ*‘ÿÛ+∞„:Œ1j[VÑ¿¨≤uOë⁄˜.6”L™ÊÕ”}0)Ó”¥ÎQŒÖ#	–H˝KN∞ı)ºÆªß@>Ëì~ø;-¨ÙÛ±‘¨«,3TF?#A
+,,∑3ıµLÍÆãú˙¥µ5‰Ë“≤åTRÿQEB„ÕTıM\Q¥ïùiRn≈78¬.¸Aq\CÆµE/B80ÍßU0Ì!IWÙ¿„RÓM„Uﬁh%…6ﬁ®2
+endstream
+endobj
+11 0 obj
+<<
+/Length 14007
+>>
+stream
+1 g
+1 792 621.69 -804.54 re
+F
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 746.04 107.16 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 738.481 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(        case _long:)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 736.65 157.92 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 729.091 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(          Ptr = \(PLONG\)pVar;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 727.26 394.8 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 719.701 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(          for\( j = 0; \( j < iNumElements \) && argv[ i ][ iLen ]; j++ \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 717.87 62.04 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 710.311 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(          {)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 708.48 310.2 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 700.921 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(            *Ptr = atol\( \( PCHAR \)&argv[ i ][ iLen ] \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 699.09 394.8 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 691.531 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(            while\( argv[ i ][ iLen ] && \( argv[ i ][ iLen ] != ',' \) \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 689.7 118.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 682.141 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(              iLen++;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 680.31 282 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 672.751 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(            if\( argv[ i ][ iLen ] == ',' \) iLen++;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 670.92 101.52 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 663.361 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(            Ptr++;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 661.53 62.04 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 653.971 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(          })Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 652.14 107.16 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 644.581 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(          return j;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 633.36 118.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 625.801 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(        case _string:)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 623.97 180.48 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 616.411 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(          sPtr = \( PCHAR *\)pVar;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 614.58 394.8 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 607.021 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(          for\( j = 0; \( j < iNumElements \) && argv[ i ][ iLen ]; j++ \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 605.19 62.04 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 597.631 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(          {)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 595.8 219.96 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 588.241 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(            *sPtr = &argv[ i ][ iLen ];)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 586.41 394.8 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 578.851 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(            while\( argv[ i ][ iLen ] && \( argv[ i ][ iLen ] != ',' \) \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 577.02 118.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 569.461 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(              iLen++;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 567.63 394.8 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 560.071 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(            if\( argv[ i ][ iLen ] == ',' \) argv[ i ][ iLen++ ] = '\\0';)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 558.24 107.16 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 550.681 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(            sPtr++;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 548.85 62.04 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 541.291 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(          })Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 539.46 107.16 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 531.901 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(          return j;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 520.68 107.16 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 513.121 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(        case _none:)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 511.29 124.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 503.731 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(          return TRUE;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 501.9 39.48 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 494.341 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(      })Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 492.51 84.6 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 484.951 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  return FALSE;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 483.12 5.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 475.561 Tm
+0 Tr
+0 g
+(})Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 464.34 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 456.781 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 454.95 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 447.391 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* GetNArg : Determine command line parameters without prefix         */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 445.56 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 438.001 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**-------------------------------------------------------------------*/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 436.17 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 428.611 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Input   : argc - Argument count \(s. main\(INT argc, CHAR *argv[]\)\)  */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 426.78 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 419.221 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*           argv - Argument values \(s. main\(INT argc, CHAR *argv[]\)\) */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 417.39 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 409.831 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*           pPrefix - Parameter prefix \(e.g: "-o" fOr Output\), which */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 408 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 400.441 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*                     CANNOT be contained in the parameters being    */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 398.61 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 391.051 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*                     searched for.                                  */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 389.22 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 381.661 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*           pString - Address of string pointer array, that receives */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 379.83 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 372.271 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*                     the parameters.                                */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 370.44 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 362.881 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*           iNumElements - In case several parameters are contained  */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 361.05 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 353.491 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*                          in the command line, only the maximum     */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 351.66 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 344.101 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*                          parameters will be stored in iNumElements.*/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 342.27 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 334.711 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Output  : Number of determined parameters, or 0 if no command      */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 332.88 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 325.321 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*           parameters exist.                                        */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 323.49 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 315.931 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 314.1 293.28 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 306.541 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(INT GetNArg\( INT argc, PCHAR argv[], PCHAR pPrefix, )Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 304.71 265.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 297.151 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(             PCHAR *pString, INT iNumElements \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 295.32 5.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 287.761 Tm
+0 Tr
+0 g
+({)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 285.93 62.04 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 278.371 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  INT i, j;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 276.54 62.04 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 268.981 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  INT iLen;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 257.76 163.56 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 250.201 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  iLen = _fstrlen\( pPrefix \);)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 238.98 360.96 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 231.421 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  for\( i = 1, j = 0; \( i < argc \) && \( j < iNumElements \); i++ \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 229.59 349.68 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 222.031 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    if\( _fstrnicmp\( pPrefix, \( PCHAR \)argv[ i ], iLen \) != 0 \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 220.2 186.12 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 212.641 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(      pString[ j++ ] = argv[ i ];)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 201.42 62.04 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 193.861 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  return j;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 192.03 5.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 184.471 Tm
+0 Tr
+0 g
+(})Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 173.25 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 165.691 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 163.86 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 156.301 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* FindString : Find string in a string array and return position of  */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 154.47 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 146.911 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*              string found within the array.                        */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 145.08 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 137.521 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**------------------------------------------------------------------**/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 135.69 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 128.131 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Input   : pArray  - String array to be searched                    */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 126.3 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 118.741 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*           pFind   - String to be searched for                      */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 116.91 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 109.351 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*           iNum    - Number of strings in string array              */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 107.52 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 99.961 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Output  : Position + 1 of found string in array or 0 if search     */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 98.13 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 90.571 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*           string is not in the array.                              */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 88.74 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 81.181 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 79.35 310.2 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 71.791 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(INT FindString\( PCHAR pArray[], PCHAR pFind, INT iNum \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 69.96 45.12 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 62.401 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+({ INT i;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 60.57 163.56 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 53.011 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  for\( i = 0; i < iNum; i++ \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 51.18 332.76 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 43.621 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(   if\( _fstricmp\( pArray[ i ], pFind \) == 0 \) return i + 1;)Tj
+ET
+endstream
+endobj
+12 0 obj
+<<
+/ProcSet [/PDF /Text]
+/ColorSpace <</DefaultRGB 1 0 R>>
+/Font <<
+/F2 7 0 R
+>>
+>>
+endobj
+14 0 obj
+<<
+/Filter /LZWDecode
+/Width 77
+/Height 99
+/BitsPerComponent 8
+/ColorSpace [/Indexed /DeviceRGB 255 2 0 R]
+/Length 614
+>>
+stream
+Äö8$ÑBaP∏d.àDbQ84>)åFb—ò‰vêH`±∏≤L¨ëJbIT∂#,óLaRID°Ø5õ…g3ôƒÚw=úM®ŸÑ"m2îÕ)∏%ôHòI†≤y,ûÉT´‘®Û*t•7´X+t˘ùøb¨–(VãeRU]©ÿ.5[íJµÕoU´ÂZøC¿N£óµ&ç^ù‚0∞‹&.A,°Xq—®>G'∆ÂÚô©ég9œg‚U≈ûß¶âÈlqç&ã7Æëfu{>ái€„·zã•{gmΩ[3ΩùkO¢Æﬂ¯˚ÓGπª√w˝∑=‘‹ªö'JSGÈ˜xóËOí›{Ì_7P´wS£Ïµ¡8ﬂ/ììÒ∫u˛¥˛∂V˝´éÛ‰Ó?–*Çπ∏o˚å9O§ Ü.Ûx™µI”J∫¬m∆˜!/ªûÌ9l„d„¨o√€CC4˛¿oäÙ/)Y£0l(ıæ"Õ
+ßèT/º∞À‹˚Ω∞„´4Ô´¡»2'I“Ñç)CåÑ')≤ƒ5-4lC¶Ì¢2¸◊Àåc≥ºÎ€$¸¬ååòïÃ0™˚7• S?:"´46¿Òl-!G˚ÆüF+Õ"
+ƒi…sZ“?N5$Á®ndä¡¢TR¬’RÍbÒ'ı–ï.¡”Tnø¬T:°2•ıÑ‡ ¿Û√.®∑®ÛP”Lº©!«s‰’Œol$πIµJÎ™ÎEjÙP/*ÁA≈L]~ÍZÓÉCNI3õÛMV”ÀÿÊJm‹oU‹,Ìe3\uï≤‹›Ìº≠EWSMÌd›m≠Ú‹_o}˚}_Ë:
+endstream
+endobj
+15 0 obj
+<<
+/Length 14572
+>>
+stream
+1 g
+1 792 621.69 -804.54 re
+F
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 755.43 62.04 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 747.871 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  return 0;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 746.04 5.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 738.481 Tm
+0 Tr
+0 g
+(})Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 727.26 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 719.701 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 717.87 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 710.311 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* htoi : Converts passed hex string to numerical value               */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 708.48 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 700.921 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**------------------------------------------------------------------**/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 699.09 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 691.531 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Input   : pStr - Address of string to be converted                 */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 689.7 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 682.141 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*           iDef - Default value                                     */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 680.31 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 672.751 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Output  : Value of string or 'iDef' if passed string doesn't       */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 670.92 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 663.361 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*           represent a valid hex number.                            */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 661.53 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 653.971 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 652.14 180.48 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 644.581 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(INT htoi\( PCHAR pStr, INT iDef \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 642.75 5.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 635.191 Tm
+0 Tr
+0 g
+({)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 633.36 112.8 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 625.801 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  INT iNumChars = 0;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 623.97 84.6 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 616.411 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  INT iVal = 0;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 605.19 67.68 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 597.631 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  if\( pStr \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 595.8 16.92 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 588.241 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  {)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 586.41 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 578.851 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    while\( *pStr == ' ' \) pStr ++;                     /* Skip spaces */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 577.02 62.04 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 569.461 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    for\(;;\))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 567.63 28.2 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 560.071 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    {)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 558.24 118.44 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 550.681 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(      switch\( *pStr \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 548.85 39.48 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 541.291 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(      {)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 539.46 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 531.901 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(        case '0':   case '1':   case '2':  /* Convert decimal numbers */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 530.07 231.24 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 522.511 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(        case '3':   case '4':   case '5':)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 520.68 231.24 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 513.121 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(        case '6':   case '7':   case '8':)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 511.29 95.88 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 503.731 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(        case '9':)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 501.9 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 494.341 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(          iVal *= 0x10;          /* Shift value one place to the left */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 492.51 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 484.951 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(          iVal += *\(pStr++\) - '0';              /* Add 'Unit's' place */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 483.12 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 475.561 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(          iNumChars++;     /* Increase number of converted characters */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 473.73 78.96 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 466.171 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(        break;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 464.34 231.24 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 456.781 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(        case 'a':   case 'b':   case 'c':)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 454.95 231.24 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 447.391 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(        case 'd':   case 'e':   case 'f':)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 445.56 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 438.001 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(          iVal *= 0x10;          /* Shift value one place to the left */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 436.17 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 428.611 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(          iVal += *\(pStr++\) - 'a' + 10;         /* Add 'Unit's' place */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 426.78 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 419.221 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(          iNumChars++;     /* Increase number of converted characters */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 417.39 78.96 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 409.831 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(        break;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 408 231.24 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 400.441 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(        case 'A':   case 'B':   case 'C':)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 398.61 231.24 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 391.051 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(        case 'D':   case 'E':   case 'F':)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 389.22 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 381.661 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(          iVal *= 0x10;          /* Shift value one place to the left */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 379.83 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 372.271 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(          iVal += *\(pStr++\) - 'A' + 10;         /* Add 'Unit's' place */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 370.44 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 362.881 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(          iNumChars++;     /* Increase number of converted characters */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 361.05 78.96 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 353.491 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(        break;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 351.66 90.24 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 344.101 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(        default:)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 342.27 287.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 334.711 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(           return \( iNumChars != 0 \) ? iVal : iDef;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 332.88 39.48 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 325.321 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(      })Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 323.49 28.2 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 315.931 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    })Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 314.1 16.92 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 306.541 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  })Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 304.71 78.96 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 297.151 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  return iDef;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 295.32 5.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 287.761 Tm
+0 Tr
+0 g
+(})Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 276.54 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 268.981 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 267.15 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 259.591 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* strichr :  Find first occurrence of a partial string without       */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 257.76 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 250.201 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*            taking case into account.                               */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 248.37 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 240.811 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**------------------------------------------------------------------**/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 238.98 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 231.421 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Input   : pStr    - Address of string to be searched               */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 229.59 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 222.031 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*           pSearch - Partial string to be searched for              */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 220.2 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 212.641 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/* Output  : Address of character that follows the first occurrence   */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 210.81 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 203.251 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(/*           of partial string being searched for.                    */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 201.42 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 193.861 Tm
+0 Tr
+0 g
+0.001 Tc
+(/**********************************************************************/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 192.03 236.88 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 184.471 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(PCHAR strichr\( PCHAR pStr, PCHAR pSearch \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 182.64 5.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 175.081 Tm
+0 Tr
+0 g
+({)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 173.25 129.72 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 165.691 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  if\( pStr && pSearch \))Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 163.86 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 156.301 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  { INT iLen;                              /* Length of search string */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 145.08 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 137.521 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    iLen = _fstrlen\( pSearch \); /* Model independent string functions */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 135.69 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 128.131 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(    while\( *pStr \)         /* String to be searched still not empty ? */)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 126.3 287.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 118.741 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(      if\( _fstrnicmp\( pStr, pSearch, iLen \) == 0 \) )Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 116.91 39.48 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 109.351 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(      {)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 107.52 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 99.961 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(             /*- Pass address of character after found search string -*/)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 98.13 129.72 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 90.571 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(        pStr += iLen;  )Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 88.74 270.72 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 81.181 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(        if\( *pStr \) return pStr;                )Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 79.35 39.48 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 71.791 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(      })Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 69.96 101.52 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 62.401 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(      else pStr++;)Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 60.57 16.92 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 53.011 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  })Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 51.18 406.08 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 43.621 Tm
+0 Tr
+0 g
+0.001 Tc
+0 Tw
+(  return NULL;                             /* Search string not found */)Tj
+ET
+endstream
+endobj
+16 0 obj
+<<
+/ProcSet [/PDF /Text]
+/ColorSpace <</DefaultRGB 1 0 R>>
+/Font <<
+/F2 7 0 R
+>>
+>>
+endobj
+18 0 obj
+<<
+/Filter /LZWDecode
+/Width 77
+/Height 99
+/BitsPerComponent 8
+/ColorSpace [/Indexed /DeviceRGB 255 2 0 R]
+/Length 270
+>>
+stream
+Äö8$ÑBaP∏d.àDbQ84>)åFb—ò‰vêH`±πñ1$ìJb1µdµY*òB%§Vk7ôN'PIúÓa=üJh-â!£Q„‘öTrôMì‘'ı)U>©´U‚ö‘2π]ÖWÏõ.Àf≥”≠6´]F€±[n6ªù¶ÎgªŸo6;›Ç˚]ø÷∞5|SR√‘14‹]+G«—24ú˚+;ÀŒ≥3å‹ﬂ;5œÕ43Nﬂ“’t˙ç\OSB÷÷62Ωùok◊…∑4]Ω{{ﬂ¬wr.#É¬„Ÿ92>\€õ<ÁÙ:-~,É´hËı„Ω´ggß‘Ô˜#^'O≈nÔyºæûå
+endstream
+endobj
+19 0 obj
+<<
+/Length 335
+>>
+stream
+1 g
+1 792 621.69 -804.54 re
+F
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 755.43 5.64 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 747.871 Tm
+0 Tr
+0 g
+(})Tj
+ET
+q
+612.25 792 -611.25 -792 re
+W n
+1 g
+36.58 736.65 33.84 -9.39 re
+F
+Q
+BT
+/F2 1 Tf
+9.39 0 0 9.39 36.58 729.091 Tm
+0 Tr
+0 g
+0.001 Tc
+(#endif)Tj
+ET
+endstream
+endobj
+20 0 obj
+<<
+/ProcSet [/PDF /Text]
+/ColorSpace <</DefaultRGB 1 0 R>>
+/Font <<
+/F2 7 0 R
+>>
+>>
+endobj
+7 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F2
+/Encoding 21 0 R
+/BaseFont /Courier
+>>
+endobj
+21 0 obj
+<<
+/Type /Encoding
+/Differences [
+ 0/grave/acute/circumflex/tilde/macron/breve/dotaccent/dieresis
+/ring/cedilla/hungarumlaut/ogonek/caron/dotlessi/bullet/bullet
+/bullet/bullet/bullet/bullet/bullet/bullet/bullet/bullet
+/bullet/bullet/bullet/bullet/bullet/bullet/bullet/bullet
+ 39/quotesingle 96/grave 127/bullet/bullet/bullet/quotesinglbase/florin/quotedblbase
+/ellipsis/dagger/daggerdbl/circumflex/perthousand/Scaron/guilsinglleft/OE
+/bullet/bullet/bullet/bullet/quoteleft/quoteright/quotedblleft/quotedblright
+/bullet/endash/emdash/tilde/trademark/scaron/guilsinglright/oe
+/bullet/bullet/Ydieresis/space 164/currency 166/brokenbar 168/dieresis/copyright
+/ordfeminine 172/logicalnot/hyphen/registered/macron/degree/plusminus/twosuperior
+/threesuperior/acute/mu 183/periodcentered/cedilla/onesuperior/ordmasculine 188/onequarter
+/onehalf/threequarters 192/Agrave/Aacute/Acircumflex/Atilde/Adieresis/Aring
+/AE/Ccedilla/Egrave/Eacute/Ecircumflex/Edieresis/Igrave/Iacute
+/Icircumflex/Idieresis/Eth/Ntilde/Ograve/Oacute/Ocircumflex/Otilde
+/Odieresis/multiply/Oslash/Ugrave/Uacute/Ucircumflex/Udieresis/Yacute
+/Thorn/germandbls/agrave/aacute/acircumflex/atilde/adieresis/aring
+/ae/ccedilla/egrave/eacute/ecircumflex/edieresis/igrave/iacute
+/icircumflex/idieresis/eth/ntilde/ograve/oacute/ocircumflex/otilde
+/odieresis/divide/oslash/ugrave/uacute/ucircumflex/udieresis/yacute
+/thorn/ydieresis
+]
+>>
+endobj
+3 0 obj
+<<
+/Type /Page
+/Parent 8 0 R
+/Resources 6 0 R
+/Contents 5 0 R
+/Thumb 4 0 R
+>>
+endobj
+9 0 obj
+<<
+/Type /Page
+/Parent 8 0 R
+/Resources 12 0 R
+/Contents 11 0 R
+/Thumb 10 0 R
+>>
+endobj
+13 0 obj
+<<
+/Type /Page
+/Parent 8 0 R
+/Resources 16 0 R
+/Contents 15 0 R
+/Thumb 14 0 R
+>>
+endobj
+17 0 obj
+<<
+/Type /Page
+/Parent 8 0 R
+/Resources 20 0 R
+/Contents 19 0 R
+/Thumb 18 0 R
+>>
+endobj
+8 0 obj
+<<
+/Type /Pages
+/Kids [3 0 R 9 0 R 13 0 R 17 0 R ]
+/Count 4
+/MediaBox [0 0 612 792 ]
+>>
+endobj
+22 0 obj
+<<
+/Type /Catalog
+/Pages 8 0 R
+>>
+endobj
+23 0 obj
+<<
+/CreationDate (D:19960306161214)
+/Producer (Acrobat Distiller 2.0 for Windows)
+>>
+endobj
+xref
+0 24
+0000000000 65535 f
+0000000017 00000 n
+0000000182 00000 n
+0000048943 00000 n
+0000000736 00000 n
+0000001468 00000 n
+0000015889 00000 n
+0000047405 00000 n
+0000049362 00000 n
+0000049045 00000 n
+0000015997 00000 n
+0000016768 00000 n
+0000030835 00000 n
+0000049150 00000 n
+0000030944 00000 n
+0000031725 00000 n
+0000046357 00000 n
+0000049256 00000 n
+0000046466 00000 n
+0000046903 00000 n
+0000047296 00000 n
+0000047509 00000 n
+0000049473 00000 n
+0000049529 00000 n
+trailer
+<<
+/Size 24
+/Root 22 0 R
+/Info 23 0 R
+/ID [<57149f5fc7fe69007d2ad87707b9a265><57149f5fc7fe69007d2ad87707b9a265>]
+>>
+startxref
+49636
+%%EOF
+22 0 obj
+<< 
+/Type /Catalog 
+/Pages 8 0 R 
+/Outlines 24 0 R 
+/OpenAction [ 3 0 R /FitBH -32768 ] 
+>> 
+endobj
+23 0 obj
+<< 
+/CreationDate (D:19960306161214)
+/Producer (Acrobat Distiller 2.0 for Windows)
+/ModDate (D:19960308151110)
+>> 
+endobj
+24 0 obj
+<< 
+/Count 0 
+/Type /Outlines 
+>> 
+endobj
+xref
+0 1 
+0000000000 65535 f
+22 3 
+0000050284 00000 n
+0000050401 00000 n
+0000050539 00000 n
+trailer
+<<
+/Size 25
+/Info 23 0 R 
+/Root 22 0 R 
+/Prev 49636 
+/ID[<57149f5fc7fe69007d2ad87707b9a265><b1fd0e919c0f45e87b3382b399856eda>]
+>>
+startxref
+50596
+%%EOF

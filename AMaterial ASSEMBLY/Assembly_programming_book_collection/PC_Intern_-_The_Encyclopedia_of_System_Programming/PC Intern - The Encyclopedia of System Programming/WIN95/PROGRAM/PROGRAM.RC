@@ -1,0 +1,81 @@
+//Microsoft Visual C++ generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_CHOOSEGROUP DIALOG DISCARDABLE  0, 0, 282, 122
+STYLE DS_MODALFRAME | WS_POPUP | WS_VISIBLE | WS_CAPTION | WS_SYSMENU
+CAPTION "Install under..."
+FONT 8, "MS Sans Serif"
+BEGIN
+    DEFPUSHBUTTON   "OK",IDOK,211,5,64,14
+    PUSHBUTTON      "Cancel",IDCANCEL,211,22,64,14
+    CONTROL         "Generic1",IDC_GROUPS,"SysTreeView32",WS_BORDER | 
+                    WS_TABSTOP | 0x17,5,5,200,83
+    EDITTEXT        IDC_GROUPNAME,55,105,150,14,ES_AUTOHSCROLL
+    LTEXT           "Group name:",IDC_GROUPNAMELABEL,5,108,48,8
+    LTEXT           "Selection:",IDC_STATIC,5,90,45,10
+    LTEXT           "",IDC_SELECTION,55,90,150,10
+    LTEXT           "PCI-Picture",IDC_PCIPICTURE,210,50,65,24,NOT WS_VISIBLE
+END
+
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "\r\n"
+    "\0"
+END
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Bitmap
+//
+
+IDB_PCI                 BITMAP  DISCARDABLE     "bitmap1.bmp"
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+

@@ -1,0 +1,493 @@
+
+
+<HTML>
+<HEAD>
+<META name=vsisbn content="155622429x">
+<META name=vstitle content="Developing Utilities in Assembly Language">
+<META name=vsauthor content="Deborah L. Cooper">
+<META name=vspublisher content="Wordware Publishing, Inc.">
+<META name=vspubdate content="06/01/94">
+<META name=vscategory content="Programming Languages: Assembler">
+
+
+
+
+
+<TITLE>Developing Utilities in Assembly Language:INTRODUCTION</TITLE>
+<!-- BEGIN HEADER -->
+<META NAME="ROBOTS" CONTENT="NOINDEX, NOFOLLOW">
+<SCRIPT>
+<!--
+function displayWindow(url, width, height) {
+        var Win = window.open(url,"displayWindow",'width=' + width +
+',height=' + height + ',resizable=1,scrollbars=yes');
+}
+//-->
+</SCRIPT>
+
+<!-- HEADER -->
+<STYLE type="text/css">
+<!--
+A:hover { color:red }
+-->
+</STYLE>
+
+<!-- HEADER -->
+<STYLE type="text/css"> 
+ <!--
+ A:hover  {
+ 	color : Red;
+ }
+ -->
+ </STYLE>
+
+<script language="JavaScript1.2">
+<!--
+function checkForQuery(fm) {
+  /* get the query value */
+  var i = escape(fm.query.value);
+  if (i == "") {
+      alert('Please enter a search word or phrase');
+      return false;
+  }                  /* query is blank, dont run the .jsp file */
+  else return true;  /* execute the .jsp file */
+}
+//-->
+</script>
+
+</HEAD>
+<body background="back.jpg" tppabs="http://corpitk.earthweb.com/images/back.jpg" bgcolor="#FFFFFF" link="#003399" alink="#FF0000" vlink="#003399" topmargin=0 leftmargin=0 marginheight=0 marginwidth=0>
+
+<table bgcolor="#003366" width="100%" border="0" cellpadding="0" cellspacing="0">
+	<tr>
+		<td height="95" bgcolor="#003366">&nbsp;&nbsp;&nbsp;<a href="javascript:if(confirm('http://www.earthweb.com/  \n\nThis file was not retrieved by Teleport Pro, because it is addressed on a domain or path outside the boundaries set for its Starting Address.  \n\nDo you want to open it from the server?'))window.location='http://www.earthweb.com/'" tppabs="http://www.earthweb.com/" target="resource window"><img src="ew_logo.jpg" tppabs="http://corpitk.earthweb.com/images/ew_logo.jpg" width="109" height="93" alt="EarthWeb" border="0"></a>&nbsp;&nbsp;&nbsp;</td>
+
+				<td height="95" bgcolor="#003366">
+				<table>
+				<tr valign="top">
+				<td nowrap>&nbsp;&nbsp;
+				<!--  Begin Ads area=itk.search aamsz=468x60 //-->
+<a href="javascript:if(confirm('http://www.datamation.com/  \n\nThis file was not retrieved by Teleport Pro, because it is addressed on a domain or path outside the boundaries set for its Starting Address.  \n\nDo you want to open it from the server?'))window.location='http://www.datamation.com/'" tppabs="http://www.datamation.com/" target="ad_win"><img src="datamation_house_altgif.gif" tppabs="http://corpitk.earthweb.com/images/ads/datamation_house_altgif.gif" width=468 height=60 border=0 alt="datamation.com"></a>
+<!-- area=itk.search aamsz=468x60 End Ads //-->
+				</td>
+				<td bgcolor="#003366">
+		<!--  Begin Ads area=itk.search aamsz=160x60 //-->
+<a href="javascript:if(confirm('http://www.earthweb.com/  \n\nThis file was not retrieved by Teleport Pro, because it is addressed on a domain or path outside the boundaries set for its Starting Address.  \n\nDo you want to open it from the server?'))window.location='http://www.earthweb.com/'" tppabs="http://www.earthweb.com/" target="ad_win"><img src="earthweb_sponsorship160x60.gif" tppabs="http://corpitk.earthweb.com/images/ads/earthweb_sponsorship160x60.gif" width=160 height=60 border=0 alt="Brought to you by EarthWeb"></a>
+<!-- area=itk.search aamsz=160x60 End Ads //-->
+			</td>
+		</tr>
+		</table>
+		<br>
+		</td>
+		</tr>
+</table>
+
+<!-- END HEADER -->
+
+<!-- BEGIN SUB HEADER -->
+
+	<table bgcolor="#003366" cellpadding="0" cellspacing="0" border="0" width="100%">
+
+<!-- ITK TOPNAV -->
+	
+	<tr>
+		<td align="left" valign="top" nowrap><a href="javascript:if(confirm('http://corpitk.earthweb.com/  \n\nThis file was not retrieved by Teleport Pro, because it is addressed on a domain or path outside the boundaries set for its Starting Address.  \n\nDo you want to open it from the server?'))window.location='http://corpitk.earthweb.com/'" tppabs="http://corpitk.earthweb.com/"><img src="home_off.gif" tppabs="http://corpitk.earthweb.com/images/top_tabs/home_off.gif" alt="Home" border="0"></a><a href="javascript:if(confirm('http://corpitk.earthweb.com/content/corp.html  \n\nThis file was not retrieved by Teleport Pro, because it is addressed on a domain or path outside the boundaries set for its Starting Address.  \n\nDo you want to open it from the server?'))window.location='http://corpitk.earthweb.com/content/corp.html'" tppabs="http://corpitk.earthweb.com/content/corp.html"><img src="subscribe.gif" tppabs="http://corpitk.earthweb.com/images/top_tabs/subscribe.gif" alt="Subscribe" border="0"></a><a href="javascript:if(confirm('http://corpitk.earthweb.com/search/  \n\nThis file was not retrieved by Teleport Pro, because it is addressed on a domain or path outside the boundaries set for its Starting Address.  \n\nDo you want to open it from the server?'))window.location='http://corpitk.earthweb.com/search/'" tppabs="http://corpitk.earthweb.com/search/"><img src="search.gif" tppabs="http://corpitk.earthweb.com/images/top_tabs/search.gif" alt="Search" border="0"></a><a href="javascript:if(confirm('http://corpitk.earthweb.com/faq/faq.html  \n\nThis file was not retrieved by Teleport Pro, because it is addressed on a domain or path outside the boundaries set for its Starting Address.  \n\nDo you want to open it from the server?'))window.location='http://corpitk.earthweb.com/faq/faq.html'" tppabs="http://corpitk.earthweb.com/faq/faq.html"><img src="faq.gif" tppabs="http://corpitk.earthweb.com/images/top_tabs/faq.gif" alt="FAQ" border="0"></a><a href="javascript:if(confirm('http://corpitk.earthweb.com/sitemap.html  \n\nThis file was not retrieved by Teleport Pro, because it is addressed on a domain or path outside the boundaries set for its Starting Address.  \n\nDo you want to open it from the server?'))window.location='http://corpitk.earthweb.com/sitemap.html'" tppabs="http://corpitk.earthweb.com/sitemap.html"><img src="sitemap.gif" tppabs="http://corpitk.earthweb.com/images/top_tabs/sitemap.gif" alt="Sitemap" border="0"></a><a href="javascript:if(confirm('http://corpitk.earthweb.com/contactus.html  \n\nThis file was not retrieved by Teleport Pro, because it is addressed on a domain or path outside the boundaries set for its Starting Address.  \n\nDo you want to open it from the server?'))window.location='http://corpitk.earthweb.com/contactus.html'" tppabs="http://corpitk.earthweb.com/contactus.html"><img src="contact_us.gif" tppabs="http://corpitk.earthweb.com/images/top_tabs/contact_us.gif" alt="Contact Us" border="0"></a></td> 
+	</tr>
+	
+	
+<!-- END of ITK TOPNAV -->
+
+<!-- ITK LOGO and newsletter sign up -->
+
+	</table>
+	
+	<table cellpadding="0" cellspacing="0" border="0" width="100%">
+
+	<tr>
+		<td align="left" valign="top" nowrap><img src="itk_logo_sm.jpg" tppabs="http://corpitk.earthweb.com/images/itk_logo_sm.jpg" alt="" border="0"></td>
+		<td align="right"><font face="verdana, sans-serif" size="1">
+<script language="JavaScript">
+<!-- 
+
+var days = new Array(8);
+days[1] = "Sunday";
+days[2] = "Monday";
+days[3] = "Tuesday";
+days[4] = "Wednesday";
+days[5] = "Thursday";
+days[6] = "Friday";
+days[7] = "Saturday";
+
+var months = new Array(13);
+months[1] = "January";
+months[2] = "February";
+months[3] = "March";
+months[4] = "April";
+months[5] = "May";
+months[6] = "June";
+months[7] = "July";
+months[8] = "August";
+months[9] = "September";
+months[10] = "October";
+months[11] = "November";
+months[12] = "December";
+
+var dateObj = new Date()
+var wday = days[dateObj.getDay() + 1]
+var lmonth = months[dateObj.getMonth() + 1]
+var date = dateObj.getDate()
+var fyear = dateObj.getYear()
+if (fyear <1000) fyear += 1900;
+document.write(wday + ", " + lmonth + " " + date + ", " + fyear)
+                
+//-->
+</script>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</font>
+<br><br>
+
+<!-- <img src="enterprise_logo.gif" tppabs="http://corpitk.earthweb.com/images/enterprise_logo.gif" width="254" height="51" border="0"> --></td>
+	</tr>
+	</table>
+	
+
+<!-- END ITK LOGO and newsletter sign up-->
+<!-- begin of ITK left NAV -->
+
+<!-- BEGIN LEFT NAVBAR -->
+
+	<table border="0" cellpadding="0" cellspacing="0">
+	
+	
+		<tr>
+		<td width="145" valign="top" align="left" rowspan=8>
+		
+	<!-- KEYWORD SEARCH -->	
+	
+<script language="JavaScript1.2">
+<!--
+function checkForQuery(fm) {
+  /* get the query value */
+  var i = escape(fm.query.value);
+  if (i == "") {
+      alert('Please enter a search word or phrase');
+      return false;
+  }                  /* query is blank, dont run the .jsp file */
+  else return true;  /* execute the .jsp file */
+}
+//-->
+</script>
+	
+	<form name="keyword" method="POST" action="http://ewsearch.earthweb.com/jsp/k2search/ewkwk2search.jsp">
+<img src="keyword_searcha.gif" tppabs="http://corpitk.earthweb.com/images/keyword_searcha.gif" vspace="5" width="145" alt="" border="0">
+<INPUT type="hidden" name="collection" value="corpitk">
+<INPUT type="hidden" name="altcoll" value="bookscorpitk">
+<INPUT type="hidden" name="hl" value="on">
+<INPUT name="sortspec" type=hidden value="score desc">
+<INPUT name=fields type=hidden value="vdkvgwkey score vstitle vsauthor vsisbn vspublisher vspubdate">		
+<INPUT name=imageprefix type=hidden value="http://corpitk.earthweb.com">
+<INPUT name=ssiFolder type=hidden value="corpitk">
+		
+		<table width="145" border="0" cellpadding="0" cellspacing="0">
+		<tr>
+		<td width="145">&nbsp;&nbsp;<input type="text" name="query" value="" size="11">&nbsp;<input type="image" width=28 height=23 border=0 value="Go" name="Go" src="go.gif" tppabs="http://corpitk.earthweb.com/images/go.gif" align=absmiddle><br>
+			<font face="arial, helvetica" size="2">
+			<img src="dotclear.gif" tppabs="http://corpitk.earthweb.com/images/dotclear.gif" width="1" height="5" alt="" border="0"><br>
+			
+			&nbsp;&nbsp;<a href="javascript:if(confirm('http://corpitk.earthweb.com/search/search-tips.html  \n\nThis file was not retrieved by Teleport Pro, because it is addressed on a domain or path outside the boundaries set for its Starting Address.  \n\nDo you want to open it from the server?'))window.location='http://corpitk.earthweb.com/search/search-tips.html'" tppabs="http://corpitk.earthweb.com/search/search-tips.html"><img src="arrows_blue.gif" tppabs="http://corpitk.earthweb.com/images/arrows_blue.gif" alt="" border="0"><font size="1" color="#ffffff">Search Tips</font></a><br>
+			&nbsp;&nbsp;<a href="javascript:if(confirm('http://corpitk.earthweb.com/search/  \n\nThis file was not retrieved by Teleport Pro, because it is addressed on a domain or path outside the boundaries set for its Starting Address.  \n\nDo you want to open it from the server?'))window.location='http://corpitk.earthweb.com/search/'" tppabs="http://corpitk.earthweb.com/search/"><img src="arrows_blue.gif" tppabs="http://corpitk.earthweb.com/images/arrows_blue.gif" alt="" border="0"><font size="1" color="#ffffff">Advanced Search</font></a><br>
+			
+			</font>
+			
+		</td>
+		<td width="5"><img src="dotclear.gif" tppabs="http://corpitk.earthweb.com/images/dotclear.gif" width=5 height=10 hspace="5" alt="" border="0"></td>
+		</tr>
+		</table>
+	</form>
+		
+		
+<!-- BROWSE BY TOPIC -->
+		
+
+<form name="meta" method="POST" action="http://ewsearch.earthweb.com/jsp/k2search/ewmetak2search.jsp">
+<img src="publication_searcha.gif" tppabs="http://corpitk.earthweb.com/images/publication_searcha.gif" width="145" alt="" border="0">
+<INPUT type="hidden" name="collection" value="bookscorpitk">
+<INPUT type="hidden" name="altcoll" value="corpitk">
+<INPUT type="hidden" name="hl" value="on">
+<INPUT name=sortspec type=hidden value="score desc">
+<INPUT name=fields type=hidden value="vdkvgwkey score vstitle vsauthor vspublisher vspubdate">
+<INPUT name=imageprefix type=hidden value="http://corpitk.earthweb.com">
+<INPUT name=ssiFolder type=hidden value="corpitk">
+		
+<table width="145" border="0" cellpadding="0" cellspacing="0">
+	
+			<tr>
+			<td valign="top">
+			&nbsp;&nbsp;<input type="text" name="query" value="" size="11">&nbsp;<input type="image" width=28 height=23 border=0 value="Go" name="Go" src="go.gif" tppabs="http://corpitk.earthweb.com/images/go.gif" align=absmiddle><br><font face="arial, helvetica" size="2">
+			&nbsp;&nbsp;<SELECT NAME="metatags" style="font-size: 12; font-family: sans-serif;" size="1">
+			<option value="vstitle" SELECTED>Title
+			<option value="vsauthor">Author
+			<option value="vspublisher">Publisher
+			<option value="vsisbn">ISBN			
+			</SELECT><br><br></font>
+			</td>
+			</tr>
+</table>
+</form>
+
+<form action="" name="catlist">	
+<table width="145" border="0" cellpadding="0" cellspacing="0">				
+			<tr>
+			<td valign="top">
+			<img src="jump_topica.gif" tppabs="http://corpitk.earthweb.com/images/jump_topica.gif" width="145" alt="" border="0">
+			</td>
+			</tr>
+			<tr>
+			<td width="145">
+				
+	        	<font face="Arial,helvetica" size="1">
+				&nbsp;&nbsp;<SELECT NAME="cat" onChange='top.location.href="javascript:if(confirm('http://corpitk.earthweb.com/reference/pro/155622429x/ch01/this.options[selectedIndex].value;\'  \n\nThis file was not retrieved by Teleport Pro, because the server reports that this file cannot be found.  \n\nDo you want to open it from the server?'))window.location='http://corpitk.earthweb.com/reference/pro/155622429x/ch01/this.options[selectedIndex].value;\''" tppabs="http://corpitk.earthweb.com/reference/pro/155622429x/ch01/this.options[selectedIndex].value;'" style="font-size: 10; font-family: sans-serif;">
+                        <option value="" selected>Please Select
+                        <option value="">-----------
+						<option value="/reference/dir.ai.html">Artificial Intel
+						<option value="/reference/dir.busman.html">Business &amp; Mgmt
+                        <option value="/reference/dir.components.html">Components
+                        <option value="/reference/dir.contentmanagement.html">Content Mgmt
+                        <option value="/reference/dir.certification1.html">Certification
+                        <option value="/reference/dir.databases.html">Databases
+                        <option value="/reference/dir.enterprisemanagement1.html">Enterprise Mgmt
+                        <option value="/reference/dir.funandgames1.html">Fun/Games
+                        <option value="/reference/dir.groupwareandcollaboration1.html">Groupware
+                        <option value="/reference/dir.hardware1.html">Hardware
+                        <option value="/reference/dir.ibmredbooks.html">IBM Redbooks
+                        <option value="/reference/dir.intranetandextranetdevelopment1.html">Intranet Dev
+                        <option value="/reference/dir.middleware.html">Middleware
+                        <option value="/reference/dir.multimediaandgraphicdesign1.html">Multimedia
+                        <option value="/reference/dir.networkservices1.html">Networks 
+                        <option value="/reference/dir.operatingsystems.html">OS
+                        <option value="/reference/dir.productivityapplications1.html">Productivity Apps
+                        <option value="/reference/dir.programminglanguages.html">Programming Langs
+                        <option value="/reference/dir.security1.html">Security  
+						<option value="/reference/dir.softwareengineering1.html">Soft Engineering
+                        <!-- <option value="/reference/dir.ewtraining1.html">Training Guides -->
+                        <option value="/reference/dir.userinterfaces.html">UI
+                        <option value="/reference/dir.webservices.html">Web Services
+                        <option value="/reference/dir.webmasterskills1.html">Webmaster
+                        <option value="/reference/dir.y2k1.html">Y2K
+                        <option value="">-----------
+                        <option value="/reference/whatsnew.html">New Arrivals
+                        </SELECT>
+						</font>
+			
+							</td>
+			</tr>
+			
+	</table>
+	</form>
+	
+<!-- LEFT NAV SEARCH END -->
+
+<a href="javascript:if(confirm('http://corpitk.earthweb.com/desktop/  \n\nThis file was not retrieved by Teleport Pro, because it is addressed on a domain or path outside the boundaries set for its Starting Address.  \n\nDo you want to open it from the server?'))window.location='http://corpitk.earthweb.com/desktop/'" tppabs="http://corpitk.earthweb.com/desktop/"><img src="desktop_icona.gif" tppabs="http://corpitk.earthweb.com/images/desktop_icona.gif" border=0 alt="Go to ITKnowledge Enterprise"></a><br><br>
+
+	</td>
+		
+
+<!-- END LEFT NAVBAR -->
+
+	
+<td width="15"><img src="clear_pixel.gif" tppabs="http://corpitk.earthweb.com/images/clear_pixel.gif" width="15" alt="" border="0"></td>
+
+<!-- end of ITK left NAV -->
+
+<!-- begin main content -->
+	
+	<td width="100%" valign="top" align="left">
+	
+<!-- END SUB HEADER -->
+<!-- Created by dB Page Builder.  http://www.pchelponline.com/bluestem -->
+
+<!--Begin Content Column -->
+
+<TABLE border=0 cellspacing=0 cellpadding=0>
+<tr>
+<td width=75 valign=top>
+<img src="155622429x.gif" tppabs="http://corpitk.earthweb.com/images/sm_covers/155622429x.gif" width=60 height=73 alt="Developing Utilities in Assembly Language" border="1">
+</td>
+<td align="left">
+    <font face="arial, helvetica" size="-1" color="#336633"><b>Developing Utilities in Assembly Language</b></font>
+    <br>
+    <font face="arial, helvetica" size="-1"><i>by Deborah L. Cooper</i>
+    <br>
+    Wordware Publishing, Inc.
+    <br>
+    <b>ISBN:</b>&nbsp;155622429x<b>&nbsp;&nbsp;&nbsp;Pub Date:</b>&nbsp;06/01/94</font>
+</td>
+</tr>
+</table>
+<P>
+<FORM name= "search2" method="POST" action="http://ewsearch.earthweb.com/jsp/k2search/ewintrak2search.jsp">
+<INPUT type="hidden" name="collection" value="corpitk">
+<INPUT type="hidden" name="altcoll" value="bookscorpitk">
+<INPUT type="hidden" name="hl" value="on">
+<INPUT name="sortspec" type=hidden value="score desc">
+<INPUT name="fields" type=hidden value="vdkvgwkey score vstitle vsisbn vsauthor vspublisher vspubdate">
+<INPUT name="imageprefix" type=hidden value="http://corpitk.earthweb.com">
+<INPUT name="ssiFolder" type=hidden value="corpitk">
+<INPUT type="hidden" name="bookid" value="corpitk.earthweb.comreferencepro155622429x">
+
+<font face="arial, helvetica" size=2><b>Search this book:</b></font><br>
+<INPUT NAME="query" size=25 VALUE="">&nbsp;<input type="image" width=28 height=23 border=0 value="Go" name="Go" src="go.gif" tppabs="http://corpitk.earthweb.com/images/go.gif" align=absmiddle>
+
+</form>
+
+
+<!-- Empty Reference Subhead-->
+
+<!--ISBN=155622429X//-->
+<!--TITLE=Developing Utilities in Assembly Language//-->
+<!--AUTHOR=Deborah L. Cooper//-->
+<!--PUBLISHER=Wordware Publishing, Inc.//-->
+<!--CHAPTER=1//-->
+<!--PAGES=001-005//-->
+<!--UNASSIGNED1//-->
+<!--UNASSIGNED2//-->
+
+<CENTER>
+<TABLE BORDER>
+<TR>
+<TD><A HREF="ewtoc.html" tppabs="http://corpitk.earthweb.com/reference/pro/155622429x/ewtoc.html">Previous</A></TD>
+<TD><A HREF="ewtoc.html" tppabs="http://corpitk.earthweb.com/reference/pro/155622429x/ewtoc.html">Table of Contents</A></TD>
+<TD><A HREF="006-009.html" tppabs="http://corpitk.earthweb.com/reference/pro/155622429x/ch02/006-009.html">Next</A></TD>
+</TR>
+</TABLE>
+</CENTER>
+<P><BR></P>
+<H2><A NAME="Heading1"></A><FONT COLOR="#000077">Chapter 1<BR>INTRODUCTION
+</FONT></H2>
+<P>Walk into any bookstore that features computer programming books for the IBM PC, in particular those related to assembly language programming, and you&#146;ll be sadly disappointed. Certainly, you can find several volumes that describe the various components of the 8086-8088 instruction set and how they are used. You will also surely find a plethora of books devoted to descriptions of the hundreds of DOS and BIOS function calls built into the PC&#146;s operating system. However, you will find few, if any, books that will show you how to develop a program from scratch.</P>
+<P>This book is called &#147;Developing Utilities in Assembly Language,&#148; which exactly describes its theme. The key word here is &#147;developing.&#148; By studying the source code listings for the programs contained in this book and following the detailed explanations of how the programs were constructed, you will learn a great deal about assembly language programming on the PC&#151;things that the other books neglect to cover.</P>
+<P>This book describes many useful programming techniques you can master and use when creating your own programs. You will learn how to design programs from start to finish. To this end, it is hoped that this book will spark your imagination, creativity and productivity. Therefore, don&#146;t just give the book a once-over read. Study each section and the techniques and discussion presented. Think about how to undertake some of the challenges presented under &#147;Projects&#148;. Take the time to modify the source code files, add new features to the programs, or create entirely new programs from the ideas presented. The more time you take to play and learn, the more productive and rewarding will be your programming hobby or career.</P>
+<P>It is assumed that you are familiar with using DOS and BIOS function calls and have a good working knowledge of the PC&#146;s instruction set. You may, however, find it useful to have handy a good reference book or two that contains this information. Although this book is not a beginner&#146;s guide to learning assembly language, it will nevertheless be useful to people at all skill levels of assembly language programming, since no other book can show you how to develop programs from start to finish using the PC&#146;s resources.</P>
+<P>The utilities presented in this book can and should be used as a stepping-stone. That is, you can modify and enhance these programs to add more features, to optimize them or to use as starting points for other utilities.</P>
+<H3><A NAME="Heading2"></A><FONT COLOR="#000077">How This Book Is Organized</FONT></H3>
+<P>Each section of this book discusses the development and theories used to create a working program. To this end, the sections are presented in a uniform manner that is easy to follow. Each section contains the following:</P>
+<DL>
+<DD><B>&#149;</B>&nbsp;&nbsp;a description of the program&#146;s purpose and instructions on how to use it
+<DD><B>&#149;</B>&nbsp;&nbsp;a list of the DOS and BIOS function calls used in the program
+<DD><B>&#149;</B>&nbsp;&nbsp;a very detailed explanation of how the program was developed along with special techniques used
+<DD><B>&#149;</B>&nbsp;&nbsp;a short summary of what is covered in this section
+<DD><B>&#149;</B>&nbsp;&nbsp;one or more sources to consult for additional information
+<DD><B>&#149;</B>&nbsp;&nbsp;the actual ASM source code listing for the program itself
+</DL>
+<P>Because of the book&#146;s organization, it is not imperative that you start reading from page one. To explain, the programs contained in the first half of this book are all regular DOS utilities; the programs contained in the second half are TSR utilities. You may skip around to those sections that you are most interested in right now and then go back to the others later on. If you&#146;re a beginner, you will most likely start reading from the beginning of the book and progress to the end, learning about new methods and techniques as your expertise expands and grows.</P>
+<P>Each section describes one complete assembly language program. To this end, all the information is together in one section. This makes it far easier to learn as you follow along.</P>
+<H3><A NAME="Heading3"></A><FONT COLOR="#000077">What You Will Need with This Book</FONT></H3>
+<P>All the programs in this book were developed with Turbo Assembler 2.0. Even if you don&#146;t use this particular assembler package, the programs can be assembled without any modifications to the source code with another assembler package such as the Microsoft Macro Assembler.</P>
+<P>You should have the following equipment configuration (minimum) to use the programs presented:</P>
+<DL>
+<DD><B>&#149;</B>&nbsp;&nbsp;IBM PC, XT, AT, or compatible
+<DD><B>&#149;</B>&nbsp;&nbsp;640K random access memory (RAM)
+<DD><B>&#149;</B>&nbsp;&nbsp;at least one floppy or hard disk (hard disk recommended)
+<DD><B>&#149;</B>&nbsp;&nbsp;a monochrome or color video display
+<DD><B>&#149;</B>&nbsp;&nbsp;a dot matrix printer
+<DD><B>&#149;</B>&nbsp;&nbsp;DOS 3.3 or greater
+</DL>
+<H3><A NAME="Heading4"></A><FONT COLOR="#000077">Creating the Programs</FONT></H3>
+<P>Each program listing should be typed into your text editor and saved as an ASCII file. Then, compile the program with the following command sequence:</P>
+<BLOCKQUOTE>
+<P>TASM filename;</P>
+<P>TLINK filename;</P>
+<P>EXE2BIN filename filename.com</P>
+</BLOCKQUOTE>
+<P>Note that each program is compiled into a COM-style program. This makes the final version of the utility smaller, taking up less disk space, and makes the program quicker to load by the operating system.</P>
+<H3><A NAME="Heading5"></A><FONT COLOR="#000077">Program Disk Available</FONT></H3>
+<P>You might want to save yourself a lot of time typing, since the source code for all eight utilities presented in this book is quite long. A diskette containing the source code for all eight programs is packaged with this book.</P>
+<H3><A NAME="Heading6"></A><FONT COLOR="#000077">Comments and Suggestions</FONT></H3>
+<P>I would like to hear your comments, suggestions for improvements or corrections about any aspect of this book. You may contact meat the address below. All letters will be answered.</P>
+<DL>
+<DD>Deborah L. Cooper
+<DD>19901 - 55A Avenue
+<DD>Langley, B.C.
+<DD>V3A 3X4
+</DL>
+<H3><A NAME="Heading7"></A><FONT COLOR="#000077">Overview of Programs</FONT></H3>
+<P>This section briefly describes the utilities presented in this book. From this list, you can see that many different types of programs can be written in assembly language.</P>
+<P>These types of programs include DOS utilities, TSR (terminate and stay resident) utilities and special &#147;add-on&#148;programs to be used with applications such as WordPerfect. Each section explains how the program was created in assembly language, including special techniques used, as well as enhancements you can attempt on your own.</P>
+<P>Here are the programs:</P>
+<DL>
+
+<DT><B>MACLIST.ASM</B>
+<DD>An add-on utility for WordPerfect that displays the description for macro files. The resulting list can be directed to the screen, the printer, or to a newly created WordPerfect document file.
+<DT><B>DIRNAME.ASM</B>
+<DD>Renames subdirectories. This operation can normally be done only with the DOS &#147;SHELL&#148; program.
+<DT><B>FILEFIND.ASM</B>
+<DD>Quickly finds any file on a floppy or hard disk. This program is a prime example of recursive programming techniques.
+<DT><B>TRAPBOOT.ASM</B>
+<DD>Prevents a user from accidentally rebooting the computer system by disabling the keystroke combination Ctrl+Alt+Del.
+<DT><B>TRAPDEL.ASM</B>
+<DD>A utility that intercepts DOS&#146;s file delete function and places the to-be-deleted file in a special GARBAGE directory. Demonstrates how DOS functions can be manipulated.
+<DT><B>SAFE.ASM</B>
+<DD>Disables the DOS &#147;FORMAT&#148; command. It provides an example of using undocumented DOS function calls and further shows how to add new DOS commands or modify existing ones.
+<DT><B>CAPSLOCK.ASM</B>
+<DD>From the DOS command line, this utility produces normal characters, regardless of whether the CapsLock key is engaged or not.
+<DT><B>ICU.ASM</B>
+<DD>Displays a highlight bar across the screen where the cursor is located. This program is useful on laptop and notebook computers, as well as standard desktop machines, where you cannot easily see the cursor.</DL>
+<P><BR></P>
+<CENTER>
+<TABLE BORDER>
+<TR>
+<TD><A HREF="ewtoc.html" tppabs="http://corpitk.earthweb.com/reference/pro/155622429x/ewtoc.html">Previous</A></TD>
+<TD><A HREF="ewtoc.html" tppabs="http://corpitk.earthweb.com/reference/pro/155622429x/ewtoc.html">Table of Contents</A></TD>
+<TD><A HREF="006-009.html" tppabs="http://corpitk.earthweb.com/reference/pro/155622429x/ch02/006-009.html">Next</A></TD>
+</TR>
+</TABLE>
+</CENTER>
+
+<!-- all of the reference materials (books) have the footer and subfoot reveresed -->
+<!-- reference_subfoot = footer -->
+<!-- reference_footer = subfoot -->
+
+<!-- BEGIN SUB FOOTER -->
+	<br>
+	<img src="dotclear.gif" tppabs="http://corpitk.earthweb.com/images/dotclear.gif" width="5" height="7" border="0">
+	</TD>
+    </TR>
+	</TABLE>
+	
+	
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+	<tr>
+		<td align="left" width="160"><img src="bot_curve.jpg" tppabs="http://corpitk.earthweb.com/images/bot_curve.jpg" width="160" alt="" border="0"></td>
+		<td align="left" valign="top" nowrap><a href="javascript:if(confirm('http://corpitk.earthweb.com/  \n\nThis file was not retrieved by Teleport Pro, because it is addressed on a domain or path outside the boundaries set for its Starting Address.  \n\nDo you want to open it from the server?'))window.location='http://corpitk.earthweb.com/'" tppabs="http://corpitk.earthweb.com/"><img src="home_bot.gif" tppabs="http://corpitk.earthweb.com/images/top_tabs/home_bot.gif" alt="home" border="0"></a><a href="javascript:if(confirm('http://corpitk.earthweb.com/content/corp.html  \n\nThis file was not retrieved by Teleport Pro, because it is addressed on a domain or path outside the boundaries set for its Starting Address.  \n\nDo you want to open it from the server?'))window.location='http://corpitk.earthweb.com/content/corp.html'" tppabs="http://corpitk.earthweb.com/content/corp.html"><img src="subscribe_bot.gif" tppabs="http://corpitk.earthweb.com/images/top_tabs/subscribe_bot.gif" alt="subscribe" border="0"></a><a href="javascript:if(confirm('http://corpitk.earthweb.com/search/  \n\nThis file was not retrieved by Teleport Pro, because it is addressed on a domain or path outside the boundaries set for its Starting Address.  \n\nDo you want to open it from the server?'))window.location='http://corpitk.earthweb.com/search/'" tppabs="http://corpitk.earthweb.com/search/"><img src="search_bot.gif" tppabs="http://corpitk.earthweb.com/images/top_tabs/search_bot.gif" alt="search" border="0"></a><a href="javascript:if(confirm('http://corpitk.earthweb.com/faq/faq.html  \n\nThis file was not retrieved by Teleport Pro, because it is addressed on a domain or path outside the boundaries set for its Starting Address.  \n\nDo you want to open it from the server?'))window.location='http://corpitk.earthweb.com/faq/faq.html'" tppabs="http://corpitk.earthweb.com/faq/faq.html"><img src="faq_bot.gif" tppabs="http://corpitk.earthweb.com/images/top_tabs/faq_bot.gif" alt="faq" border="0"></a><a href="javascript:if(confirm('http://corpitk.earthweb.com/sitemap.html  \n\nThis file was not retrieved by Teleport Pro, because it is addressed on a domain or path outside the boundaries set for its Starting Address.  \n\nDo you want to open it from the server?'))window.location='http://corpitk.earthweb.com/sitemap.html'" tppabs="http://corpitk.earthweb.com/sitemap.html"><img src="sitemap_bot.gif" tppabs="http://corpitk.earthweb.com/images/top_tabs/sitemap_bot.gif" alt="sitemap" border="0"></a><a href="javascript:if(confirm('http://corpitk.earthweb.com/contactus.html  \n\nThis file was not retrieved by Teleport Pro, because it is addressed on a domain or path outside the boundaries set for its Starting Address.  \n\nDo you want to open it from the server?'))window.location='http://corpitk.earthweb.com/contactus.html'" tppabs="http://corpitk.earthweb.com/contactus.html"><img src="contact_us_bot.gif" tppabs="http://corpitk.earthweb.com/images/top_tabs/contact_us_bot.gif" alt="contactus" border="0"></a><img src="dotclear.gif" tppabs="http://corpitk.earthweb.com/images/dotclear.gif" width=260 height="1" alt="" border="0"></td> 
+	</tr>
+</table>
+
+	<table width="100%" bgcolor="#003366" border=0 cellpadding=0 cellspacing=0>
+		<tr>
+		<td align="left" width=145><img src="dotclear.gif" tppabs="http://corpitk.earthweb.com/images/dotclear.gif" width=145 height="1" alt="" border="0"></td>
+		
+		
+<!-- END SUB FOOTER -->
+
+<!-- all of the books have the footer and subfoot reveresed -->
+<!-- reference_subfoot = footer -->
+<!-- reference_footer = subfoot -->
+
+<!-- FOOTER -->
+			
+<td align="left" bgcolor="#003366">
+<table border="0" cellspacing="10" cellpadding="5">
+<tr>
+<td align="center">
+<font face="arial, helvetica" size="1" color="#cccccc"><b><a href="javascript:if(confirm('http://corpitk.earthweb.com/products.html  \n\nThis file was not retrieved by Teleport Pro, because it is addressed on a domain or path outside the boundaries set for its Starting Address.  \n\nDo you want to open it from the server?'))window.location='http://corpitk.earthweb.com/products.html'" tppabs="http://corpitk.earthweb.com/products.html"><font color="#0099CC">Products</font></a>&nbsp;|&nbsp; <a href="javascript:if(confirm('http://corpitk.earthweb.com/contactus.html  \n\nThis file was not retrieved by Teleport Pro, because it is addressed on a domain or path outside the boundaries set for its Starting Address.  \n\nDo you want to open it from the server?'))window.location='http://corpitk.earthweb.com/contactus.html'" tppabs="http://corpitk.earthweb.com/contactus.html"><font color="#0099CC">Contact Us</font></a>&nbsp;|&nbsp; <a href="javascript:if(confirm('http://corpitk.earthweb.com/aboutus.html  \n\nThis file was not retrieved by Teleport Pro, because it is addressed on a domain or path outside the boundaries set for its Starting Address.  \n\nDo you want to open it from the server?'))window.location='http://corpitk.earthweb.com/aboutus.html'" tppabs="http://corpitk.earthweb.com/aboutus.html"><font color="#0099CC">About Us</font></a>&nbsp;|&nbsp; <a href="javascript:if(confirm('http://www.earthweb.com/about_us/privacy.html  \n\nThis file was not retrieved by Teleport Pro, because it is addressed on a domain or path outside the boundaries set for its Starting Address.  \n\nDo you want to open it from the server?'))window.location='http://www.earthweb.com/about_us/privacy.html'" tppabs="http://www.earthweb.com/about_us/privacy.html" target="resource window"><font color="#0099CC">Privacy</font></a> &nbsp;|&nbsp; <a href="javascript:if(confirm('http://www.itmarketer.com/  \n\nThis file was not retrieved by Teleport Pro, because it is addressed on a domain or path outside the boundaries set for its Starting Address.  \n\nDo you want to open it from the server?'))window.location='http://www.itmarketer.com/'" tppabs="http://www.itmarketer.com/" target="resource window"><font color="#0099CC">Ad Info</font></a> &nbsp;|&nbsp; <a href="javascript:if(confirm('http://corpitk.earthweb.com/  \n\nThis file was not retrieved by Teleport Pro, because it is addressed on a domain or path outside the boundaries set for its Starting Address.  \n\nDo you want to open it from the server?'))window.location='http://corpitk.earthweb.com/'" tppabs="http://corpitk.earthweb.com/"><font color="#0099CC">Home</font></a></b>
+<br><br>Use of this site is subject to certain <a href="javascript:if(confirm('http://corpitk.earthweb.com/agreement.html  \n\nThis file was not retrieved by Teleport Pro, because it is addressed on a domain or path outside the boundaries set for its Starting Address.  \n\nDo you want to open it from the server?'))window.location='http://corpitk.earthweb.com/agreement.html'" tppabs="http://corpitk.earthweb.com/agreement.html"><font color="#0099CC">Terms &amp; Conditions</font></a>, <a href="javascript:if(confirm('http://corpitk.earthweb.com/copyright.html  \n\nThis file was not retrieved by Teleport Pro, because it is addressed on a domain or path outside the boundaries set for its Starting Address.  \n\nDo you want to open it from the server?'))window.location='http://corpitk.earthweb.com/copyright.html'" tppabs="http://corpitk.earthweb.com/copyright.html"><font color="#0099CC">Copyright &copy; 1996-2000 EarthWeb Inc.</font></a> All rights reserved.  Reproduction whole or in part in any form or medium without express written <a href="javascript:if(confirm('http://www.earthweb.com/about_us/perm.html  \n\nThis file was not retrieved by Teleport Pro, because it is addressed on a domain or path outside the boundaries set for its Starting Address.  \n\nDo you want to open it from the server?'))window.location='http://www.earthweb.com/about_us/perm.html'" tppabs="http://www.earthweb.com/about_us/perm.html" target="resource window"><font color="#0099CC">permission</font></a> of EarthWeb is prohibited. Read EarthWeb's <A HREF="javascript:if(confirm('http://www.earthweb.com/about_us/privacy.html  \n\nThis file was not retrieved by Teleport Pro, because it is addressed on a domain or path outside the boundaries set for its Starting Address.  \n\nDo you want to open it from the server?'))window.location='http://www.earthweb.com/about_us/privacy.html'" tppabs="http://www.earthweb.com/about_us/privacy.html" target="resource window"><font color="#0099CC">privacy</font></A> statement.</font><br><br>
+</td>
+</tr>
+</table>
+
+</td>
+		</tr>
+</table>
+</BODY>
+</HTML>
+
+<!-- END FOOTER -->
+

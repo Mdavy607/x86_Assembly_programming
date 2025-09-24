@@ -1,0 +1,131 @@
+//Microsoft Developer Studio generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// English (U.S.) resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)
+#ifdef _WIN32
+LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US
+#pragma code_page(1252)
+#endif //_WIN32
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_DIALOG DIALOG DISCARDABLE  0, 0, 207, 261
+STYLE DS_MODALFRAME | WS_POPUP | WS_VISIBLE | WS_CAPTION | WS_SYSMENU
+CAPTION "TVDemo    (c) MITI & BHJ"
+FONT 8, "MS Sans Serif"
+BEGIN
+    CONTROL         "Generic1",IDC_TREEVIEW,"SysTreeView32",WS_BORDER | 
+                    WS_TABSTOP,6,5,194,85
+    CONTROL         "Has Buttons",IDC_HASBUTTONS,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,5,105,60,10
+    CONTROL         "Edit Labels",IDC_EDITLABELS,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,70,105,60,10
+    CONTROL         "Disable Drag Drop",IDC_DISABLEDRAGDROP,"Button",
+                    BS_AUTOCHECKBOX | WS_TABSTOP,130,105,70,10
+    CONTROL         "Has Lines",IDC_HASLINES,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,5,116,60,10
+    CONTROL         "Show Sel Always",IDC_SHOWSELALWAYS,"Button",
+                    BS_AUTOCHECKBOX | WS_TABSTOP,130,116,70,10
+    CONTROL         "Lines At Root",IDC_LINESATROOT,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,70,116,60,10
+    GROUPBOX        " Image / Selected ",IDC_STATIC,10,130,80,38
+    CTEXT           "Static",IDC_BUDDYIMAGE,20,140,20,11
+    CONTROL         "Generic2",IDC_IMAGE,"msctls_updown32",UDS_SETBUDDYINT | 
+                    UDS_AUTOBUDDY | UDS_ARROWKEYS | UDS_HORZ,20,156,20,10
+    CTEXT           "Static",IDC_BUDDYSELECTEDIMAGE,60,140,20,11
+    CONTROL         "Generic2",IDC_SELECTEDIMAGE,"msctls_updown32",
+                    UDS_SETBUDDYINT | UDS_AUTOBUDDY | UDS_ARROWKEYS | 
+                    UDS_HORZ,60,156,20,10
+    GROUPBOX        "Expanded / Selected",IDC_STATIC,110,130,80,38
+    CTEXT           "Static",IDC_BUDDYEXPANDEDIMAGE,120,140,20,11
+    CONTROL         "Generic2",IDC_EXPANDEDIMAGE,"msctls_updown32",
+                    UDS_SETBUDDYINT | UDS_AUTOBUDDY | UDS_ARROWKEYS | 
+                    UDS_HORZ,120,156,20,10
+    CTEXT           "Static",IDC_BUDDYEXPANDEDSELECTEDIMAGE,160,140,20,11
+    CONTROL         "Generic2",IDC_EXPANDEDSELECTEDIMAGE,"msctls_updown32",
+                    UDS_SETBUDDYINT | UDS_AUTOBUDDY | UDS_ARROWKEYS | 
+                    UDS_HORZ,160,156,20,10
+    GROUPBOX        "Overlay Index / State Image",IDC_STATIC,10,175,100,38
+    CTEXT           "Static",IDC_BUDDYOVERLAYINDEX,15,185,20,11
+    CONTROL         "Generic2",IDC_OVERLAYINDEX,"msctls_updown32",
+                    UDS_SETBUDDYINT | UDS_AUTOBUDDY | UDS_ARROWKEYS | 
+                    UDS_HORZ,15,201,20,10
+    CTEXT           "Static",IDC_BUDDYSTATEIMAGE,75,185,20,11
+    CONTROL         "Generic2",IDC_STATEIMAGE,"msctls_updown32",
+                    UDS_SETBUDDYINT | UDS_AUTOBUDDY | UDS_ARROWKEYS | 
+                    UDS_HORZ,75,201,20,10
+    LTEXT           "Text: ",IDC_STATIC,10,220,19,8
+    EDITTEXT        IDC_TEXT,35,220,155,15,ES_AUTOHSCROLL
+    DEFPUSHBUTTON   "Insert",IDC_INSERT,35,241,45,15
+    PUSHBUTTON      "Delete",IDC_DELETE,145,241,45,15
+    LTEXT           "",IDC_TREEPATH,40,90,160,10
+    LTEXT           "Selection: ",IDC_STATIC,5,90,32,8
+    LTEXT           "Static",IDC_PCINTERN,115,180,80,30,NOT WS_VISIBLE
+END
+
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Bitmap
+//
+
+IDB_DRAGCURSORS         BITMAP  DISCARDABLE     "bitmap1.bmp"
+IDB_PCINTERN            BITMAP  DISCARDABLE     "bmp00001.bmp"
+#endif    // English (U.S.) resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+

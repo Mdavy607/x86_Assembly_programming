@@ -1,0 +1,26 @@
+Acrobat Distiller 2.0 for Windows
+Wednesday, March 27, 1996 at 2:24PM
+=====================================================
+Watched Directory Frequency = 10 seconds
+After Distilling, PostScript Files = Moved
+
+Text and Graphics LZW Compression = ON
+Thumbnail Generation = ON
+Text and Graphics ASCII85 Filter = OFF
+Make Subsets of Embedded Fonts = ON
+
+Color Image Downsampling = OFF
+Color Image Downsampling Resolution = 72
+Color Image Compression = OFF
+Color Image Compression Using = JPEG Medium 
+
+Grayscale Image Downsampling = OFF
+Grayscale Image Downsampling Resolution = 72
+Grayscale Image Compression = OFF
+Grayscale Image Compression Using = JPEG Medium 
+
+Monochrome Image Downsampling = OFF
+Monochrome Image Downsampling Resolution = 300
+Monochrome Image Compression = OFF
+Monochrome Image Compression Using = LZW
+=====================================================

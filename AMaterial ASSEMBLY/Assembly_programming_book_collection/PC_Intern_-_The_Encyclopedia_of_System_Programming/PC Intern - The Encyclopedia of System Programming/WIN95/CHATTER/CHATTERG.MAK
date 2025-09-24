@@ -1,0 +1,105 @@
+# Microsoft Visual C++ generated build script - Do not modify
+
+PROJ = CHATTER
+DEBUG = 0
+PROGTYPE = 0
+CALLER = 
+ARGS = 
+DLLS = 
+D_RCDEFINES = -d_DEBUG
+R_RCDEFINES = -dNDEBUG
+ORIGIN = MSVC
+ORIGIN_VER = 1.00
+PROJPATH = D:\PC_INT~2\CHATTER\
+USEMFC = 1
+CC = cl
+CPP = cl
+CXX = cl
+CCREATEPCHFLAG = 
+CPPCREATEPCHFLAG = 
+CUSEPCHFLAG = 
+CPPUSEPCHFLAG = 
+FIRSTC = CHATTER.C   
+FIRSTCPP =             
+RC = rc
+CFLAGS_D_WEXE = /nologo /G2 /Zp1 /W3 /Zi /AL /Od /D "_DEBUG" /FR /GA /Fd"ISDNCHAT.PDB"
+CFLAGS_R_WEXE = /nologo /G2 /Zp1 /W3 /AL /O1 /D "NDEBUG" /FR /GA 
+LFLAGS_D_WEXE = /NOLOGO /ONERROR:NOEXE /NOD /PACKC:61440 /CO /ALIGN:16 /STACK:10240
+LFLAGS_R_WEXE = /NOLOGO /ONERROR:NOEXE /NOD /PACKC:61440 /ALIGN:16 /STACK:10240
+LIBS_D_WEXE = lafxcwd oldnames libw commdlg shell olecli olesvr llibcew
+LIBS_R_WEXE = lafxcw oldnames libw commdlg shell olecli olesvr llibcew
+RCFLAGS = /nologo
+RESFLAGS = /nologo
+RUNFLAGS = 
+DEFFILE = CHATTER.DEF
+OBJS_EXT = 
+LIBS_EXT = CTL3D.LIB ISDNFS.LIB 
+!if "$(DEBUG)" == "1"
+CFLAGS = $(CFLAGS_D_WEXE)
+LFLAGS = $(LFLAGS_D_WEXE)
+LIBS = $(LIBS_D_WEXE)
+MAPFILE = nul
+RCDEFINES = $(D_RCDEFINES)
+!else
+CFLAGS = $(CFLAGS_R_WEXE)
+LFLAGS = $(LFLAGS_R_WEXE)
+LIBS = $(LIBS_R_WEXE)
+MAPFILE = nul
+RCDEFINES = $(R_RCDEFINES)
+!endif
+!if [if exist MSVC.BND del MSVC.BND]
+!endif
+SBRS = CHATTER.SBR
+
+
+CTL3D_DEP = 
+
+ISDNFS_DEP = 
+
+CHATTER_DEP = d:\pc_int~2\chatter\ctl3d.h
+
+
+CHATTER_DEP = d:\pc_int~2\chatter\isdnfs.h \
+	d:\pc_int~2\chatter\isdnpro.h
+
+
+all:	$(PROJ).EXE $(PROJ).BSC
+
+CHATTER.RES:	CHATTER.RC $(CHATTER_RCDEP)
+	$(RC) $(RCFLAGS) $(RCDEFINES) -r CHATTER.RC
+
+CHATTER.OBJ:	CHATTER.C $(CHATTER_DEP)
+	$(CC) $(CFLAGS) $(CCREATEPCHFLAG) /c CHATTER.C
+
+
+$(PROJ).EXE::	CHATTER.RES
+
+$(PROJ).EXE::	CHATTER.OBJ $(OBJS_EXT) $(DEFFILE)
+	echo >NUL @<<$(PROJ).CRF
+CHATTER.OBJ +
+$(OBJS_EXT)
+$(PROJ).EXE
+$(MAPFILE)
+C:\MSVC\CDK16\LIB\+
+c:\msvc\lib\+
+c:\msvc\mfc\lib\+
+CTL3D.LIB+
+ISDNFS.LIB+
+$(LIBS)
+$(DEFFILE);
+<<
+	link $(LFLAGS) @$(PROJ).CRF
+	$(RC) $(RESFLAGS) CHATTER.RES $@
+	@copy $(PROJ).CRF MSVC.BND
+
+$(PROJ).EXE::	CHATTER.RES
+	if not exist MSVC.BND 	$(RC) $(RESFLAGS) CHATTER.RES $@
+
+run: $(PROJ).EXE
+	$(PROJ) $(RUNFLAGS)
+
+
+$(PROJ).BSC: $(SBRS)
+	bscmake @<<
+/o$@ $(SBRS)
+<<

@@ -1,0 +1,1761 @@
+%PDF-1.1
+%‚„œ”
+1 0 obj
+[/CalRGB
+<<
+/WhitePoint [0.9505 1 1.089]
+/Gamma [1.8 1.8 1.8]
+/Matrix [0.4497 0.2446 0.02518 0.3163 0.672 0.1412 0.1845 0.08334 0.9227]
+>>
+]
+endobj
+2 0 obj
+<<
+/Filter [/ASCII85Decode /LZWDecode ]
+/Length 459
+>>
+stream
+J,g]g+e/h_!_gCtO=0f)$P%cIi8Zdfc5&3j_8$7g.@L`YKUJNGBP\poR=_;Dl'P(T
+(7Boo^^S:71(MN]ZQX/+Cbu.lK"p74pe1T%s.DY%&\1TdJhr54.M9au6>79n6`Q:4
+PbLSZTLEE(8E@'*1mg_*eTnN*;*'V3+gm-EEetX%;Bo$ur2ss*N`.-!.kG_q6GDD'
+dKoL!8Ka#EV,@V!\j8ZFbp6EE<9cn=N6j<M8Q?[#7"dq'1>0nf;(&;QU6bUD')c@\
+9-d\DA=cZ0Q>gIM$$;cd2O@&a;X,Nn_a<?V-PVE%?Sf]idH6WRZqHGq]Zm<uCi"]?
+Stg(<gV-H9NB<SA\T=sN)Il%(BDIak7/H&mV!kmDUo4X;8;]V>P(]I1aRc(K1^ue>
+gF/(+GaKo$qneLWDrQ#;5\S(\$q'LM9bYJX9N;hHO_e;>`Y"/'J:I~>
+endstream
+endobj
+4 0 obj
+<<
+/Filter /LZWDecode
+/Width 77
+/Height 99
+/BitsPerComponent 8
+/ColorSpace [/Indexed /DeviceRGB 255 2 0 R]
+/Length 584
+>>
+stream
+Ä5‡P%c^ÉBa8d2ÖBa±8§VÅãFcQ(‹v=åG‰R9$ZC%îJc“x$iY/ÜÃ s	|*éÀ#≥x¨“g-úNh4:#^Y5ûC©i≠ÉG§B‡î∫u°S§”+UZÍπ_å◊¶Q;:{7Ö÷hµÈ‹Úõ`ë[%”Íçñ·π]Ó˜õ’Ç˘}ÆIÍ1KU*ø‡)»∂3áœ©ñö˛2µvç€Ïväï˚òπÃaQ›NSY«ﬁ±8™∂7	©¶‡ÛÛMLß-u⁄‰&W\ΩS¨¿c7î®Œ«w±‡÷‰π)nÊ´´‡N:∂9‘Íˆ3‹}§€µqÔÂs\ÔáÀœè˘$^©_üÓµŸÌ˚&èA}È¸#W,÷ˆﬁ˝?/“L›2m§¿ÏCÆ≥=è,°∞| ê4PöÑ¨-À§4üπã¨4lõtŒ5—0ﬂ•Ê≠∞kÙSDë4Z˜¬…$?¿î-BmªPëæÌ2ˆªH+#:Ì8Jì»•∆ní‚F´√˛ÂJ0å*8≤cçHr*=±ÀÑì2£±1¥Ú‰œ2B™÷‘G√®·>´l1)±SDÑÃª–tß/@çúÿ€HÔb›√“;◊>ªÛ„+—≥4´RiÃÒCÀΩ5&≈™6˛ROì¸˚PpΩ<˝¨ÔK%F925C#Et„KS’£Ã◊Õ“¨yælåò ÷’ºÎRGÙD∑@:IÎE-‘n5J:’Ã¢ƒŸÚuÉJZçS⁄+Lî’YK5ul¢ï‹s@‚≤
+endstream
+endobj
+5 0 obj
+<<
+/Length 9724
+>>
+stream
+1 g
+0 792 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 784.813 Tm
+0 Tr
+0 g
+0 Tc
+(;*********************************************************************;)Tj
+ET
+1 g
+0 782.984 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 775.797 Tm
+0 g
+0 Tw
+(;*                        S 3 2 2 0 P A . A S M                      *;)Tj
+ET
+1 g
+0 773.968 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 766.781 Tm
+0 g
+(;*-------------------------------------------------------------------*;)Tj
+ET
+1 g
+0 764.952 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 757.765 Tm
+0 g
+(;*    Task           : Contains routines for generating sprites in   *;)Tj
+ET
+1 g
+0 755.936 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 748.749 Tm
+0 g
+(;*                     320x200 256 color mode on a VGA card.         *;)Tj
+ET
+1 g
+0 746.92 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 739.733 Tm
+0 g
+(;*-------------------------------------------------------------------*;)Tj
+ET
+1 g
+0 737.904 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 730.717 Tm
+0 g
+(;*    Author         : Michael Tischer                               *;)Tj
+ET
+1 g
+0 728.888 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 721.701 Tm
+0 g
+(;*    Developed on   : 09/08/90                                      *;)Tj
+ET
+1 g
+0 719.872 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 712.685 Tm
+0 g
+(;*    Last update    : 02/13/92                                      *;)Tj
+ET
+1 g
+0 710.857 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 703.669 Tm
+0 g
+(;*-------------------------------------------------------------------*;)Tj
+ET
+1 g
+0 701.841 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 694.653 Tm
+0 g
+(;*    Assembly       : MASM /mx S3220PA;    or    TASM -mx S3220PA   *;)Tj
+ET
+1 g
+0 692.825 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 685.637 Tm
+0 g
+(;*                     ... Link to S3220P.PAS                        *;)Tj
+ET
+1 g
+0 683.809 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 676.621 Tm
+0 g
+(;*********************************************************************;)Tj
+ET
+1 g
+0 656.761 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 649.574 Tm
+0 g
+(;== Constants =========================================================)Tj
+ET
+1 g
+0 638.729 372.673 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 631.542 Tm
+0 g
+(SC_INDEX       = 3c4h             ;Index register for sequencer ctrl.)Tj
+ET
+1 g
+0 629.713 334.866 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 622.526 Tm
+0 g
+(SC_MAP_MASK    = 2                ;Number of map mask register)Tj
+ET
+1 g
+0 620.697 351.069 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 613.51 Tm
+0 g
+(SC_MEM_MODE    = 4                ;Number of memory mode register)Tj
+ET
+1 g
+0 602.665 367.272 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 595.478 Tm
+0 g
+(GC_INDEX       = 3ceh             ;Index register for graphics ctrl.)Tj
+ET
+1 g
+0 593.649 356.47 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 586.462 Tm
+0 g
+(GC_GRAPH_MODE  = 5                ;Number of graphic mode register)Tj
+ET
+1 g
+0 575.617 318.663 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 568.43 Tm
+0 g
+(VERT_RESCAN    = 3DAh             ;Input status register #1)Tj
+ET
+1 g
+0 566.601 302.46 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 559.414 Tm
+0 g
+(PIXX           = 320              ;Horizontal resolution)Tj
+ET
+1 g
+0 548.569 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 541.382 Tm
+0 g
+(;== Data segment ======================================================)Tj
+ET
+1 g
+0 530.538 140.428 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 523.35 Tm
+0 g
+(DATA   segment word public)Tj
+ET
+1 g
+0 512.506 59.412 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 505.318 Tm
+0 g
+(DATA   ends)Tj
+ET
+1 g
+0 494.474 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 487.286 Tm
+0 g
+(;== Program ===========================================================)Tj
+ET
+1 g
+0 476.442 270.053 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 469.255 Tm
+0 g
+(CODE       segment byte public    ;Program segment)Tj
+ET
+1 g
+0 458.41 183.636 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 451.223 Tm
+0 g
+(           assume cs:code, ds:data)Tj
+ET
+1 g
+0 440.378 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 433.191 Tm
+0 g
+(;-- Public declarations -----------------------------------------------)Tj
+ET
+1 g
+0 422.346 108.021 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 415.159 Tm
+0 g
+(public     blockmove)Tj
+ET
+1 g
+0 404.314 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 397.127 Tm
+0 g
+(;----------------------------------------------------------------------)Tj
+ET
+1 g
+0 395.298 334.866 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 388.111 Tm
+0 g
+(;-- BLOCKMOVE: Moves a group of pixels in video RAM           )Tj
+ET
+1 g
+0 386.282 372.673 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 379.095 Tm
+0 g
+(;-- Call from TP: blockmove\( frompage : byte; fromx, fromy : integer;)Tj
+ET
+1 g
+0 377.266 345.668 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 370.079 Tm
+0 g
+(;--                           topage : byte; tox, toy : integer;)Tj
+ET
+1 g
+0 368.25 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 361.063 Tm
+0 g
+(;--                           pwidth, pheight: byte; bmskp : pointer \);)Tj
+ET
+1 g
+0 350.219 108.021 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 343.031 Tm
+0 g
+(blockmove  proc near)Tj
+ET
+1 g
+0 332.187 329.465 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 324.999 Tm
+0 g
+(sframe4    struc                  ;Structure for stack access)Tj
+ET
+1 g
+0 323.171 226.845 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 315.983 Tm
+0 g
+(bp4        dw ?                   ;Gets BP)Tj
+ET
+1 g
+0 314.155 264.652 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 306.967 Tm
+0 g
+(additive   dw ?                   ;Local variable)Tj
+ET
+1 g
+0 305.139 81.016 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 297.952 Tm
+0 g
+(restc      dw ?)Tj
+ET
+1 g
+0 296.123 81.016 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 288.936 Tm
+0 g
+(movec      dw ?)Tj
+ET
+1 g
+0 287.107 329.465 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 279.92 Tm
+0 g
+(ret_adr4   dw ?                   ;Return address from caller)Tj
+ET
+1 g
+0 278.091 356.47 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 270.904 Tm
+0 g
+(bmskp      dd ?                   ;Pointer to buffer with bit mask)Tj
+ET
+1 g
+0 269.075 253.85 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 261.888 Tm
+0 g
+(pheight    dw ?                   ;Pixel height)Tj
+ET
+1 g
+0 260.059 248.449 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 252.872 Tm
+0 g
+(pwidth     dw ?                   ;Pixel width)Tj
+ET
+1 g
+0 251.043 270.053 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 243.856 Tm
+0 g
+(toy        dw ?                   ;To Y-coordinate)Tj
+ET
+1 g
+0 242.027 270.053 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 234.84 Tm
+0 g
+(tox        dw ?                   ;To X-coordinate)Tj
+ET
+1 g
+0 233.011 226.845 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 225.824 Tm
+0 g
+(topage     dw ?                   ;To page)Tj
+ET
+1 g
+0 223.995 280.855 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 216.808 Tm
+0 g
+(fromy      dw ?                   ;From Y-coordinate)Tj
+ET
+1 g
+0 214.979 280.855 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 207.792 Tm
+0 g
+(fromx      dw ?                   ;From X-coordinate)Tj
+ET
+1 g
+0 205.963 237.647 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 198.776 Tm
+0 g
+(frompage   dw ?                   ;From page)Tj
+ET
+1 g
+0 196.947 259.251 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 189.76 Tm
+0 g
+(sframe4    ends                   ;End structure)Tj
+ET
+1 g
+0 178.915 340.267 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 171.728 Tm
+0 g
+(frame      equ [ bp - bp4 ]       ;Addresses structure elements)Tj
+ET
+1 g
+0 160.884 334.866 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 153.696 Tm
+0 g
+(           sub   sp,6             ;6 bytes for local variables)Tj
+ET
+1 g
+0 142.852 313.262 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 135.664 Tm
+0 g
+(           push  bp               ;Prepare BP register for)Tj
+ET
+1 g
+0 133.836 302.46 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 126.649 Tm
+0 g
+(           mov   bp,sp            ;addressing parameters)Tj
+ET
+1 g
+0 115.804 102.62 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 108.617 Tm
+0 g
+(           push  ds)Tj
+ET
+1 g
+0 106.788 361.871 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 99.601 Tm
+0 g
+(           cld                    ;Increment on string instructions)Tj
+ET
+1 g
+0 88.756 329.465 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 81.569 Tm
+0 g
+(           mov   dx,GC_INDEX      ;Get current write mode and)Tj
+ET
+1 g
+0 79.74 313.262 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 72.553 Tm
+0 g
+(           mov   al,GC_GRAPH_MODE ;initialize write mode 1)Tj
+ET
+1 g
+0 70.724 118.823 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 63.537 Tm
+0 g
+(           out   dx,al)Tj
+ET
+1 g
+0 61.708 102.62 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 54.521 Tm
+0 g
+(           inc   dx)Tj
+ET
+1 g
+0 52.692 118.823 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 45.505 Tm
+0 g
+(           in    al,dx)Tj
+ET
+1 g
+0 43.676 340.267 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 36.489 Tm
+0 g
+(           push  ax               ;Push current mode onto stack)Tj
+ET
+1 g
+0 34.66 135.027 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 27.473 Tm
+0 g
+(           and   al,not 3)Tj
+ET
+1 g
+0 25.644 113.422 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 18.457 Tm
+0 g
+(           or    al,1)Tj
+ET
+endstream
+endobj
+6 0 obj
+<<
+/ProcSet [/PDF /Text]
+/ColorSpace <</DefaultRGB 1 0 R>>
+/Font <<
+/F2 7 0 R
+>>
+>>
+endobj
+10 0 obj
+<<
+/Filter /LZWDecode
+/Width 77
+/Height 99
+/BitsPerComponent 8
+/ColorSpace [/Indexed /DeviceRGB 255 2 0 R]
+/Length 568
+>>
+stream
+Ä5‡P8≤¨ÉA!P∏d6à5–1§V-Öƒ„»L:ç≈£PπB◊í»ePI*SÉ¡!˘\Ü[2öŒf≥xÙ“u?Åœ ∞ô=ç°J ÙZ=6IßTaîôÙí?1úJ*≥™§í]1≠‘°U€ä…e®‘%÷DR©D∂[m–ÿÏŒÂ\ª›ÏÛ:$ OWª_„¯:uûµ0º∆‘:V&/ã«JÚµ”)xé_≤ÒãVo%ñ°—dVÌrΩﬂÛ◊<ÕØWΩÎ‰ZnÀa¥∏Ï≤{h~wy‘Í´ZkÔh‡’¯◊ÃFûı∏ﬂƒ7}œRwR‹—ˆ;\¥”GRÈı®=	ˆ
+Î§ÊZw¨3K|˜Y{q_o.·ÒúÔºTàˆ"Â3 òÔ´Ôz∞º∂/√®˝;è⁄»Û∏–[÷Ï≥pÍˇΩ0ˆ ß´”8pR⁄Œ¿håD‘ClTRŒBä≤KßdVßª±;èDpöË¬5l4N¿.å-«qºp¬ßQÉ¿Ë?ÍÃ Á∆n£)C>¯D/4Qæ≤≥úÀ∆Qô¸BªóµN$ñ÷√Í[⁄∏Pºû£5/¥æŒnD¶÷OmÎh•ÀÛL3IêãBˆÀÚ⁄º„≈oúv˙πíƒ◊>°À{˝F…êºà˛«3eG¡¥%<ìH3Õ;Eæä¸KS≥TºS0—≥"¸ˆKTB`ÙI•+YU’Dﬁ <1¨*ü…UÕt©–≤+E_—63]P¿∂kGSœÑéÌXÔÂ≤Öä»
+endstream
+endobj
+11 0 obj
+<<
+/Length 9505
+>>
+stream
+1 g
+0 792 118.823 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 784.813 Tm
+0 Tr
+0 g
+0 Tc
+0 Tw
+(           out   dx,al)Tj
+ET
+1 g
+0 773.968 345.668 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 766.781 Tm
+0 g
+(           mov   al,4             ;Move DS to start of FROM page)Tj
+ET
+1 g
+0 764.952 232.246 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 757.765 Tm
+0 g
+(           mov   cl,byte ptr frame.frompage)Tj
+ET
+1 g
+0 755.936 102.62 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 748.749 Tm
+0 g
+(           mul   cl)Tj
+ET
+1 g
+0 746.92 129.626 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 739.733 Tm
+0 g
+(           or    al,0A0h)Tj
+ET
+1 g
+0 737.904 118.823 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 730.717 Tm
+0 g
+(           xchg  ah,al)Tj
+ET
+1 g
+0 728.888 118.823 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 721.701 Tm
+0 g
+(           mov   ds,ax)Tj
+ET
+1 g
+0 710.857 334.866 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 703.669 Tm
+0 g
+(           mov   al,4             ;Move ES to start of TO page)Tj
+ET
+1 g
+0 701.841 221.444 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 694.653 Tm
+0 g
+(           mov   cl,byte ptr frame.topage)Tj
+ET
+1 g
+0 692.825 102.62 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 685.637 Tm
+0 g
+(           mul   cl)Tj
+ET
+1 g
+0 683.809 129.626 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 676.621 Tm
+0 g
+(           or    al,0A0h)Tj
+ET
+1 g
+0 674.793 118.823 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 667.605 Tm
+0 g
+(           xchg  ah,al)Tj
+ET
+1 g
+0 665.777 118.823 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 658.589 Tm
+0 g
+(           mov   es,ax)Tj
+ET
+1 g
+0 647.745 367.272 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 640.558 Tm
+0 g
+(           mov   ax,PIXX / 4      ;Move SI to FROM starting position)Tj
+ET
+1 g
+0 638.729 151.23 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 631.542 Tm
+0 g
+(           mul   frame.fromy)Tj
+ET
+1 g
+0 629.713 167.433 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 622.526 Tm
+0 g
+(           mov   si,frame.fromx)Tj
+ET
+1 g
+0 620.697 113.422 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 613.51 Tm
+0 g
+(           shr   si,1)Tj
+ET
+1 g
+0 611.681 113.422 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 604.494 Tm
+0 g
+(           shr   si,1)Tj
+ET
+1 g
+0 602.665 118.823 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 595.478 Tm
+0 g
+(           add   si,ax)Tj
+ET
+1 g
+0 584.633 307.861 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 577.446 Tm
+0 g
+(           mov   ax,PIXX / 4      ;Move DI to TO position)Tj
+ET
+1 g
+0 575.617 140.428 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 568.43 Tm
+0 g
+(           mul   frame.toy)Tj
+ET
+1 g
+0 566.601 156.631 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 559.414 Tm
+0 g
+(           mov   di,frame.tox)Tj
+ET
+1 g
+0 557.585 113.422 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 550.398 Tm
+0 g
+(           shr   di,1)Tj
+ET
+1 g
+0 548.569 113.422 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 541.382 Tm
+0 g
+(           shr   di,1)Tj
+ET
+1 g
+0 539.553 118.823 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 532.366 Tm
+0 g
+(           add   di,ax)Tj
+ET
+1 g
+0 521.522 324.064 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 514.334 Tm
+0 g
+(           mov   dh,byte ptr frame.pheight ;DH = Pixel lines)Tj
+ET
+1 g
+0 512.506 291.657 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 505.318 Tm
+0 g
+(           mov   dl,byte ptr frame.pwidth  ;DL = Bytes)Tj
+ET
+1 g
+0 503.49 113.422 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 496.302 Tm
+0 g
+(           shr   dl,1)Tj
+ET
+1 g
+0 494.474 113.422 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 487.286 Tm
+0 g
+(           shr   dl,1)Tj
+ET
+1 g
+0 476.442 351.069 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 469.255 Tm
+0 g
+(           mov   bx,PIXX / 4      ;Move BX as offset to next line)Tj
+ET
+1 g
+0 467.426 118.823 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 460.239 Tm
+0 g
+(           sub   bl,dl)Tj
+ET
+1 g
+0 458.41 361.871 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 451.223 Tm
+0 g
+(           xor   ch,ch            ;High byte of counter is always 0)Tj
+ET
+1 g
+0 449.394 307.861 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 442.207 Tm
+0 g
+(           cmp   word ptr frame.bmskp+2,0 ;No background?)Tj
+ET
+1 g
+0 440.378 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 433.191 Tm
+0 g
+(           jne   mt2                      ;None, use other copy routine)Tj
+ET
+1 g
+0 422.346 286.256 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 415.159 Tm
+0 g
+(           push  dx               ;Push DX onto stack)Tj
+ET
+1 g
+0 413.33 291.657 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 406.143 Tm
+0 g
+(           mov   dx,SC_INDEX      ;Get bitplane access)Tj
+ET
+1 g
+0 404.314 124.224 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 397.127 Tm
+0 g
+(           mov   ah,0Fh)Tj
+ET
+1 g
+0 395.298 167.433 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 388.111 Tm
+0 g
+(           mov   al,SC_MAP_MASK)Tj
+ET
+1 g
+0 386.282 118.823 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 379.095 Tm
+0 g
+(           out   dx,ax)Tj
+ET
+1 g
+0 377.266 221.444 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 370.079 Tm
+0 g
+(           pop   dx               ;Pop DX)Tj
+ET
+1 g
+0 359.234 280.855 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 352.047 Tm
+0 g
+(           ;-- Copy routine for all four bitplanes, )Tj
+ET
+1 g
+0 350.219 248.449 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 343.031 Tm
+0 g
+(           ;-- without checking the background)Tj
+ET
+1 g
+0 332.187 302.46 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 324.999 Tm
+0 g
+(mt1:       mov   cl,dl            ;Number of bytes to CL)Tj
+ET
+1 g
+0 314.155 243.048 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 306.967 Tm
+0 g
+(           rep movsb              ;Copy lines)Tj
+ET
+1 g
+0 305.139 226.845 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 297.952 Tm
+0 g
+(           add   di,bx            ;DI and )Tj
+ET
+1 g
+0 296.123 270.053 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 288.936 Tm
+0 g
+(           add   si,bx            ;SI in next line)Tj
+ET
+1 g
+0 287.107 280.855 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 279.92 Tm
+0 g
+(           dec   dh               ;Still more lines?)Tj
+ET
+1 g
+0 278.091 275.454 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 270.904 Tm
+0 g
+(           jne   mt1              ;Yes --> continue)Tj
+ET
+1 g
+0 269.075 324.064 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 261.888 Tm
+0 g
+(           jmp short mtend        ;No --> Get out of routine)Tj
+ET
+1 g
+0 251.043 313.262 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 243.856 Tm
+0 g
+(           ;-- Copy routine for individual bitplanes using)Tj
+ET
+1 g
+0 242.027 237.647 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 234.84 Tm
+0 g
+(           ;-- the specified bit mask arrays)Tj
+ET
+1 g
+0 223.995 351.069 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 216.808 Tm
+0 g
+(mt2:       mov   byte ptr frame.restc,dh ;First specify variables)Tj
+ET
+1 g
+0 214.979 361.871 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 207.792 Tm
+0 g
+(           mov   byte ptr frame.movec,dl ;placed in local variables)Tj
+ET
+1 g
+0 205.963 291.657 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 198.776 Tm
+0 g
+(           mov   frame.additive,bx       ;on the stack)Tj
+ET
+1 g
+0 187.931 280.855 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 180.744 Tm
+0 g
+(           mov   al,SC_MAP_MASK   ;Address permanent)Tj
+ET
+1 g
+0 178.915 280.855 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 171.728 Tm
+0 g
+(           mov   dx,SC_INDEX      ;Map mask register)Tj
+ET
+1 g
+0 169.9 118.823 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 162.712 Tm
+0 g
+(           out   dx,al)Tj
+ET
+1 g
+0 160.884 345.668 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 153.696 Tm
+0 g
+(           inc   dx               ;Increment DX on data register)Tj
+ET
+1 g
+0 142.852 102.62 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 135.664 Tm
+0 g
+(           push  ds)Tj
+ET
+1 g
+0 133.836 356.47 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 126.649 Tm
+0 g
+(           lds   bx,frame.bmskp   ;BX is pointer to bit mask array)Tj
+ET
+1 g
+0 124.82 270.053 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 117.633 Tm
+0 g
+(           mov   al,[bx]          ;Load first byte)Tj
+ET
+1 g
+0 115.804 313.262 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 108.617 Tm
+0 g
+(           xor   ah,ah            ;Start with an even byte)Tj
+ET
+1 g
+0 106.788 102.62 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 99.601 Tm
+0 g
+(           pop   ds)Tj
+ET
+1 g
+0 88.756 367.272 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 81.569 Tm
+0 g
+(mt3:       mov   cl,byte ptr frame.movec ;Move number of bytes to CL)Tj
+ET
+1 g
+0 70.724 253.85 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 63.537 Tm
+0 g
+(mt4:       out   dx,al            ;Set bit mask)Tj
+ET
+1 g
+0 61.708 253.85 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 54.521 Tm
+0 g
+(           movsb                  ;Copy 4 bytes)Tj
+ET
+1 g
+0 43.676 329.465 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 36.489 Tm
+0 g
+(           inc   ah               ;Increment odd/even counter)Tj
+ET
+1 g
+0 34.66 243.048 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 27.473 Tm
+0 g
+(           test  ah,1             ;Odd again?)Tj
+ET
+1 g
+0 25.644 291.657 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 18.457 Tm
+0 g
+(           jne   mt5              ;Yes --> Move nibble)Tj
+ET
+endstream
+endobj
+12 0 obj
+<<
+/ProcSet [/PDF /Text]
+/ColorSpace <</DefaultRGB 1 0 R>>
+/Font <<
+/F2 7 0 R
+>>
+>>
+endobj
+14 0 obj
+<<
+/Filter /LZWDecode
+/Width 77
+/Height 99
+/BitsPerComponent 8
+/ColorSpace [/Indexed /DeviceRGB 255 2 0 R]
+/Length 433
+>>
+stream
+Ä5‡P8$ÑBaP∏R¨V5‚1(Ñ
+#â≈„1xî2=áG‰R9$zC%îJdíxLN=.ãJ•2»$V;2úJ·Ë‘ﬁ)òNeSHmåOÈ4)‘èA¶T`¥H¥fõF*(=R}[ÆTk÷%vÀgêN‰UjÖÇ…^∑CÌkUŒﬂuªW.imb7GºµÏx÷cHûÕ„òl&
+ÒEû„1òJ¶9?ñœ±∑Ö~ùH†e1Ò˙6bÛÉ∆”5©≠Åñ•·ı8ÍtÚI…Ë†ÛÀéŒ£çbw–úÊÀá#‘qÊ|´5ÃÜev›ˇ'©"Á\k[ Æ∆œŸ€ÎÙ=ΩÏÁ≠Ú‡|˝~è≤ÖÎ˜q5◊*ÁßëÒúj€úF/Ç˚5M˙Ú8ÔÉÉ@–:	¡H¡T#¬oƒ*¯¬Ôt2ˆCnº:ÍCÓÑBÊDnTK¡©DN·≈mÙZŸ≈ÌLbÕ≈),f›FÆƒr˚«n¨{GÔlÇ¥»m¸ä˘HËDnıI2Tö≥IÍú£)Jhñ” ≤¥≥Km§≥+Æ”Á1-#ø.ÃÀ,“ªÀs[õ.ä»
+endstream
+endobj
+15 0 obj
+<<
+/Length 4289
+>>
+stream
+1 g
+0 782.984 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 775.797 Tm
+0 Tr
+0 g
+0 Tc
+0 Tw
+(           ;-- Get next byte from buffer on every even byte -----------)Tj
+ET
+1 g
+0 764.952 318.663 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 757.765 Tm
+0 g
+(           inc   bx               ;BX to next bit mask byte)Tj
+ET
+1 g
+0 755.936 102.62 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 748.749 Tm
+0 g
+(           push  ds)Tj
+ET
+1 g
+0 746.92 226.845 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 739.733 Tm
+0 g
+(           mov   ds,word ptr frame.bmskp+2)Tj
+ET
+1 g
+0 737.904 264.652 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 730.717 Tm
+0 g
+(           mov   al,[bx]          ;Load next byte)Tj
+ET
+1 g
+0 728.888 102.62 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 721.701 Tm
+0 g
+(           pop   ds)Tj
+ET
+1 g
+0 719.872 280.855 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 712.685 Tm
+0 g
+(           loop  mt4              ;Next four latches)Tj
+ET
+1 g
+0 710.857 140.428 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 703.669 Tm
+0 g
+(           jmp   short mt6)Tj
+ET
+1 g
+0 692.825 329.465 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 685.637 Tm
+0 g
+(mt5:       shr   al,1             ;Get odd byte bit mask from)Tj
+ET
+1 g
+0 683.809 243.048 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 676.621 Tm
+0 g
+(           shr   al,1             ;low nibble)Tj
+ET
+1 g
+0 674.793 113.422 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 667.605 Tm
+0 g
+(           shr   al,1)Tj
+ET
+1 g
+0 665.777 113.422 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 658.589 Tm
+0 g
+(           shr   al,1)Tj
+ET
+1 g
+0 656.761 280.855 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 649.574 Tm
+0 g
+(           loop  mt4              ;Next four latches)Tj
+ET
+1 g
+0 638.729 248.449 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 631.542 Tm
+0 g
+(mt6:       add   di,frame.additive ;Add DI and)Tj
+ET
+1 g
+0 629.713 275.454 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 622.526 Tm
+0 g
+(           add   si,frame.additive ;SI to next line)Tj
+ET
+1 g
+0 620.697 302.46 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 613.51 Tm
+0 g
+(           dec   byte ptr frame.restc ;Still more lines?)Tj
+ET
+1 g
+0 611.681 297.059 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 604.494 Tm
+0 g
+(           jne   mt3                  ;Yes --> Continue)Tj
+ET
+1 g
+0 593.649 259.251 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 586.462 Tm
+0 g
+(mtend:     mov   dx,GC_INDEX      ;Revert to old)Tj
+ET
+1 g
+0 584.633 243.048 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 577.446 Tm
+0 g
+(           pop   ax               ;write mode)Tj
+ET
+1 g
+0 575.617 118.823 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 568.43 Tm
+0 g
+(           mov   ah,al)Tj
+ET
+1 g
+0 566.601 178.235 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 559.414 Tm
+0 g
+(           mov   al,GC_GRAPH_MODE)Tj
+ET
+1 g
+0 557.585 118.823 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 550.398 Tm
+0 g
+(           out   dx,ax)Tj
+ET
+1 g
+0 539.553 102.62 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 532.366 Tm
+0 g
+(           pop   ds)Tj
+ET
+1 g
+0 530.538 102.62 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 523.35 Tm
+0 g
+(           pop   bp)Tj
+ET
+1 g
+0 512.506 324.064 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 505.318 Tm
+0 g
+(           add   sp,6             ;Add SP to local variables)Tj
+ET
+1 g
+0 503.49 334.866 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 496.302 Tm
+0 g
+(           ret   20               ;On return remove parameters)Tj
+ET
+1 g
+0 494.474 243.048 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 487.286 Tm
+0 g
+(                                  ;from stack)Tj
+ET
+1 g
+0 485.458 81.016 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 478.271 Tm
+0 g
+(blockmove  endp)Tj
+ET
+1 g
+0 467.426 383.476 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 460.239 Tm
+0 g
+(;== End ===============================================================)Tj
+ET
+1 g
+0 449.394 291.657 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 442.207 Tm
+0 g
+(CODE       ends                   ;End of code segment)Tj
+ET
+1 g
+0 440.378 248.449 -9.016 re
+f
+BT
+/F2 1 Tf
+9.016 0 0 9.016 0 433.191 Tm
+0 g
+(           end                    ;End program)Tj
+ET
+endstream
+endobj
+16 0 obj
+<<
+/ProcSet [/PDF /Text]
+/ColorSpace <</DefaultRGB 1 0 R>>
+/Font <<
+/F2 7 0 R
+>>
+>>
+endobj
+7 0 obj
+<<
+/Type /Font
+/Subtype /Type1
+/Name /F2
+/Encoding 17 0 R
+/BaseFont /Courier
+>>
+endobj
+17 0 obj
+<<
+/Type /Encoding
+/Differences [
+ 0/grave/acute/circumflex/tilde/macron/breve/dotaccent/dieresis
+/ring/cedilla/hungarumlaut/ogonek/caron/dotlessi 39/quotesingle 96/grave
+ 127/bullet/bullet/bullet/quotesinglbase/florin/quotedblbase/ellipsis/dagger
+/daggerdbl/circumflex/perthousand/Scaron/guilsinglleft/OE/bullet/bullet
+/bullet/bullet/quoteleft/quoteright/quotedblleft/quotedblright/bullet/endash
+/emdash/tilde/trademark/scaron/guilsinglright/oe/bullet/bullet
+/Ydieresis/space 164/currency 166/brokenbar 168/dieresis/copyright/ordfeminine 172/logicalnot
+/hyphen/registered/macron/degree/plusminus/twosuperior/threesuperior/acute
+/mu 183/periodcentered/cedilla/onesuperior/ordmasculine 188/onequarter/onehalf/threequarters
+ 192/Agrave/Aacute/Acircumflex/Atilde/Adieresis/Aring/AE/Ccedilla
+/Egrave/Eacute/Ecircumflex/Edieresis/Igrave/Iacute/Icircumflex/Idieresis
+/Eth/Ntilde/Ograve/Oacute/Ocircumflex/Otilde/Odieresis/multiply
+/Oslash/Ugrave/Uacute/Ucircumflex/Udieresis/Yacute/Thorn/germandbls
+/agrave/aacute/acircumflex/atilde/adieresis/aring/ae/ccedilla
+/egrave/eacute/ecircumflex/edieresis/igrave/iacute/icircumflex/idieresis
+/eth/ntilde/ograve/oacute/ocircumflex/otilde/odieresis/divide
+/oslash/ugrave/uacute/ucircumflex/udieresis/yacute/thorn/ydieresis
+]
+>>
+endobj
+3 0 obj
+<<
+/Type /Page
+/Parent 8 0 R
+/Resources 6 0 R
+/Contents 5 0 R
+/Thumb 4 0 R
+>>
+endobj
+9 0 obj
+<<
+/Type /Page
+/Parent 8 0 R
+/Resources 12 0 R
+/Contents 11 0 R
+/Thumb 10 0 R
+>>
+endobj
+13 0 obj
+<<
+/Type /Page
+/Parent 8 0 R
+/Resources 16 0 R
+/Contents 15 0 R
+/Thumb 14 0 R
+>>
+endobj
+8 0 obj
+<<
+/Type /Pages
+/Kids [3 0 R 9 0 R 13 0 R ]
+/Count 3
+/MediaBox [0 0 612 792 ]
+>>
+endobj
+18 0 obj
+<<
+/Type /Catalog
+/Pages 8 0 R
+>>
+endobj
+19 0 obj
+<<
+/CreationDate (D:19960122135157)
+/Producer (Acrobat Distiller 2.0 for Windows)
+>>
+endobj
+xref
+0 20
+0000000000 65535 f
+0000000017 00000 n
+0000000182 00000 n
+0000028247 00000 n
+0000000736 00000 n
+0000001486 00000 n
+0000011268 00000 n
+0000026841 00000 n
+0000028560 00000 n
+0000028349 00000 n
+0000011376 00000 n
+0000012111 00000 n
+0000021675 00000 n
+0000028454 00000 n
+0000021784 00000 n
+0000022384 00000 n
+0000026732 00000 n
+0000026945 00000 n
+0000028664 00000 n
+0000028720 00000 n
+trailer
+<<
+/Size 20
+/Root 18 0 R
+/Info 19 0 R
+/ID [<de10251c1c61a5d3538c15da39b31825><de10251c1c61a5d3538c15da39b31825>]
+>>
+startxref
+28827
+%%EOF
+18 0 obj
+<< 
+/Type /Catalog 
+/Pages 8 0 R 
+/Outlines 20 0 R 
+/OpenAction [ 3 0 R /FitBH -32768 ] 
+>> 
+endobj
+19 0 obj
+<< 
+/CreationDate (D:19960122135157)
+/Producer (Acrobat Distiller 2.0 for Windows)
+/ModDate (D:19960122155149)
+>> 
+endobj
+20 0 obj
+<< 
+/Count 0 
+/Type /Outlines 
+>> 
+endobj
+xref
+0 1 
+0000000000 65535 f
+18 3 
+0000029395 00000 n
+0000029512 00000 n
+0000029650 00000 n
+trailer
+<<
+/Size 21
+/Info 19 0 R 
+/Root 18 0 R 
+/Prev 28827 
+/ID[<de10251c1c61a5d3538c15da39b31825><340a7f902c88ad9ef6f902d208d13a0c>]
+>>
+startxref
+29707
+%%EOF

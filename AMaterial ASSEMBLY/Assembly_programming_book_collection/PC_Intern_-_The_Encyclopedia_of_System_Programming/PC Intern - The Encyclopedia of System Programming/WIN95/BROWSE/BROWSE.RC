@@ -1,0 +1,134 @@
+//Microsoft Developer Studio generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// English (U.S.) resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)
+#ifdef _WIN32
+LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US
+#pragma code_page(1252)
+#endif //_WIN32
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_BROWSEDIALOG DIALOG DISCARDABLE  0, 0, 392, 106
+STYLE DS_MODALFRAME | WS_POPUP | WS_VISIBLE | WS_CAPTION | WS_SYSMENU
+CAPTION "Browse for Folder  -  (c) MITI & BHJ"
+FONT 8, "MS Sans Serif"
+BEGIN
+    GROUPBOX        "Dialog-Flags",IDC_STATIC,5,5,135,80
+    CONTROL         "Browse for Computer",IDC_BROWSEFORCOMPUTER,"Button",
+                    BS_AUTOCHECKBOX | WS_TABSTOP,11,20,120,10
+    CONTROL         "Browse for Printer",IDC_BROWSEFORPRINTER,"Button",
+                    BS_AUTOCHECKBOX | WS_TABSTOP,11,30,120,10
+    CONTROL         "Don´t go below domain",IDC_DONTGOBELOWDOMAIN,"Button",
+                    BS_AUTOCHECKBOX | WS_TABSTOP,11,40,120,10
+    CONTROL         "Return filesystem ancestors",IDC_RETURNFSANCESTORS,
+                    "Button",BS_AUTOCHECKBOX | WS_TABSTOP,11,50,120,10
+    CONTROL         "Return only filesystem directories",
+                    IDC_RETURNONLYFSDIRS,"Button",BS_AUTOCHECKBOX | 
+                    WS_TABSTOP,11,60,120,10
+    GROUPBOX        "Browser-Root",IDC_STATIC,145,5,175,80
+    CONTROL         "Null",IDC_NULL,"Button",BS_AUTORADIOBUTTON,150,15,45,10
+    CONTROL         "Recent",IDC_RECENT,"Button",BS_AUTORADIOBUTTON,195,15,
+                    70,10
+    CONTROL         "Network",IDC_NETWORK,"Button",BS_AUTORADIOBUTTON,265,15,
+                    50,10
+    CONTROL         "Desktop",IDC_DESKTOP,"Button",BS_AUTORADIOBUTTON,150,25,
+                    45,10
+    CONTROL         "Send to",IDC_SENDTO,"Button",BS_AUTORADIOBUTTON,195,25,
+                    70,10
+    CONTROL         "Nethood",IDC_NETHOOD,"Button",BS_AUTORADIOBUTTON,265,25,
+                    50,10
+    CONTROL         "Programs",IDC_PROGRAMS,"Button",BS_AUTORADIOBUTTON,150,
+                    35,45,10
+    CONTROL         "Bitbucket",IDC_BITBUCKET,"Button",BS_AUTORADIOBUTTON,
+                    195,35,70,10
+    CONTROL         "Fonts",IDC_FONTS,"Button",BS_AUTORADIOBUTTON,265,34,50,
+                    10
+    CONTROL         "Controls",IDC_CONTROLS,"Button",BS_AUTORADIOBUTTON,150,
+                    45,45,10
+    CONTROL         "Startmenu",IDC_STARTMENU,"Button",BS_AUTORADIOBUTTON,
+                    195,45,70,10
+    CONTROL         "Template",IDC_TEMPLATE,"Button",BS_AUTORADIOBUTTON,265,
+                    44,50,10
+    CONTROL         "Personal",IDC_PERSONAL,"Button",BS_AUTORADIOBUTTON,150,
+                    55,45,10
+    CONTROL         "Desktop directoy",IDC_DESKTOPDIRECTORY,"Button",
+                    BS_AUTORADIOBUTTON,195,55,70,10
+    CONTROL         "Printers",IDC_PRINTERS,"Button",BS_AUTORADIOBUTTON,265,
+                    55,50,10
+    CONTROL         "Startup",IDC_STARTUP,"Button",BS_AUTORADIOBUTTON,150,65,
+                    45,10
+    CONTROL         "Drives",IDC_DRIVES,"Button",BS_AUTORADIOBUTTON,195,65,
+                    70,10
+    DEFPUSHBUTTON   "Close",IDCANCEL,325,10,65,14
+    PUSHBUTTON      "Browse...",IDC_BROWSE,325,30,65,15
+    LTEXT           "PCI-Picture",IDB_PCI,325,50,65,20,NOT WS_VISIBLE
+    LTEXT           "Title:",IDC_STATIC,5,90,45,10
+    EDITTEXT        IDC_EDITTITLE,55,90,125,12,ES_AUTOHSCROLL
+END
+
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Bitmap
+//
+
+IDB_PCI                 BITMAP  DISCARDABLE     "bitmap2.bmp"
+#endif    // English (U.S.) resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+

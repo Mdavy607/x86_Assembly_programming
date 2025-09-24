@@ -1,0 +1,30 @@
+Line 62: Class ComctlLib.TreeView of control ProcessAndModule was not a loaded control class.
+Line 88: Class ComctlLib.ListView of control ListView1 was not a loaded control class.
+Line 68: The property name _Version in ProcessAndModule is invalid.
+Line 69: The property name _ExtentX in ProcessAndModule is invalid.
+Line 70: The property name _ExtentY in ProcessAndModule is invalid.
+Line 71: The property name _StockProps in ProcessAndModule is invalid.
+Line 73: The property name ImageList in ProcessAndModule is invalid.
+Line 74: The property name Indentation in ProcessAndModule is invalid.
+Line 75: The property name LabelEdit in ProcessAndModule is invalid.
+Line 76: The property name LineStyle in ProcessAndModule is invalid.
+Line 77: The property name PathSeparator in ProcessAndModule is invalid.
+Line 78: The property name Style in ProcessAndModule is invalid.
+Line 94: The property name _Version in ListView1 is invalid.
+Line 95: The property name _ExtentX in ListView1 is invalid.
+Line 96: The property name _ExtentY in ListView1 is invalid.
+Line 97: The property name _StockProps in ListView1 is invalid.
+Line 109: The property name Icons in ListView1 is invalid.
+Line 110: The property name LabelEdit in ListView1 is invalid.
+Line 111: The property name SmallIcons in ListView1 is invalid.
+Line 112: The property name View in ListView1 is invalid.
+Line 113: The property name NumItems in ListView1 is invalid.
+Line 114: The property name i1 in ListView1 is invalid.
+Line 115: The property name i2 in ListView1 is invalid.
+Line 116: The property name i3 in ListView1 is invalid.
+Line 117: The property name i4 in ListView1 is invalid.
+Line 118: The property name i5 in ListView1 is invalid.
+Line 119: The property name i6 in ListView1 is invalid.
+Line 120: The property name i7 in ListView1 is invalid.
+Line 121: The property name i8 in ListView1 is invalid.
+Line 122: The property name i9 in ListView1 is invalid.

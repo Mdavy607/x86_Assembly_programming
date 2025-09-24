@@ -1,0 +1,676 @@
+
+
+<HTML>
+<HEAD>
+<META name=vsisbn content="155622429x">
+<META name=vstitle content="Developing Utilities in Assembly Language">
+<META name=vsauthor content="Deborah L. Cooper">
+<META name=vspublisher content="Wordware Publishing, Inc.">
+<META name=vspubdate content="06/01/94">
+<META name=vscategory content="Programming Languages: Assembler">
+
+
+
+
+
+<TITLE>Developing Utilities in Assembly Language:SAFE</TITLE>
+<!-- BEGIN HEADER -->
+<META NAME="ROBOTS" CONTENT="NOINDEX, NOFOLLOW">
+<SCRIPT>
+<!--
+function displayWindow(url, width, height) {
+        var Win = window.open(url,"displayWindow",'width=' + width +
+',height=' + height + ',resizable=1,scrollbars=yes');
+}
+//-->
+</SCRIPT>
+
+<!-- HEADER -->
+<STYLE type="text/css">
+<!--
+A:hover { color:red }
+-->
+</STYLE>
+
+<!-- HEADER -->
+<STYLE type="text/css"> 
+ <!--
+ A:hover  {
+ 	color : Red;
+ }
+ -->
+ </STYLE>
+
+<script language="JavaScript1.2">
+<!--
+function checkForQuery(fm) {
+  /* get the query value */
+  var i = escape(fm.query.value);
+  if (i == "") {
+      alert('Please enter a search word or phrase');
+      return false;
+  }                  /* query is blank, dont run the .jsp file */
+  else return true;  /* execute the .jsp file */
+}
+//-->
+</script>
+
+</HEAD>
+<body background="back.jpg" tppabs="http://corpitk.earthweb.com/images/back.jpg" bgcolor="#FFFFFF" link="#003399" alink="#FF0000" vlink="#003399" topmargin=0 leftmargin=0 marginheight=0 marginwidth=0>
+
+<table bgcolor="#003366" width="100%" border="0" cellpadding="0" cellspacing="0">
+	<tr>
+		<td height="95" bgcolor="#003366">&nbsp;&nbsp;&nbsp;<a href="javascript:if(confirm('http://www.earthweb.com/  \n\nThis file was not retrieved by Teleport Pro, because it is addressed on a domain or path outside the boundaries set for its Starting Address.  \n\nDo you want to open it from the server?'))window.location='http://www.earthweb.com/'" tppabs="http://www.earthweb.com/" target="resource window"><img src="ew_logo.jpg" tppabs="http://corpitk.earthweb.com/images/ew_logo.jpg" width="109" height="93" alt="EarthWeb" border="0"></a>&nbsp;&nbsp;&nbsp;</td>
+
+				<td height="95" bgcolor="#003366">
+				<table>
+				<tr valign="top">
+				<td nowrap>&nbsp;&nbsp;
+				<!--  Begin Ads area=itk.search aamsz=468x60 //-->
+<a href="javascript:if(confirm('http://www.datamation.com/  \n\nThis file was not retrieved by Teleport Pro, because it is addressed on a domain or path outside the boundaries set for its Starting Address.  \n\nDo you want to open it from the server?'))window.location='http://www.datamation.com/'" tppabs="http://www.datamation.com/" target="ad_win"><img src="datamation_house_altgif.gif" tppabs="http://corpitk.earthweb.com/images/ads/datamation_house_altgif.gif" width=468 height=60 border=0 alt="datamation.com"></a>
+<!-- area=itk.search aamsz=468x60 End Ads //-->
+				</td>
+				<td bgcolor="#003366">
+		<!--  Begin Ads area=itk.search aamsz=160x60 //-->
+<a href="javascript:if(confirm('http://www.earthweb.com/  \n\nThis file was not retrieved by Teleport Pro, because it is addressed on a domain or path outside the boundaries set for its Starting Address.  \n\nDo you want to open it from the server?'))window.location='http://www.earthweb.com/'" tppabs="http://www.earthweb.com/" target="ad_win"><img src="earthweb_sponsorship160x60.gif" tppabs="http://corpitk.earthweb.com/images/ads/earthweb_sponsorship160x60.gif" width=160 height=60 border=0 alt="Brought to you by EarthWeb"></a>
+<!-- area=itk.search aamsz=160x60 End Ads //-->
+			</td>
+		</tr>
+		</table>
+		<br>
+		</td>
+		</tr>
+</table>
+
+<!-- END HEADER -->
+
+<!-- BEGIN SUB HEADER -->
+
+	<table bgcolor="#003366" cellpadding="0" cellspacing="0" border="0" width="100%">
+
+<!-- ITK TOPNAV -->
+	
+	<tr>
+		<td align="left" valign="top" nowrap><a href="javascript:if(confirm('http://corpitk.earthweb.com/  \n\nThis file was not retrieved by Teleport Pro, because it is addressed on a domain or path outside the boundaries set for its Starting Address.  \n\nDo you want to open it from the server?'))window.location='http://corpitk.earthweb.com/'" tppabs="http://corpitk.earthweb.com/"><img src="home_off.gif" tppabs="http://corpitk.earthweb.com/images/top_tabs/home_off.gif" alt="Home" border="0"></a><a href="javascript:if(confirm('http://corpitk.earthweb.com/content/corp.html  \n\nThis file was not retrieved by Teleport Pro, because it is addressed on a domain or path outside the boundaries set for its Starting Address.  \n\nDo you want to open it from the server?'))window.location='http://corpitk.earthweb.com/content/corp.html'" tppabs="http://corpitk.earthweb.com/content/corp.html"><img src="subscribe.gif" tppabs="http://corpitk.earthweb.com/images/top_tabs/subscribe.gif" alt="Subscribe" border="0"></a><a href="javascript:if(confirm('http://corpitk.earthweb.com/search/  \n\nThis file was not retrieved by Teleport Pro, because it is addressed on a domain or path outside the boundaries set for its Starting Address.  \n\nDo you want to open it from the server?'))window.location='http://corpitk.earthweb.com/search/'" tppabs="http://corpitk.earthweb.com/search/"><img src="search.gif" tppabs="http://corpitk.earthweb.com/images/top_tabs/search.gif" alt="Search" border="0"></a><a href="javascript:if(confirm('http://corpitk.earthweb.com/faq/faq.html  \n\nThis file was not retrieved by Teleport Pro, because it is addressed on a domain or path outside the boundaries set for its Starting Address.  \n\nDo you want to open it from the server?'))window.location='http://corpitk.earthweb.com/faq/faq.html'" tppabs="http://corpitk.earthweb.com/faq/faq.html"><img src="faq.gif" tppabs="http://corpitk.earthweb.com/images/top_tabs/faq.gif" alt="FAQ" border="0"></a><a href="javascript:if(confirm('http://corpitk.earthweb.com/sitemap.html  \n\nThis file was not retrieved by Teleport Pro, because it is addressed on a domain or path outside the boundaries set for its Starting Address.  \n\nDo you want to open it from the server?'))window.location='http://corpitk.earthweb.com/sitemap.html'" tppabs="http://corpitk.earthweb.com/sitemap.html"><img src="sitemap.gif" tppabs="http://corpitk.earthweb.com/images/top_tabs/sitemap.gif" alt="Sitemap" border="0"></a><a href="javascript:if(confirm('http://corpitk.earthweb.com/contactus.html  \n\nThis file was not retrieved by Teleport Pro, because it is addressed on a domain or path outside the boundaries set for its Starting Address.  \n\nDo you want to open it from the server?'))window.location='http://corpitk.earthweb.com/contactus.html'" tppabs="http://corpitk.earthweb.com/contactus.html"><img src="contact_us.gif" tppabs="http://corpitk.earthweb.com/images/top_tabs/contact_us.gif" alt="Contact Us" border="0"></a></td> 
+	</tr>
+	
+	
+<!-- END of ITK TOPNAV -->
+
+<!-- ITK LOGO and newsletter sign up -->
+
+	</table>
+	
+	<table cellpadding="0" cellspacing="0" border="0" width="100%">
+
+	<tr>
+		<td align="left" valign="top" nowrap><img src="itk_logo_sm.jpg" tppabs="http://corpitk.earthweb.com/images/itk_logo_sm.jpg" alt="" border="0"></td>
+		<td align="right"><font face="verdana, sans-serif" size="1">
+<script language="JavaScript">
+<!-- 
+
+var days = new Array(8);
+days[1] = "Sunday";
+days[2] = "Monday";
+days[3] = "Tuesday";
+days[4] = "Wednesday";
+days[5] = "Thursday";
+days[6] = "Friday";
+days[7] = "Saturday";
+
+var months = new Array(13);
+months[1] = "January";
+months[2] = "February";
+months[3] = "March";
+months[4] = "April";
+months[5] = "May";
+months[6] = "June";
+months[7] = "July";
+months[8] = "August";
+months[9] = "September";
+months[10] = "October";
+months[11] = "November";
+months[12] = "December";
+
+var dateObj = new Date()
+var wday = days[dateObj.getDay() + 1]
+var lmonth = months[dateObj.getMonth() + 1]
+var date = dateObj.getDate()
+var fyear = dateObj.getYear()
+if (fyear <1000) fyear += 1900;
+document.write(wday + ", " + lmonth + " " + date + ", " + fyear)
+                
+//-->
+</script>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</font>
+<br><br>
+
+<!-- <img src="enterprise_logo.gif" tppabs="http://corpitk.earthweb.com/images/enterprise_logo.gif" width="254" height="51" border="0"> --></td>
+	</tr>
+	</table>
+	
+
+<!-- END ITK LOGO and newsletter sign up-->
+<!-- begin of ITK left NAV -->
+
+<!-- BEGIN LEFT NAVBAR -->
+
+	<table border="0" cellpadding="0" cellspacing="0">
+	
+	
+		<tr>
+		<td width="145" valign="top" align="left" rowspan=8>
+		
+	<!-- KEYWORD SEARCH -->	
+	
+<script language="JavaScript1.2">
+<!--
+function checkForQuery(fm) {
+  /* get the query value */
+  var i = escape(fm.query.value);
+  if (i == "") {
+      alert('Please enter a search word or phrase');
+      return false;
+  }                  /* query is blank, dont run the .jsp file */
+  else return true;  /* execute the .jsp file */
+}
+//-->
+</script>
+	
+	<form name="keyword" method="POST" action="http://ewsearch.earthweb.com/jsp/k2search/ewkwk2search.jsp">
+<img src="keyword_searcha.gif" tppabs="http://corpitk.earthweb.com/images/keyword_searcha.gif" vspace="5" width="145" alt="" border="0">
+<INPUT type="hidden" name="collection" value="corpitk">
+<INPUT type="hidden" name="altcoll" value="bookscorpitk">
+<INPUT type="hidden" name="hl" value="on">
+<INPUT name="sortspec" type=hidden value="score desc">
+<INPUT name=fields type=hidden value="vdkvgwkey score vstitle vsauthor vsisbn vspublisher vspubdate">		
+<INPUT name=imageprefix type=hidden value="http://corpitk.earthweb.com">
+<INPUT name=ssiFolder type=hidden value="corpitk">
+		
+		<table width="145" border="0" cellpadding="0" cellspacing="0">
+		<tr>
+		<td width="145">&nbsp;&nbsp;<input type="text" name="query" value="" size="11">&nbsp;<input type="image" width=28 height=23 border=0 value="Go" name="Go" src="go.gif" tppabs="http://corpitk.earthweb.com/images/go.gif" align=absmiddle><br>
+			<font face="arial, helvetica" size="2">
+			<img src="dotclear.gif" tppabs="http://corpitk.earthweb.com/images/dotclear.gif" width="1" height="5" alt="" border="0"><br>
+			
+			&nbsp;&nbsp;<a href="javascript:if(confirm('http://corpitk.earthweb.com/search/search-tips.html  \n\nThis file was not retrieved by Teleport Pro, because it is addressed on a domain or path outside the boundaries set for its Starting Address.  \n\nDo you want to open it from the server?'))window.location='http://corpitk.earthweb.com/search/search-tips.html'" tppabs="http://corpitk.earthweb.com/search/search-tips.html"><img src="arrows_blue.gif" tppabs="http://corpitk.earthweb.com/images/arrows_blue.gif" alt="" border="0"><font size="1" color="#ffffff">Search Tips</font></a><br>
+			&nbsp;&nbsp;<a href="javascript:if(confirm('http://corpitk.earthweb.com/search/  \n\nThis file was not retrieved by Teleport Pro, because it is addressed on a domain or path outside the boundaries set for its Starting Address.  \n\nDo you want to open it from the server?'))window.location='http://corpitk.earthweb.com/search/'" tppabs="http://corpitk.earthweb.com/search/"><img src="arrows_blue.gif" tppabs="http://corpitk.earthweb.com/images/arrows_blue.gif" alt="" border="0"><font size="1" color="#ffffff">Advanced Search</font></a><br>
+			
+			</font>
+			
+		</td>
+		<td width="5"><img src="dotclear.gif" tppabs="http://corpitk.earthweb.com/images/dotclear.gif" width=5 height=10 hspace="5" alt="" border="0"></td>
+		</tr>
+		</table>
+	</form>
+		
+		
+<!-- BROWSE BY TOPIC -->
+		
+
+<form name="meta" method="POST" action="http://ewsearch.earthweb.com/jsp/k2search/ewmetak2search.jsp">
+<img src="publication_searcha.gif" tppabs="http://corpitk.earthweb.com/images/publication_searcha.gif" width="145" alt="" border="0">
+<INPUT type="hidden" name="collection" value="bookscorpitk">
+<INPUT type="hidden" name="altcoll" value="corpitk">
+<INPUT type="hidden" name="hl" value="on">
+<INPUT name=sortspec type=hidden value="score desc">
+<INPUT name=fields type=hidden value="vdkvgwkey score vstitle vsauthor vspublisher vspubdate">
+<INPUT name=imageprefix type=hidden value="http://corpitk.earthweb.com">
+<INPUT name=ssiFolder type=hidden value="corpitk">
+		
+<table width="145" border="0" cellpadding="0" cellspacing="0">
+	
+			<tr>
+			<td valign="top">
+			&nbsp;&nbsp;<input type="text" name="query" value="" size="11">&nbsp;<input type="image" width=28 height=23 border=0 value="Go" name="Go" src="go.gif" tppabs="http://corpitk.earthweb.com/images/go.gif" align=absmiddle><br><font face="arial, helvetica" size="2">
+			&nbsp;&nbsp;<SELECT NAME="metatags" style="font-size: 12; font-family: sans-serif;" size="1">
+			<option value="vstitle" SELECTED>Title
+			<option value="vsauthor">Author
+			<option value="vspublisher">Publisher
+			<option value="vsisbn">ISBN			
+			</SELECT><br><br></font>
+			</td>
+			</tr>
+</table>
+</form>
+
+<form action="" name="catlist">	
+<table width="145" border="0" cellpadding="0" cellspacing="0">				
+			<tr>
+			<td valign="top">
+			<img src="jump_topica.gif" tppabs="http://corpitk.earthweb.com/images/jump_topica.gif" width="145" alt="" border="0">
+			</td>
+			</tr>
+			<tr>
+			<td width="145">
+				
+	        	<font face="Arial,helvetica" size="1">
+				&nbsp;&nbsp;<SELECT NAME="cat" onChange='top.location.href="javascript:if(confirm('http://corpitk.earthweb.com/reference/pro/155622429x/ch07/this.options[selectedIndex].value;\'  \n\nThis file was not retrieved by Teleport Pro, because the server reports that this file cannot be found.  \n\nDo you want to open it from the server?'))window.location='http://corpitk.earthweb.com/reference/pro/155622429x/ch07/this.options[selectedIndex].value;\''" tppabs="http://corpitk.earthweb.com/reference/pro/155622429x/ch07/this.options[selectedIndex].value;'" style="font-size: 10; font-family: sans-serif;">
+                        <option value="" selected>Please Select
+                        <option value="">-----------
+						<option value="/reference/dir.ai.html">Artificial Intel
+						<option value="/reference/dir.busman.html">Business &amp; Mgmt
+                        <option value="/reference/dir.components.html">Components
+                        <option value="/reference/dir.contentmanagement.html">Content Mgmt
+                        <option value="/reference/dir.certification1.html">Certification
+                        <option value="/reference/dir.databases.html">Databases
+                        <option value="/reference/dir.enterprisemanagement1.html">Enterprise Mgmt
+                        <option value="/reference/dir.funandgames1.html">Fun/Games
+                        <option value="/reference/dir.groupwareandcollaboration1.html">Groupware
+                        <option value="/reference/dir.hardware1.html">Hardware
+                        <option value="/reference/dir.ibmredbooks.html">IBM Redbooks
+                        <option value="/reference/dir.intranetandextranetdevelopment1.html">Intranet Dev
+                        <option value="/reference/dir.middleware.html">Middleware
+                        <option value="/reference/dir.multimediaandgraphicdesign1.html">Multimedia
+                        <option value="/reference/dir.networkservices1.html">Networks 
+                        <option value="/reference/dir.operatingsystems.html">OS
+                        <option value="/reference/dir.productivityapplications1.html">Productivity Apps
+                        <option value="/reference/dir.programminglanguages.html">Programming Langs
+                        <option value="/reference/dir.security1.html">Security  
+						<option value="/reference/dir.softwareengineering1.html">Soft Engineering
+                        <!-- <option value="/reference/dir.ewtraining1.html">Training Guides -->
+                        <option value="/reference/dir.userinterfaces.html">UI
+                        <option value="/reference/dir.webservices.html">Web Services
+                        <option value="/reference/dir.webmasterskills1.html">Webmaster
+                        <option value="/reference/dir.y2k1.html">Y2K
+                        <option value="">-----------
+                        <option value="/reference/whatsnew.html">New Arrivals
+                        </SELECT>
+						</font>
+			
+							</td>
+			</tr>
+			
+	</table>
+	</form>
+	
+<!-- LEFT NAV SEARCH END -->
+
+<a href="javascript:if(confirm('http://corpitk.earthweb.com/desktop/  \n\nThis file was not retrieved by Teleport Pro, because it is addressed on a domain or path outside the boundaries set for its Starting Address.  \n\nDo you want to open it from the server?'))window.location='http://corpitk.earthweb.com/desktop/'" tppabs="http://corpitk.earthweb.com/desktop/"><img src="desktop_icona.gif" tppabs="http://corpitk.earthweb.com/images/desktop_icona.gif" border=0 alt="Go to ITKnowledge Enterprise"></a><br><br>
+
+	</td>
+		
+
+<!-- END LEFT NAVBAR -->
+
+	
+<td width="15"><img src="clear_pixel.gif" tppabs="http://corpitk.earthweb.com/images/clear_pixel.gif" width="15" alt="" border="0"></td>
+
+<!-- end of ITK left NAV -->
+
+<!-- begin main content -->
+	
+	<td width="100%" valign="top" align="left">
+	
+<!-- END SUB HEADER -->
+<!-- Created by dB Page Builder.  http://www.pchelponline.com/bluestem -->
+
+<!--Begin Content Column -->
+
+<TABLE border=0 cellspacing=0 cellpadding=0>
+<tr>
+<td width=75 valign=top>
+<img src="155622429x.gif" tppabs="http://corpitk.earthweb.com/images/sm_covers/155622429x.gif" width=60 height=73 alt="Developing Utilities in Assembly Language" border="1">
+</td>
+<td align="left">
+    <font face="arial, helvetica" size="-1" color="#336633"><b>Developing Utilities in Assembly Language</b></font>
+    <br>
+    <font face="arial, helvetica" size="-1"><i>by Deborah L. Cooper</i>
+    <br>
+    Wordware Publishing, Inc.
+    <br>
+    <b>ISBN:</b>&nbsp;155622429x<b>&nbsp;&nbsp;&nbsp;Pub Date:</b>&nbsp;06/01/94</font>
+</td>
+</tr>
+</table>
+<P>
+<FORM name= "search2" method="POST" action="http://ewsearch.earthweb.com/jsp/k2search/ewintrak2search.jsp">
+<INPUT type="hidden" name="collection" value="corpitk">
+<INPUT type="hidden" name="altcoll" value="bookscorpitk">
+<INPUT type="hidden" name="hl" value="on">
+<INPUT name="sortspec" type=hidden value="score desc">
+<INPUT name="fields" type=hidden value="vdkvgwkey score vstitle vsisbn vsauthor vspublisher vspubdate">
+<INPUT name="imageprefix" type=hidden value="http://corpitk.earthweb.com">
+<INPUT name="ssiFolder" type=hidden value="corpitk">
+<INPUT type="hidden" name="bookid" value="corpitk.earthweb.comreferencepro155622429x">
+
+<font face="arial, helvetica" size=2><b>Search this book:</b></font><br>
+<INPUT NAME="query" size=25 VALUE="">&nbsp;<input type="image" width=28 height=23 border=0 value="Go" name="Go" src="go.gif" tppabs="http://corpitk.earthweb.com/images/go.gif" align=absmiddle>
+
+</form>
+
+
+<!-- Empty Reference Subhead-->
+
+<!--ISBN=155622429X//-->
+<!--TITLE=Developing Utilities in Assembly Language//-->
+<!--AUTHOR=Deborah L. Cooper//-->
+<!--PUBLISHER=Wordware Publishing, Inc.//-->
+<!--CHAPTER=7//-->
+<!--PAGES=124-128//-->
+<!--UNASSIGNED1//-->
+<!--UNASSIGNED2//-->
+
+<CENTER>
+<TABLE BORDER>
+<TR>
+<TD><A HREF="121-123.html" tppabs="http://corpitk.earthweb.com/reference/pro/155622429x/ch07/121-123.html">Previous</A></TD>
+<TD><A HREF="ewtoc.html" tppabs="http://corpitk.earthweb.com/reference/pro/155622429x/ewtoc.html">Table of Contents</A></TD>
+<TD><A HREF="129-132.html" tppabs="http://corpitk.earthweb.com/reference/pro/155622429x/ch08/129-132.html">Next</A></TD>
+</TR>
+</TABLE>
+</CENTER>
+<P><BR></P>
+<H3><A NAME="Heading19"></A><FONT COLOR="#000077">Program Listing</FONT></H3>
+<!-- CODE //-->
+<PRE>
+;SAFE.ASM
+;&lt;c&gt; 1992 by Deborah L. Cooper
+;
+;This utility, available for DOS 3.3 or higher, disables the MSDOS
+;FORMAT command. To allow someone to actually perform the FORMAT command,
+;type the command: SAFE /U.
+;
+codesg  segment para public 'code'
+        assume  cs:codesg
+        org     100h                   ;a standard origin for com files
+start:  jmp     init                   ;go make SAFE resident in memory
+old_2f: db     0eah                    ;this byte represents a far jump
+old2fh  dd      ?                      ;old Int 2Fh routine
+[needs to be                           ;here!!!]
+        dw      0                      ;just a cushion
+command:db     'FORMAT',0              ;this is the command to disable
+request db      0                      ;the terminator switch
+msg:    db     0dh,0ah,07h,'I can't let you do that!',0dh,0ah,024h,00h
+safe    equ    $+1000                  ;this is our memory protect size
+        nop
+;
+;===============================================================
+;Every time an Int 2Fh is issued by DOS, control comes through here.
+;If the function is not AE00h or AE01h, then a jump is made to the
+;original Int 2Fh handler
+;===============================================================
+;
+stat_call:
+        mov     al,0                   ;tell our status is "HERE!"
+        iret                           ;and give to the checker
+header: cmp     ax,5453h               ;are we checking for ourselves?
+        jz      stat_call              ;no, then it's COMMAND.COM calling
+        cmp     ax,5455h               ;is it request to leave?
+        jne     ok_stay                ;if not carry on
+        mov     request,1              ;say we want to leave now
+        jmp     reply                  ;else quit
+ok_stay:cmp     ah,0aeh                ;look for our calling
+        jnz     old_2f                 ;not us, let COMMAND.COM finish
+        cmp     al,01h                 ;is it our calling?
+        jz      reply                  ;yes, do our routine then
+        pushf                          ;save their flags
+;
+;===============================================================
+;Register SI points to the parsed command that is currently being
+;processed by COMMAND.COM in the format: byte count / text of command
+;in uppercase
+;===============================================================
+;
+isus:   push    si                     ;save their stuff
+        push    cx                     ;for later
+        mov     ch,0                   ;get command size in CX
+        mov     cl,byte ptr [si]       ;from the buffer
+        inc     si                     ;move up text of command
+        push    bx                     ;save their stuff
+        mov     bx,offset cs:command   ;point to our command
+check:  mov     al,byte ptr [si]       ;are the two characters the
+        inc     si                     ;same in both buffers?
+        cmp     al,cs:[bx]             ;check ours
+        jnz     no_com                 ;if not, let COMMAND.COM process
+                                       ;this command
+        inc     bx                     ;move up to next byte to check
+        loop    check                  ;check the whole word
+        mov     ax,0aeffh              ;report our status "it's ours!"
+        jmp     go_com                 ;tell COMMAND.COM we are here
+reply:  pushf                          ;save the flags
+        mov     es:word ptr [si],0     ;set count byte to zero to tell
+                                       ;COMMAND.COM we will process
+                                       ;this command ourselves
+        cmp     request,1              ;are we to terminate?
+        jnz     do_format              ;if not, go do the other thing
+        popf                           ;recover the flags (not needed)
+        call    remove                 ;uninstall SAFE now
+        mov     dx,offset msg2         ;show uninstalled message
+        jc      er_exit                ;can't do it for some reason
+        mov     dx,offset msg3         ;was un-installed ok message
+        mov     ah,09h                 ;display string function
+        int     21h                    ;call dos
+        iret                           ;all done and gone!
+er_exit:mov     ah,09h                 ;display string function
+        int     21h                    ;call dos
+        mov     ah,4ch                 ;terminate program function
+        int     21h                    ;call dos
+;
+;===============================================================
+;Instead of letting DOS process the 'FORMAT' command, we want to
+;display the message 'I can't let you do that!' instead. This
+;routine, in effect, replaces the 'FORMAT' routine
+;===============================================================
+;
+do_format:
+      mov     bx,offset cs:msg         ;get our response
+      mov     ah,02h                   ;display byte function
+show: mov     dl,cs:byte ptr [bx]      ;get one byte now
+      cmp     dl,024h                  ;have we reached end of MSG?
+      je      done                     ;yes, then exit
+      int     21h                      ;no, display this byte
+      inc     bx                       ;bump buffer pointer
+      jmp     show                     ;do the next
+done: mov     al,00h                   ;report our status
+      popf                             ;reset the flags
+      iret                             ;back to command.com
+;===============================================================
+;The command entered on the command line was not "FORMAT.";
+;Therefore, let DOS execute it in the usual fashion
+;===============================================================
+;
+no_com:
+      mov     ax,0ae00h                ;say "it's not for us!"
+go_com:
+      pop     bx                       ;restore all the
+      pop     cx                       ;registers as they were before
+      pop     si                       ;we interrupted this call
+      popf                             ;get their flags back too
+      jmp     old_2f                   ;and do original handler
+nope: mov     al,00h                   ;tell them it's good
+      jmp     old_2f                   ;go to old routine
+;
+;===============================================================
+;REMOVE attempts to remove the resident copy of SAFE from
+;memory, if possible
+;===============================================================
+;
+remove  proc    near
+        push    es
+        mov     cx,offset header       ;point at our INT 2F
+start
+        mov     ah,35h                 ;been modified
+        mov     al,2fh
+        int     21h                    ;call dos
+        mov     ax,bx
+        cmp     ax,cx
+        jne     remove_error
+        pop     es
+        mov     ah,49h                 ;of original program
+        int     21h                    ;call dos
+        jc      remove_error           ;go if error occurred
+        push    ds                     ;save DS for now
+        mov     ax,word ptr [old2fh+2]
+        mov     ds,ax                  ;reset the segment of old
+        mov     ah,25h                 ;set Int 2Fh to
+        mov     al,2fh                 ;original code
+        mov     dx,word ptr [old2fh]
+        int     21h                    ;call dos
+        pop     ds                     ;restore DS now
+        assume  ds:codesg
+        not     word ptr es:[start]    ;get rid of ascii data
+        clc                            ;show no errors
+        ret                            ;return to caller
+remove_error:
+        stc                            ;show we had an error
+        ret                            ;return to caller
+remove  endp
+last:   dw      0                      ;marks end of resident code
+lastbyte        = $                    ;as being here
+copyw   db      'SAFE Utility',0dh,0ah
+        db      '&lt;c&gt; 1992 by Deborah L. Cooper',0dh,0ah,0dh,0ah
+        db      'This utility prevents a user from using the
+MSDOS',0dh,0ah
+        db      'command: FORMAT. SAFE requires MSDOS 3.3 or higher'
+        db      0dh,0ah,0dh,0ah,'$'
+errmsg  db      'SAFE requires DOS 3.3 or higher to function',0dh,0ah,'$'
+msg2    db      'Cannot un-install SAFE','$'
+msg3    db      'SAFE un-installed from memory now','$'
+msg4    db      'SAFE already installed','$'
+memmsg  db      'Unknown error encountered','$'
+;===============================================================
+;INIT is responsible for making SAFE resident in memory. It
+;also checks to make the computer system is running DOS 3.3 or
+;higher, since the AE00h and AE01h function calls are only
+;available since DOS 3.3
+;===============================================================
+;
+init    proc    near
+        assume  cs:codesg,ds:codesg
+;===============================================================
+;Check DOS version. Must be 3.3 or higher
+;===============================================================
+dos:    mov     ah,30h                 ;get DOS version function
+        mov     al,00h                 ;to check
+        int     21h                    ;call dos
+        cmp     al,3                   ;is it 3 or higher?
+        ja      check_2                ;go if 4 or greater
+        jb      no_dos                 ;if less than 3, no go!
+        cmp     ah,01Eh                ;is minor version .30 ?
+        jae     check_2                ;no, can't do it then
+no_dos: mov     dx,offset errmsg       ;point to error message
+        mov     ah,09h                 ;display string function
+        int     21h                    ;call dos
+        mov     ah,4ch                 ;terminate program function
+        int     21h                    ;call dos
+;===============================================================
+;See if a copy of SAFE is already installed in memory
+;===============================================================
+check_2:mov     si,81h                 ;point SI to command line
+check_4:lodsb                          ;get the byte there
+        cmp     al,20h                 ;we skip spaces!
+        je      check_4                ;now
+        cmp     al,0dh                 ;exit if this is the end
+        je      check_6                ;of command tail
+        cmp     al,'/'                 ;is it slashbar?
+        jne     check_6                ;if not, go install SAFE
+        lodsb                          ;get next byte in AL
+        and     al,0dfh                ;convert to uppercase
+        cmp     al,'U'                 ;want to un-install SAFE?
+        jne     check_6                ;no, go install SAFE in memory
+uninstall:
+        mov     ax,5453h               ;setup TSR check code
+        int     02fh                   ;go call our TSR
+        cmp     al,0                   ;installed already?
+        jne     i_error                ;no, error!
+        mov     ax,5455h               ;un-install SAFE request
+        int     02fh                   ;go un-install it
+        mov     ah,4ch                 ;terminate program function
+        int     21h                    ;call dos
+i_error: mov    dx,offset memmsg
+error_exit:
+        mov     ah,09h                 ;display string function
+        int     21h                    ;call dos
+        mov     ah,4ch                 ;terminate program function
+        int     21h                    ;call dos
+tsr_error: mov  dx,offset msg4
+        jmp     error_exit
+;===============================================================
+;Display copyright notice and make SAFE resident in memory now
+;===============================================================
+check_6:mov     dx,offset copyw        ;point to copywrite message
+        mov     ah,09h                 ;display string function
+        int     21h                    ;call dos
+        mov     ax,5453h               ;TSR check value
+        int     02fh                   ;go call current user
+        cmp     al,53h                 ;installed already?
+        jne     tsr_error              ;no, error!
+        mov     ah,35h                 ;get interrupt 2Fh vector
+        mov     al,2fh                 ;2fh code
+        int     21h                    ;call dos
+        mov     word ptr [cs:old2fh],bx ;save offset and segment
+        mov     word ptr [cs:old2fh+2],es
+        mov     ah,25h                 ;point to new routine
+        lea     dx,header              ;to install
+        int     21h                    ;call dos
+init_done:
+         mov     dx,(offset lastbyte - offset codesg + 15) shr 4
+         mov     ax,3100h
+         int     21h
+         nop
+init    endp
+codesg ends                            ;end of code segment
+        end     start                  ;end of program
+</PRE>
+<!-- END CODE //-->
+<P><BR></P>
+<CENTER>
+<TABLE BORDER>
+<TR>
+<TD><A HREF="121-123.html" tppabs="http://corpitk.earthweb.com/reference/pro/155622429x/ch07/121-123.html">Previous</A></TD>
+<TD><A HREF="ewtoc.html" tppabs="http://corpitk.earthweb.com/reference/pro/155622429x/ewtoc.html">Table of Contents</A></TD>
+<TD><A HREF="129-132.html" tppabs="http://corpitk.earthweb.com/reference/pro/155622429x/ch08/129-132.html">Next</A></TD>
+</TR>
+</TABLE>
+</CENTER>
+
+<!-- all of the reference materials (books) have the footer and subfoot reveresed -->
+<!-- reference_subfoot = footer -->
+<!-- reference_footer = subfoot -->
+
+<!-- BEGIN SUB FOOTER -->
+	<br>
+	<img src="dotclear.gif" tppabs="http://corpitk.earthweb.com/images/dotclear.gif" width="5" height="7" border="0">
+	</TD>
+    </TR>
+	</TABLE>
+	
+	
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+	<tr>
+		<td align="left" width="160"><img src="bot_curve.jpg" tppabs="http://corpitk.earthweb.com/images/bot_curve.jpg" width="160" alt="" border="0"></td>
+		<td align="left" valign="top" nowrap><a href="javascript:if(confirm('http://corpitk.earthweb.com/  \n\nThis file was not retrieved by Teleport Pro, because it is addressed on a domain or path outside the boundaries set for its Starting Address.  \n\nDo you want to open it from the server?'))window.location='http://corpitk.earthweb.com/'" tppabs="http://corpitk.earthweb.com/"><img src="home_bot.gif" tppabs="http://corpitk.earthweb.com/images/top_tabs/home_bot.gif" alt="home" border="0"></a><a href="javascript:if(confirm('http://corpitk.earthweb.com/content/corp.html  \n\nThis file was not retrieved by Teleport Pro, because it is addressed on a domain or path outside the boundaries set for its Starting Address.  \n\nDo you want to open it from the server?'))window.location='http://corpitk.earthweb.com/content/corp.html'" tppabs="http://corpitk.earthweb.com/content/corp.html"><img src="subscribe_bot.gif" tppabs="http://corpitk.earthweb.com/images/top_tabs/subscribe_bot.gif" alt="subscribe" border="0"></a><a href="javascript:if(confirm('http://corpitk.earthweb.com/search/  \n\nThis file was not retrieved by Teleport Pro, because it is addressed on a domain or path outside the boundaries set for its Starting Address.  \n\nDo you want to open it from the server?'))window.location='http://corpitk.earthweb.com/search/'" tppabs="http://corpitk.earthweb.com/search/"><img src="search_bot.gif" tppabs="http://corpitk.earthweb.com/images/top_tabs/search_bot.gif" alt="search" border="0"></a><a href="javascript:if(confirm('http://corpitk.earthweb.com/faq/faq.html  \n\nThis file was not retrieved by Teleport Pro, because it is addressed on a domain or path outside the boundaries set for its Starting Address.  \n\nDo you want to open it from the server?'))window.location='http://corpitk.earthweb.com/faq/faq.html'" tppabs="http://corpitk.earthweb.com/faq/faq.html"><img src="faq_bot.gif" tppabs="http://corpitk.earthweb.com/images/top_tabs/faq_bot.gif" alt="faq" border="0"></a><a href="javascript:if(confirm('http://corpitk.earthweb.com/sitemap.html  \n\nThis file was not retrieved by Teleport Pro, because it is addressed on a domain or path outside the boundaries set for its Starting Address.  \n\nDo you want to open it from the server?'))window.location='http://corpitk.earthweb.com/sitemap.html'" tppabs="http://corpitk.earthweb.com/sitemap.html"><img src="sitemap_bot.gif" tppabs="http://corpitk.earthweb.com/images/top_tabs/sitemap_bot.gif" alt="sitemap" border="0"></a><a href="javascript:if(confirm('http://corpitk.earthweb.com/contactus.html  \n\nThis file was not retrieved by Teleport Pro, because it is addressed on a domain or path outside the boundaries set for its Starting Address.  \n\nDo you want to open it from the server?'))window.location='http://corpitk.earthweb.com/contactus.html'" tppabs="http://corpitk.earthweb.com/contactus.html"><img src="contact_us_bot.gif" tppabs="http://corpitk.earthweb.com/images/top_tabs/contact_us_bot.gif" alt="contactus" border="0"></a><img src="dotclear.gif" tppabs="http://corpitk.earthweb.com/images/dotclear.gif" width=260 height="1" alt="" border="0"></td> 
+	</tr>
+</table>
+
+	<table width="100%" bgcolor="#003366" border=0 cellpadding=0 cellspacing=0>
+		<tr>
+		<td align="left" width=145><img src="dotclear.gif" tppabs="http://corpitk.earthweb.com/images/dotclear.gif" width=145 height="1" alt="" border="0"></td>
+		
+		
+<!-- END SUB FOOTER -->
+
+<!-- all of the books have the footer and subfoot reveresed -->
+<!-- reference_subfoot = footer -->
+<!-- reference_footer = subfoot -->
+
+<!-- FOOTER -->
+			
+<td align="left" bgcolor="#003366">
+<table border="0" cellspacing="10" cellpadding="5">
+<tr>
+<td align="center">
+<font face="arial, helvetica" size="1" color="#cccccc"><b><a href="javascript:if(confirm('http://corpitk.earthweb.com/products.html  \n\nThis file was not retrieved by Teleport Pro, because it is addressed on a domain or path outside the boundaries set for its Starting Address.  \n\nDo you want to open it from the server?'))window.location='http://corpitk.earthweb.com/products.html'" tppabs="http://corpitk.earthweb.com/products.html"><font color="#0099CC">Products</font></a>&nbsp;|&nbsp; <a href="javascript:if(confirm('http://corpitk.earthweb.com/contactus.html  \n\nThis file was not retrieved by Teleport Pro, because it is addressed on a domain or path outside the boundaries set for its Starting Address.  \n\nDo you want to open it from the server?'))window.location='http://corpitk.earthweb.com/contactus.html'" tppabs="http://corpitk.earthweb.com/contactus.html"><font color="#0099CC">Contact Us</font></a>&nbsp;|&nbsp; <a href="javascript:if(confirm('http://corpitk.earthweb.com/aboutus.html  \n\nThis file was not retrieved by Teleport Pro, because it is addressed on a domain or path outside the boundaries set for its Starting Address.  \n\nDo you want to open it from the server?'))window.location='http://corpitk.earthweb.com/aboutus.html'" tppabs="http://corpitk.earthweb.com/aboutus.html"><font color="#0099CC">About Us</font></a>&nbsp;|&nbsp; <a href="javascript:if(confirm('http://www.earthweb.com/about_us/privacy.html  \n\nThis file was not retrieved by Teleport Pro, because it is addressed on a domain or path outside the boundaries set for its Starting Address.  \n\nDo you want to open it from the server?'))window.location='http://www.earthweb.com/about_us/privacy.html'" tppabs="http://www.earthweb.com/about_us/privacy.html" target="resource window"><font color="#0099CC">Privacy</font></a> &nbsp;|&nbsp; <a href="javascript:if(confirm('http://www.itmarketer.com/  \n\nThis file was not retrieved by Teleport Pro, because it is addressed on a domain or path outside the boundaries set for its Starting Address.  \n\nDo you want to open it from the server?'))window.location='http://www.itmarketer.com/'" tppabs="http://www.itmarketer.com/" target="resource window"><font color="#0099CC">Ad Info</font></a> &nbsp;|&nbsp; <a href="javascript:if(confirm('http://corpitk.earthweb.com/  \n\nThis file was not retrieved by Teleport Pro, because it is addressed on a domain or path outside the boundaries set for its Starting Address.  \n\nDo you want to open it from the server?'))window.location='http://corpitk.earthweb.com/'" tppabs="http://corpitk.earthweb.com/"><font color="#0099CC">Home</font></a></b>
+<br><br>Use of this site is subject to certain <a href="javascript:if(confirm('http://corpitk.earthweb.com/agreement.html  \n\nThis file was not retrieved by Teleport Pro, because it is addressed on a domain or path outside the boundaries set for its Starting Address.  \n\nDo you want to open it from the server?'))window.location='http://corpitk.earthweb.com/agreement.html'" tppabs="http://corpitk.earthweb.com/agreement.html"><font color="#0099CC">Terms &amp; Conditions</font></a>, <a href="javascript:if(confirm('http://corpitk.earthweb.com/copyright.html  \n\nThis file was not retrieved by Teleport Pro, because it is addressed on a domain or path outside the boundaries set for its Starting Address.  \n\nDo you want to open it from the server?'))window.location='http://corpitk.earthweb.com/copyright.html'" tppabs="http://corpitk.earthweb.com/copyright.html"><font color="#0099CC">Copyright &copy; 1996-2000 EarthWeb Inc.</font></a> All rights reserved.  Reproduction whole or in part in any form or medium without express written <a href="javascript:if(confirm('http://www.earthweb.com/about_us/perm.html  \n\nThis file was not retrieved by Teleport Pro, because it is addressed on a domain or path outside the boundaries set for its Starting Address.  \n\nDo you want to open it from the server?'))window.location='http://www.earthweb.com/about_us/perm.html'" tppabs="http://www.earthweb.com/about_us/perm.html" target="resource window"><font color="#0099CC">permission</font></a> of EarthWeb is prohibited. Read EarthWeb's <A HREF="javascript:if(confirm('http://www.earthweb.com/about_us/privacy.html  \n\nThis file was not retrieved by Teleport Pro, because it is addressed on a domain or path outside the boundaries set for its Starting Address.  \n\nDo you want to open it from the server?'))window.location='http://www.earthweb.com/about_us/privacy.html'" tppabs="http://www.earthweb.com/about_us/privacy.html" target="resource window"><font color="#0099CC">privacy</font></A> statement.</font><br><br>
+</td>
+</tr>
+</table>
+
+</td>
+		</tr>
+</table>
+</BODY>
+</HTML>
+
+<!-- END FOOTER -->
+
